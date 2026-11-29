@@ -22,7 +22,7 @@
       "checked_at": "2026-10-30T17:27:33+03:00",
       "domain": "bunker42.com",
       "processor": "internal-luna",
-      "evidence_hash": "673a51ffff457acaaa7523a6e0f199690ed6b23cfbf91b979e259d13581d2527",
+      "evidence_hash": "f5e5318d16ab8963609e153a0560e561b6587d83f016c14cbfffe31de015fffa",
       "status": "verified"
     },
     "ea598a385013": {
@@ -47,7 +47,7 @@
       "checked_at": "2026-10-30T17:27:33+03:00",
       "domain": "bunker42.com",
       "processor": "internal-luna",
-      "evidence_hash": "673a51ffff457acaaa7523a6e0f199690ed6b23cfbf91b979e259d13581d2527",
+      "evidence_hash": "f5e5318d16ab8963609e153a0560e561b6587d83f016c14cbfffe31de015fffa",
       "status": "verified"
     },
     "64eda5ce64da": {
@@ -1118,7 +1118,7 @@
       "domain": "ecocenter-vg.tilda.ws",
       "processor": "internal-luna",
       "evidence_hash": "a54bb75950f5ebcb5412f93226374fb2546d13b2ff97e947bfab1abed999312e",
-      "status": "verified"
+      "status": "stale"
     },
     "7da0c61a5b88": {
       "facts": [
@@ -1709,7 +1709,7 @@
       "domain": "luminarx.ru",
       "processor": "internal-luna",
       "evidence_hash": "8430b06b5d0145361256ed6c882feee296ef9e87d6a841b2b26b803d9528037c",
-      "status": "verified"
+      "status": "stale"
     },
     "3b640e50b094": {
       "facts": [
@@ -2014,7 +2014,7 @@
       "domain": "ineos.ac.ru",
       "processor": "internal-luna",
       "evidence_hash": "bebc7ba4d1f2614b62d7bb43288a33f2162e9896ed7c7202338c091d4ebcc91e",
-      "status": "verified"
+      "status": "stale"
     },
     "18c8296c9d6b": {
       "facts": [
@@ -3567,7 +3567,7 @@
       "domain": "mus-school1086.ucoz.ru",
       "processor": "internal-luna",
       "evidence_hash": "c66db6a4e062b90dd14194315fe9a48178613cec88b17db82079b0dd63c69fc8",
-      "status": "verified"
+      "status": "stale"
     },
     "5becc69d032b": {
       "facts": [
@@ -4401,7 +4401,7 @@
       "domain": "fedini.art",
       "processor": "internal-luna",
       "evidence_hash": "a313b09a9622895ff299f6c3fa6854b0f28e158bf3ea228f283bab9908978ade",
-      "status": "stale"
+      "status": "verified"
     },
     "e65463f4881b": {
       "facts": [
@@ -6277,7 +6277,7 @@
       "domain": "roerichsmuseum.ru",
       "processor": "internal-luna",
       "evidence_hash": "790bda4f47b64a78978661272a9ba798407b183743a87b4b06699e28c9773f48",
-      "status": "verified"
+      "status": "stale"
     },
     "43bfebdf84c7": {
       "facts": [
@@ -6298,7 +6298,7 @@
       "domain": "roerichsmuseum.ru",
       "processor": "internal-luna",
       "evidence_hash": "790bda4f47b64a78978661272a9ba798407b183743a87b4b06699e28c9773f48",
-      "status": "verified"
+      "status": "stale"
     },
     "f80b7b0e0677": {
       "facts": [
@@ -6722,7 +6722,7 @@
       "domain": "syntaxgallery.com",
       "processor": "internal-luna",
       "evidence_hash": "15fb4f57e3fcf07449a1e0e8eb78625c214e41e154aeb31fd8df7a24d7f5d0dd",
-      "status": "verified"
+      "status": "stale"
     },
     "4f100ccadf6a": {
       "facts": [
@@ -7553,7 +7553,7 @@
   },
   "reviews": {
     "bunker42.com": {
-      "evidence_hash": "673a51ffff457acaaa7523a6e0f199690ed6b23cfbf91b979e259d13581d2527",
+      "evidence_hash": "f5e5318d16ab8963609e153a0560e561b6587d83f016c14cbfffe31de015fffa",
       "status": "ok",
       "checked_at": "2026-10-30T17:27:33+03:00",
       "note": ""
@@ -10877,5 +10877,5 @@
       "note": "Кэш содержит анонсы и описания временных выставок без указания срока, но не подтверждает постоянную коллекцию или постоянную экспозицию."
     }
   },
-  "updated_at": "2026-11-28T07:44:35.132971+00:00"
+  "updated_at": "2026-11-29T09:32:09.228302+00:00"
 }
