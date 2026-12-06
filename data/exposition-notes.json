@@ -22,7 +22,7 @@
       "checked_at": "2026-10-30T17:27:33+03:00",
       "domain": "bunker42.com",
       "processor": "internal-luna",
-      "evidence_hash": "f5e5318d16ab8963609e153a0560e561b6587d83f016c14cbfffe31de015fffa",
+      "evidence_hash": "9f73caf5c00300b5aeaba3bd2bc2a026c919f8d8d4ac2c5a556e25b7e09558e8",
       "status": "verified"
     },
     "ea598a385013": {
@@ -47,7 +47,7 @@
       "checked_at": "2026-10-30T17:27:33+03:00",
       "domain": "bunker42.com",
       "processor": "internal-luna",
-      "evidence_hash": "f5e5318d16ab8963609e153a0560e561b6587d83f016c14cbfffe31de015fffa",
+      "evidence_hash": "9f73caf5c00300b5aeaba3bd2bc2a026c919f8d8d4ac2c5a556e25b7e09558e8",
       "status": "verified"
     },
     "64eda5ce64da": {
@@ -1118,7 +1118,7 @@
       "domain": "ecocenter-vg.tilda.ws",
       "processor": "internal-luna",
       "evidence_hash": "a54bb75950f5ebcb5412f93226374fb2546d13b2ff97e947bfab1abed999312e",
-      "status": "stale"
+      "status": "verified"
     },
     "7da0c61a5b88": {
       "facts": [
@@ -1391,7 +1391,7 @@
       "domain": "gon-museum.ru",
       "processor": "internal-luna",
       "evidence_hash": "f1ed6a70c984a2e37b50814e33fcebb3c69960e492e733441ee8803caee7bb48",
-      "status": "stale"
+      "status": "verified"
     },
     "db9e1b2b07ca": {
       "facts": [
@@ -1412,7 +1412,7 @@
       "domain": "gon-museum.ru",
       "processor": "internal-luna",
       "evidence_hash": "f1ed6a70c984a2e37b50814e33fcebb3c69960e492e733441ee8803caee7bb48",
-      "status": "stale"
+      "status": "verified"
     },
     "75f67c81c5cd": {
       "facts": [
@@ -3165,22 +3165,26 @@
     "74b52727bb3b": {
       "facts": [
         {
-          "text": "В фондах Музея землеведения есть монографические палеонтологические коллекции.",
-          "source": "http://www.museum.msu.ru"
+          "text": "Экспозиция расположена на семи этажах Главного корпуса МГУ и занимает 2 500 квадратных метров.",
+          "source": "http://www.mes.msu.ru/o-muzee/ekspozitsiya"
         },
         {
-          "text": "Среди минералов, перечисленных на сайте музея, — фианиты, аметисты, бирюза, малахиты, янтарь и яшмы.",
-          "source": "http://www.museum.msu.ru"
+          "text": "В экспозиции собраны оригинальные палеонтологические образцы моллюсков, брахиопод, мшанок, членистоногих, стрекающих и хордовых.",
+          "source": "http://www.mes.msu.ru/o-muzee/fondy-muzeya/monograficheskie-paleontologicheskie-kollektsii"
         },
         {
-          "text": "В структуре музея выделены направления геодинамики, космического землеведения и минерагении и истории Земли.",
-          "source": "http://www.museum.msu.ru"
+          "text": "Палеонтологические коллекции охватывают почти весь фанерозой и собраны в России, Центральной Азии и Монголии.",
+          "source": "http://www.mes.msu.ru/o-muzee/fondy-muzeya/monograficheskie-paleontologicheskie-kollektsii"
+        },
+        {
+          "text": "В залах экспозиции представлены природные зоны от тундры и лесотундры до степей, пустынь и субтропиков.",
+          "source": "http://www.mes.msu.ru/o-muzee/ekspozitsiya"
         }
       ],
-      "checked_at": "2026-10-30T14:59:52.903170+00:00",
-      "domain": "museum.msu.ru",
+      "checked_at": "2026-10-30T14:44:00+00:00",
+      "domain": "mes.msu.ru",
       "processor": "internal-luna",
-      "evidence_hash": "c815bcd4405f62dae1342b04f0c604f2e7c6864d78b8f2a026c2464ebc22de0e",
+      "evidence_hash": "c69a9a23498baeb7e1672279a864d92915e6e898d7cd40d099deef438c7bd02c",
       "status": "stale"
     },
     "0b50e75747e3": {
@@ -4401,7 +4405,7 @@
       "domain": "fedini.art",
       "processor": "internal-luna",
       "evidence_hash": "a313b09a9622895ff299f6c3fa6854b0f28e158bf3ea228f283bab9908978ade",
-      "status": "verified"
+      "status": "stale"
     },
     "e65463f4881b": {
       "facts": [
@@ -5067,7 +5071,7 @@
       "domain": "rozaeinema.ru",
       "processor": "internal-luna",
       "evidence_hash": "cbcd2b4bea77d9343dc6e12614b35e7f99cb5786b20db2f4a7cff03d022e8d6b",
-      "status": "verified"
+      "status": "stale"
     },
     "049e49eac256": {
       "facts": [
@@ -5791,7 +5795,7 @@
       "domain": "дом-ангелов.рф",
       "processor": "internal-luna",
       "evidence_hash": "11482d7da12488cc6e77a8272ee567e0e349fe91f8b78abac955a234035c5e2f",
-      "status": "verified"
+      "status": "stale"
     },
     "066f7a323185": {
       "facts": [
@@ -6277,7 +6281,7 @@
       "domain": "roerichsmuseum.ru",
       "processor": "internal-luna",
       "evidence_hash": "790bda4f47b64a78978661272a9ba798407b183743a87b4b06699e28c9773f48",
-      "status": "stale"
+      "status": "verified"
     },
     "43bfebdf84c7": {
       "facts": [
@@ -6298,7 +6302,7 @@
       "domain": "roerichsmuseum.ru",
       "processor": "internal-luna",
       "evidence_hash": "790bda4f47b64a78978661272a9ba798407b183743a87b4b06699e28c9773f48",
-      "status": "stale"
+      "status": "verified"
     },
     "f80b7b0e0677": {
       "facts": [
@@ -7553,7 +7557,7 @@
   },
   "reviews": {
     "bunker42.com": {
-      "evidence_hash": "f5e5318d16ab8963609e153a0560e561b6587d83f016c14cbfffe31de015fffa",
+      "evidence_hash": "9f73caf5c00300b5aeaba3bd2bc2a026c919f8d8d4ac2c5a556e25b7e09558e8",
       "status": "ok",
       "checked_at": "2026-10-30T17:27:33+03:00",
       "note": ""
@@ -10877,5 +10881,5 @@
       "note": "Кэш содержит анонсы и описания временных выставок без указания срока, но не подтверждает постоянную коллекцию или постоянную экспозицию."
     }
   },
-  "updated_at": "2026-12-05T07:01:56.359854+00:00"
+  "updated_at": "2026-12-06T08:16:21.055545+00:00"
 }
