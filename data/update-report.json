@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-08T07:14:16.661833+00:00",
-  "finished_at": "2026-12-08T07:22:20.156295+00:00",
+  "started_at": "2026-12-09T08:46:44.841455+00:00",
+  "finished_at": "2026-12-09T08:54:20.596912+00:00",
   "mode": "daily",
   "steps": [
     {
@@ -84,7 +84,7 @@
     "checked": 560,
     "checked_today": 560,
     "checked_this_run": 560,
-    "last_attempt_at": "2026-12-08T07:21:09.830239+00:00",
+    "last_attempt_at": "2026-12-09T08:53:09.362081+00:00",
     "stale": 4,
     "with_errors": 127
   },
@@ -100,7 +100,7 @@
     "checked": 371,
     "checked_today": 371,
     "checked_this_run": 371,
-    "last_attempt_at": "2026-12-08T07:15:35.269944+00:00",
+    "last_attempt_at": "2026-12-09T08:48:03.334445+00:00",
     "stale": 1,
     "with_errors": 56
   },
@@ -110,7 +110,7 @@
     "unavailable_sources": 126,
     "pending_luna": 287,
     "processor": "internal-luna",
-    "prepared_at": "2026-12-08T07:22:12.261637+00:00"
+    "prepared_at": "2026-12-09T08:54:14.208843+00:00"
   },
   "pending_exposition_luna": 287,
   "counts": {
@@ -122,19 +122,19 @@
     "with_coordinates": 1269,
     "with_telegram": 687,
     "note": "Каталог кандидатов из локальных выгрузок, дата исходных данных неизвестна. Возможны дубли и закрытые площадки.",
-    "built_at": "2026-12-08T07:22:15.548441+00:00",
+    "built_at": "2026-12-09T08:54:17.485301+00:00",
     "site_domains_total": 560,
     "site_domains_checked": 560,
     "site_domains_available": 471,
     "channels": 371,
     "channels_checked": 371,
     "channels_available": 315,
-    "events": 868,
-    "posts": 1538,
-    "event_source_domains": 34,
+    "events": 881,
+    "posts": 1543,
+    "event_source_domains": 36,
     "event_sources_checked": 560,
     "event_sources_configured": 560,
-    "event_sources_with_dates": 38,
+    "event_sources_with_dates": 40,
     "event_sources_individual": 17,
     "admission_sources_checked": 560,
     "admission_sources_with_facts": 192,
