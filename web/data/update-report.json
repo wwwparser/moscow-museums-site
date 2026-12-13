@@ -1,10 +1,10 @@
 {
-  "started_at": "2026-12-12T08:23:09.628143+00:00",
-  "finished_at": "2026-12-12T08:35:42.523752+00:00",
-  "mode": "daily",
+  "started_at": "2026-12-13T07:30:36.793960+00:00",
+  "finished_at": "2026-12-13T08:00:09.465562+00:00",
+  "mode": "full",
   "steps": [
     {
-      "name": "Telegram",
+      "name": "sites and Telegram",
       "status": "ok",
       "exit_code": 0
     },
@@ -19,7 +19,37 @@
       "exit_code": 0
     },
     {
+      "name": "admission pages",
+      "status": "ok",
+      "exit_code": 0
+    },
+    {
+      "name": "rendered admission pages",
+      "status": "ok",
+      "exit_code": 0
+    },
+    {
+      "name": "admission facts revalidation",
+      "status": "ok",
+      "exit_code": 0
+    },
+    {
+      "name": "admission audit",
+      "status": "ok",
+      "exit_code": 0
+    },
+    {
       "name": "prepare internal Luna queue",
+      "status": "ok",
+      "exit_code": 0
+    },
+    {
+      "name": "exposition source pages",
+      "status": "ok",
+      "exit_code": 0
+    },
+    {
+      "name": "rendered exposition pages",
       "status": "ok",
       "exit_code": 0
     },
@@ -69,50 +99,50 @@
       "exit_code": 0
     }
   ],
-  "pending_luna": 183,
+  "pending_luna": 190,
   "llm_processing": "internal-luna",
   "external_llm_enabled": false,
   "sites": {
     "checked": 560,
-    "checked_today": 0,
-    "checked_this_run": 0,
-    "last_attempt_at": "2026-12-06T07:52:06.485479+00:00",
-    "stale": 26,
-    "with_errors": 110
+    "checked_today": 560,
+    "checked_this_run": 560,
+    "last_attempt_at": "2026-12-13T07:35:48.407448+00:00",
+    "stale": 66,
+    "with_errors": 146
   },
   "events": {
     "checked": 560,
     "checked_today": 560,
     "checked_this_run": 560,
-    "last_attempt_at": "2026-12-12T08:34:29.615401+00:00",
-    "stale": 4,
+    "last_attempt_at": "2026-12-13T07:43:06.673370+00:00",
+    "stale": 3,
     "with_errors": 129
   },
   "admission": {
     "checked": 560,
-    "checked_today": 0,
-    "checked_this_run": 0,
-    "last_attempt_at": "2026-12-06T08:06:10.256896+00:00",
-    "stale": 11,
-    "with_errors": 161
+    "checked_today": 560,
+    "checked_this_run": 560,
+    "last_attempt_at": "2026-12-13T07:49:40.072145+00:00",
+    "stale": 13,
+    "with_errors": 162
   },
   "telegram": {
-    "checked": 371,
-    "checked_today": 371,
-    "checked_this_run": 371,
-    "last_attempt_at": "2026-12-12T08:28:54.493123+00:00",
-    "stale": 161,
-    "with_errors": 216
+    "checked": 368,
+    "checked_today": 368,
+    "checked_this_run": 368,
+    "last_attempt_at": "2026-12-13T07:37:28.564424+00:00",
+    "stale": 4,
+    "with_errors": 59
   },
   "expositions": {
     "checked_sources": 560,
-    "readable_sources": 434,
-    "unavailable_sources": 126,
-    "pending_luna": 287,
+    "readable_sources": 435,
+    "unavailable_sources": 125,
+    "pending_luna": 292,
     "processor": "internal-luna",
-    "prepared_at": "2026-12-12T08:35:34.904083+00:00"
+    "prepared_at": "2026-12-13T08:00:01.477080+00:00"
   },
-  "pending_exposition_luna": 287,
+  "pending_exposition_luna": 292,
   "counts": {
     "imported_at": "2026-10-09T16:04:14.361346+00:00",
     "raw_rows": 4812,
@@ -120,32 +150,32 @@
     "museums": 1270,
     "with_site": 980,
     "with_coordinates": 1269,
-    "with_telegram": 687,
+    "with_telegram": 685,
     "note": "Каталог кандидатов из локальных выгрузок, дата исходных данных неизвестна. Возможны дубли и закрытые площадки.",
-    "built_at": "2026-12-12T08:35:38.555066+00:00",
+    "built_at": "2026-12-13T08:00:05.213590+00:00",
     "site_domains_total": 560,
     "site_domains_checked": 560,
-    "site_domains_available": 471,
-    "channels": 371,
-    "channels_checked": 371,
-    "channels_available": 155,
-    "events": 896,
-    "posts": 1553,
-    "event_source_domains": 34,
+    "site_domains_available": 431,
+    "channels": 368,
+    "channels_checked": 368,
+    "channels_available": 309,
+    "events": 869,
+    "posts": 1539,
+    "event_source_domains": 36,
     "event_sources_checked": 560,
     "event_sources_configured": 560,
-    "event_sources_with_dates": 39,
+    "event_sources_with_dates": 40,
     "event_sources_individual": 17,
     "admission_sources_checked": 560,
-    "admission_sources_with_facts": 192,
-    "admission_tariffs": 1914,
-    "admission_free_rules": 712,
-    "site_sources_stale": 26,
-    "telegram_sources_stale": 161,
-    "admission_sources_stale": 11,
+    "admission_sources_with_facts": 190,
+    "admission_tariffs": 1866,
+    "admission_free_rules": 679,
+    "site_sources_stale": 66,
+    "telegram_sources_stale": 4,
+    "admission_sources_stale": 13,
     "exposition_museums": 350,
     "exposition_sources_checked": 560,
-    "exposition_sources_readable": 434,
+    "exposition_sources_readable": 435,
     "exposition_sources_reviewed": 554
   },
   "status": "partial"

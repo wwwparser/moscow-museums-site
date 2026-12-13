@@ -22,7 +22,7 @@
       "checked_at": "2026-10-30T17:27:33+03:00",
       "domain": "bunker42.com",
       "processor": "internal-luna",
-      "evidence_hash": "9f73caf5c00300b5aeaba3bd2bc2a026c919f8d8d4ac2c5a556e25b7e09558e8",
+      "evidence_hash": "6a420a7d37e52aa0598e537aa9b0d07d9961e09996bd658d61ed0fb72573d87a",
       "status": "verified"
     },
     "ea598a385013": {
@@ -47,7 +47,7 @@
       "checked_at": "2026-10-30T17:27:33+03:00",
       "domain": "bunker42.com",
       "processor": "internal-luna",
-      "evidence_hash": "9f73caf5c00300b5aeaba3bd2bc2a026c919f8d8d4ac2c5a556e25b7e09558e8",
+      "evidence_hash": "6a420a7d37e52aa0598e537aa9b0d07d9961e09996bd658d61ed0fb72573d87a",
       "status": "verified"
     },
     "64eda5ce64da": {
@@ -5593,7 +5593,7 @@
       "domain": "usadba.troitsasviblovo.ru",
       "processor": "internal-luna",
       "evidence_hash": "dbb34878c95e4382cada4c572946862be85a7a68c6aaaee52a4025025aabb551",
-      "status": "verified"
+      "status": "stale"
     },
     "4db4592f2f79": {
       "facts": [
@@ -6745,31 +6745,6 @@
       "evidence_hash": "6dbcb75c99df997d8dfd6ae3857af542e46ab43964f7f990a8f8d0c9b715bbf0",
       "status": "stale"
     },
-    "a43d7a759d7f": {
-      "facts": [
-        {
-          "text": "Экспозиция рассказывает об эволюции жизни на Земле и показывает ископаемые, а также точные копии наземных и морских динозавров.",
-          "source": "https://www.darwinmuseum.ru/section/english-version/collections-on-museum?eng="
-        },
-        {
-          "text": "В витрине представлены челюсть и бивни мамонта, а также черепа шерстистого носорога, пещерного медведя и гиены.",
-          "source": "https://www.darwinmuseum.ru/section/english-version/collections-on-museum?eng="
-        },
-        {
-          "text": "На интерактивных экспонатах можно прикоснуться к подлинным окаменелостям возрастом в миллионы лет.",
-          "source": "https://www.darwinmuseum.ru/section/english-version/collections-on-museum?eng="
-        },
-        {
-          "text": "Среди экспонатов — хорошо сохранившиеся скелеты ихтиозавров и плезиозавров.",
-          "source": "https://www.darwinmuseum.ru/section/english-version/collections-on-museum?eng="
-        }
-      ],
-      "checked_at": "2026-10-30T15:14:03+00:00",
-      "domain": "darwinmuseum.ru",
-      "processor": "internal-luna",
-      "evidence_hash": "81b6af4f1353077fe9889fc1b48ac68b2fb34a8390d52c20a977078c911b1c3e",
-      "status": "stale"
-    },
     "9192b9b81df3": {
       "facts": [
         {
@@ -7483,6 +7458,31 @@
       "evidence_hash": "81b6af4f1353077fe9889fc1b48ac68b2fb34a8390d52c20a977078c911b1c3e",
       "status": "stale"
     },
+    "a43d7a759d7f": {
+      "facts": [
+        {
+          "text": "Экспозиция рассказывает об эволюции жизни на Земле и показывает ископаемые, а также точные копии наземных и морских динозавров.",
+          "source": "https://www.darwinmuseum.ru/section/english-version/collections-on-museum?eng="
+        },
+        {
+          "text": "В витрине представлены челюсть и бивни мамонта, а также черепа шерстистого носорога, пещерного медведя и гиены.",
+          "source": "https://www.darwinmuseum.ru/section/english-version/collections-on-museum?eng="
+        },
+        {
+          "text": "На интерактивных экспонатах можно прикоснуться к подлинным окаменелостям возрастом в миллионы лет.",
+          "source": "https://www.darwinmuseum.ru/section/english-version/collections-on-museum?eng="
+        },
+        {
+          "text": "Среди экспонатов — хорошо сохранившиеся скелеты ихтиозавров и плезиозавров.",
+          "source": "https://www.darwinmuseum.ru/section/english-version/collections-on-museum?eng="
+        }
+      ],
+      "checked_at": "2026-10-30T15:14:03+00:00",
+      "domain": "darwinmuseum.ru",
+      "processor": "internal-luna",
+      "evidence_hash": "81b6af4f1353077fe9889fc1b48ac68b2fb34a8390d52c20a977078c911b1c3e",
+      "status": "stale"
+    },
     "c64d3e2b0584": {
       "facts": [
         {
@@ -7557,7 +7557,7 @@
   },
   "reviews": {
     "bunker42.com": {
-      "evidence_hash": "9f73caf5c00300b5aeaba3bd2bc2a026c919f8d8d4ac2c5a556e25b7e09558e8",
+      "evidence_hash": "6a420a7d37e52aa0598e537aa9b0d07d9961e09996bd658d61ed0fb72573d87a",
       "status": "ok",
       "checked_at": "2026-10-30T17:27:33+03:00",
       "note": ""
@@ -10881,5 +10881,5 @@
       "note": "Кэш содержит анонсы и описания временных выставок без указания срока, но не подтверждает постоянную коллекцию или постоянную экспозицию."
     }
   },
-  "updated_at": "2026-12-12T08:35:33.897395+00:00"
+  "updated_at": "2026-12-13T08:00:00.368957+00:00"
 }
