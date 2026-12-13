@@ -1,0 +1,10 @@
+[Unit]
+Description=Check the two-day museum refresh schedule at 04:00 Moscow time
+
+[Timer]
+OnCalendar=*-*-* 04:00:00 Europe/Moscow
+Persistent=true
+Unit=museum-refresh.service
+
+[Install]
+WantedBy=timers.target

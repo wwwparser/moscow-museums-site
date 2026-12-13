@@ -1,0 +1,17 @@
+[Unit]
+Description=Update the Moscow museum Telegram feed and event calendar
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=museum-refresh
+WorkingDirectory=/opt/moscow-museums-refresh
+ExecStart=/opt/moscow-museums-refresh/.venv/bin/python scripts/run_server_refresh.py
+Environment=PYTHONUNBUFFERED=1
+TimeoutStartSec=90min
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/moscow-museums-refresh /var/www/moscow-museums

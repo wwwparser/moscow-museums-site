@@ -1,0 +1,3 @@
+scripts/install_museum_refresh.sh text eol=lf
+scripts/museum-refresh.service text eol=lf
+scripts/museum-refresh.timer text eol=lf

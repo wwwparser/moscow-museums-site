@@ -4,6 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Музейный маршрут — Москва</title>
   <meta name="description" content="Музеи и музеи-квартиры Москвы: каталог, карта, афиши и новости публичных Telegram-каналов.">
+  <link rel="canonical" href="https://museum.optegra.ru/">
   <link rel="stylesheet" href="assets/fonts.css"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="style.css?v=20261030-design2">
   <link rel="stylesheet" href="redesign.css?v=20261030-exposition1"><script defer src="vendor/leaflet.js"></script><script defer src="telegram-feed.js?v=20261121-links"></script><script defer src="admission-view.js?v=20261030-design2"></script><script defer src="update-status.js?v=20261030-exposition1"></script><script defer src="exposition-view.js?v=20261030-exposition1"></script><script defer src="app.js?v=20261030-exposition1"></script>
 </head>
@@ -39,7 +40,7 @@
     </section>
     <section id="sources" class="panel" hidden><div class="section-title"><h2>Откуда берутся данные</h2><a href="data/update-report.json" download>Скачать отчёт JSON ↗</a></div><div id="source-report"></div><h3>Последнее обновление</h3><div id="update-health" class="muted" role="status">Загружаю отчёт о проверке источников…</div><details class="methodology"><summary>Как устроен справочник и что важно знать</summary><p>Классификация по тематике предварительно определяется по названию музея; у одного музея может быть несколько тем. Неоднозначные записи отмечены отдельно. Это каталог кандидатов из локальных выгрузок 2ГИС и Яндекс.Карт. Дата исходных выгрузок неизвестна; в них возможны закрытые музеи, школьные музеи и дубли. Филиалы сохраняются отдельно, даже если у них один сайт.</p><p>Контакты и ссылки на афиши собираются с главной и до трёх связанных страниц. Расписание собирается индивидуальными адаптерами и общим поиском дат. Покрытие каждого сайта показано ниже. События общего музейного сайта могут относиться к нескольким филиалам — точное место смотрите в источнике.</p><p>Telegram-ссылка из справочника не подтверждает, что это официальный канал. Публичная страница должна отдавать публикации; закрытые каналы, чаты и боты могут быть недоступны.</p></details><h3>Мониторинг афиш</h3><p class="muted">«Нужен адаптер» означает, что общий сборщик не смог разобрать расписание; это не означает отсутствие событий. Исчезновение карточки не считается подтверждённой отменой.</p><p><a href="data/event-sources.csv" download>Скачать отчёт по сайтам CSV ↗</a></p><div id="event-source-table" class="source-table"></div><a href="data/catalog.json" download>Скачать полный JSON ↗</a></section>
   </main>
-  <footer><span class="footer-brand">Музейный маршрут <em>Москва</em></span><span>Проверяйте время работы и билеты на сайте музея.</span></footer>
+  <footer><span class="footer-brand">Музейный маршрут <em>Москва</em></span><a href="guide/">Подборки музеев</a><span>Проверяйте время работы и билеты на сайте музея.</span></footer>
   <dialog id="museum-dialog" aria-labelledby="museum-detail-title"><button id="close-dialog" aria-label="Закрыть" class="close">×</button><div id="museum-detail"></div></dialog>
 </body>
 </html>

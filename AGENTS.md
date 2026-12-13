@@ -16,7 +16,9 @@
 Основная команда — `python scripts/update_all.py --mode full --publish`; ежедневный режим — `--mode daily`. Перед публикацией выполнить проверки данных и затронутых сценариев интерфейса.
 Сырой сбор и очередь для Luna остаются локально в `data/` и `data/cache/`. Не публиковать секреты, исходные кэши или ответы прежних LLM API. Публикация — GitHub Pages из `web/`.
 
-Публичный адрес на сервере Юрия — https://museum.optegra.ru/. Команда публикации — `powershell -NoProfile -File scripts/publish_server.ps1`. Виртуальный хост Apache обслуживает только `web/`, версия переключается после загрузки проверенного архива. Ежедневное задание публикует обновление также на этот сервер.
+Публичный адрес на сервере Юрия — https://museum.optegra.ru/. Команда ручной публикации — `powershell -NoProfile -File scripts/publish_server.ps1`. Виртуальный хост Apache обслуживает только `web/`, версия переключается после загрузки проверенного архива. На сервере `museum-refresh.timer` проверяет расписание в 04:00 по Москве. `museum-refresh.service` запускает `--mode feeds`, если с последнего успешного выпуска прошло два календарных дня. При сбое повторяет на следующее утро. Задание Windows публикует зеркало GitHub Pages.
+
+Обновление серверной программы выполняется архивом `python scripts/pack_museum_refresh.py artifacts/museum-refresh.tar.gz` и `scripts/install_museum_refresh.sh` на сервере. Ход задания проверяется через `journalctl -u museum-refresh`. Для ручной публикации через Ethernet с включённым VPN можно передать `-BindAddress` после проверки прямого маршрута.
 
 ## Краткие описания экспозиций
 

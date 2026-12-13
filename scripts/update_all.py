@@ -8,7 +8,7 @@ from pathlib import Path
 import subprocess
 import sys
 ROOT=Path(__file__).resolve().parents[1]
-GENERATED=['web/data/catalog.json','web/data/museums.csv','web/data/admission.csv','web/data/event-sources.csv','web/data/update-report.json','data/collection-report.json','data/event-profiles.json','data/exposition-notes.json']
+GENERATED=['web/data/catalog.json','web/data/museums.csv','web/data/admission.csv','web/data/event-sources.csv','web/data/update-report.json','data/collection-report.json','data/event-profiles.json','data/exposition-notes.json','web/guide','web/robots.txt','web/sitemap.xml']
 
 @contextmanager
 def update_lock():
@@ -54,10 +54,10 @@ def report(started,mode,steps):
 def clean_source_tree():
     if subprocess.check_output(['git','diff','--cached','--name-only'],cwd=ROOT,text=True).strip():raise RuntimeError('Commit or unstage pending changes before automated publishing')
     changed=subprocess.check_output(['git','diff','--name-only'],cwd=ROOT,text=True).splitlines()
-    if any(name not in GENERATED for name in changed):raise RuntimeError('Source edits are pending; automated publishing stopped')
+    if any(not any(name == path or name.startswith(path+'/') for path in GENERATED) for name in changed):raise RuntimeError('Source edits are pending; automated publishing stopped')
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--mode',choices=['auto','daily','full'],default='auto');ap.add_argument('--resume',action='store_true');ap.add_argument('--publish',action='store_true');ap.add_argument('--finish-only',action='store_true');args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--mode',choices=['auto','daily','full','feeds'],default='auto');ap.add_argument('--resume',action='store_true');ap.add_argument('--publish',action='store_true');ap.add_argument('--finish-only',action='store_true');args=ap.parse_args()
     mode=('full' if datetime.now().weekday()==6 else 'daily') if args.mode=='auto' else args.mode
     started=datetime.now(timezone.utc).isoformat();steps=[]
     if args.finish_only:
@@ -89,14 +89,16 @@ def main():
                     if dynamic:run('rendered admission pages',[py,'scripts/collect_admission_browser.py','--domains',dynamic],required=False)
                     run('admission facts revalidation',[py,'scripts/collect_admission.py','--stage','extract','--workers','2'],required=False)
                     run('admission audit',[py,'scripts/audit_admission.py'])
-                run('prepare internal Luna queue',[py,'scripts/prepare_luna_queue.py'],required=False)
+                if mode!='feeds':run('prepare internal Luna queue',[py,'scripts/prepare_luna_queue.py'],required=False)
                 if mode=='full':
                     run('exposition source pages',[py,'scripts/collect_expositions.py','--workers','8',*([] if args.resume else ['--refresh'])],required=False)
                     run('rendered exposition pages',[py,'scripts/collect_exposition_browser.py'],required=False)
-                run('validate exposition facts',[py,'scripts/apply_expositions.py'],required=False)
-                run('prepare exposition Luna queue',[py,'scripts/collect_expositions.py','--prepare-only'],required=False)
-            run('build',[py,'scripts/build_data.py']);run('verification',[py,'scripts/verify_data.py'])
-            for file in ('app.js','telegram-feed.js','admission-view.js','update-status.js','exposition-view.js'):run(file,['node','--check','web/'+file])
+                if mode!='feeds':
+                    run('validate exposition facts',[py,'scripts/apply_expositions.py'],required=False)
+                    run('prepare exposition Luna queue',[py,'scripts/collect_expositions.py','--prepare-only'],required=False)
+            run('build',[py,'scripts/build_data.py']);run('SEO pages',[py,'scripts/build_seo.py']);run('verification',[py,'scripts/verify_data.py'])
+            if mode != 'feeds':
+                for file in ('app.js','telegram-feed.js','admission-view.js','update-status.js','exposition-view.js'):run(file,['node','--check','web/'+file])
             summary=report(started,mode,steps);print('UPDATE SUMMARY:',json.dumps({k:v for k,v in summary.items() if k not in ('counts','steps')},ensure_ascii=True),flush=True)
             if summary.get('pending_luna'):print(f"PENDING_LUNA: {summary['pending_luna']} sources require internal Luna review; the scheduled job does not process this queue.",flush=True)
             if args.publish:
