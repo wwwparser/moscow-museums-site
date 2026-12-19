@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-18T07:47:15.423902+00:00",
-  "finished_at": "2026-12-18T08:14:50.695539+00:00",
+  "started_at": "2026-12-19T08:58:21.329119+00:00",
+  "finished_at": "2026-12-19T09:07:13.069780+00:00",
   "mode": "daily",
   "steps": [
     {
@@ -89,9 +89,9 @@
     "checked": 560,
     "checked_today": 560,
     "checked_this_run": 560,
-    "last_attempt_at": "2026-12-18T08:14:08.774522+00:00",
-    "stale": 10,
-    "with_errors": 273
+    "last_attempt_at": "2026-12-19T09:05:58.567664+00:00",
+    "stale": 2,
+    "with_errors": 129
   },
   "admission": {
     "checked": 560,
@@ -105,9 +105,9 @@
     "checked": 368,
     "checked_today": 368,
     "checked_this_run": 368,
-    "last_attempt_at": "2026-12-18T07:55:06.246943+00:00",
-    "stale": 216,
-    "with_errors": 271
+    "last_attempt_at": "2026-12-19T09:00:12.592052+00:00",
+    "stale": 0,
+    "with_errors": 55
   },
   "expositions": {
     "checked_sources": 560,
@@ -115,7 +115,7 @@
     "unavailable_sources": 125,
     "pending_luna": 292,
     "processor": "internal-luna",
-    "prepared_at": "2026-12-18T08:14:42.514673+00:00"
+    "prepared_at": "2026-12-19T09:07:04.770760+00:00"
   },
   "pending_exposition_luna": 292,
   "counts": {
@@ -127,26 +127,26 @@
     "with_coordinates": 1269,
     "with_telegram": 685,
     "note": "Каталог кандидатов из локальных выгрузок, дата исходных данных неизвестна. Возможны дубли и закрытые площадки.",
-    "built_at": "2026-12-18T08:14:46.419407+00:00",
+    "built_at": "2026-12-19T09:07:09.078880+00:00",
     "site_domains_total": 560,
     "site_domains_checked": 560,
     "site_domains_available": 431,
     "channels": 368,
     "channels_checked": 368,
-    "channels_available": 97,
-    "events": 759,
-    "posts": 1530,
-    "event_source_domains": 33,
+    "channels_available": 313,
+    "events": 748,
+    "posts": 1526,
+    "event_source_domains": 31,
     "event_sources_checked": 560,
     "event_sources_configured": 560,
-    "event_sources_with_dates": 37,
+    "event_sources_with_dates": 35,
     "event_sources_individual": 17,
     "admission_sources_checked": 560,
     "admission_sources_with_facts": 190,
     "admission_tariffs": 1866,
     "admission_free_rules": 679,
     "site_sources_stale": 66,
-    "telegram_sources_stale": 216,
+    "telegram_sources_stale": 0,
     "admission_sources_stale": 13,
     "exposition_museums": 350,
     "exposition_sources_checked": 560,
