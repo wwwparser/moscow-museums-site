@@ -22,7 +22,7 @@
       "checked_at": "2026-10-30T17:27:33+03:00",
       "domain": "bunker42.com",
       "processor": "internal-luna",
-      "evidence_hash": "6a420a7d37e52aa0598e537aa9b0d07d9961e09996bd658d61ed0fb72573d87a",
+      "evidence_hash": "490b59df003c1ecf6662b9241a65bc8800aceb2a2c9b183b7e967296a2d3435f",
       "status": "verified"
     },
     "ea598a385013": {
@@ -47,7 +47,7 @@
       "checked_at": "2026-10-30T17:27:33+03:00",
       "domain": "bunker42.com",
       "processor": "internal-luna",
-      "evidence_hash": "6a420a7d37e52aa0598e537aa9b0d07d9961e09996bd658d61ed0fb72573d87a",
+      "evidence_hash": "490b59df003c1ecf6662b9241a65bc8800aceb2a2c9b183b7e967296a2d3435f",
       "status": "verified"
     },
     "64eda5ce64da": {
@@ -1391,7 +1391,7 @@
       "domain": "gon-museum.ru",
       "processor": "internal-luna",
       "evidence_hash": "f1ed6a70c984a2e37b50814e33fcebb3c69960e492e733441ee8803caee7bb48",
-      "status": "verified"
+      "status": "stale"
     },
     "db9e1b2b07ca": {
       "facts": [
@@ -1412,7 +1412,7 @@
       "domain": "gon-museum.ru",
       "processor": "internal-luna",
       "evidence_hash": "f1ed6a70c984a2e37b50814e33fcebb3c69960e492e733441ee8803caee7bb48",
-      "status": "verified"
+      "status": "stale"
     },
     "75f67c81c5cd": {
       "facts": [
@@ -1433,7 +1433,7 @@
       "domain": "davydkovo.vzmoscow.ru",
       "processor": "internal-luna",
       "evidence_hash": "c2275d0b3ee737127cb973f2f47872b53839fbf233941bd2c7e47d5f546b6a62",
-      "status": "verified"
+      "status": "stale"
     },
     "2a4a2c8c785f": {
       "facts": [
@@ -3030,7 +3030,7 @@
       "domain": "museumsport.ru",
       "processor": "internal-luna",
       "evidence_hash": "c7d27ffe9f611f3db4df841333dd50fbce3b90892365ba289673ab5f7b1e6e60",
-      "status": "verified"
+      "status": "stale"
     },
     "7baeb61a6bea": {
       "facts": [
@@ -3051,7 +3051,7 @@
       "domain": "museumsport.ru",
       "processor": "internal-luna",
       "evidence_hash": "c7d27ffe9f611f3db4df841333dd50fbce3b90892365ba289673ab5f7b1e6e60",
-      "status": "verified"
+      "status": "stale"
     },
     "1f89b1661af7": {
       "facts": [
@@ -5757,7 +5757,7 @@
       "domain": "робостанция.рф",
       "processor": "internal-luna",
       "evidence_hash": "055800b0db35eb583c766ff6c3a2617a47dfdecf29e6bc74e3411de50984b983",
-      "status": "verified"
+      "status": "stale"
     },
     "108475d4dcc4": {
       "facts": [
@@ -5778,7 +5778,7 @@
       "domain": "вдпо.рф",
       "processor": "internal-luna",
       "evidence_hash": "63600e011e8fc465e2cf6543fd732103e863d6f32d664e37920bb2894ac2522a",
-      "status": "verified"
+      "status": "stale"
     },
     "fad47c8255f6": {
       "facts": [
@@ -7557,7 +7557,7 @@
   },
   "reviews": {
     "bunker42.com": {
-      "evidence_hash": "6a420a7d37e52aa0598e537aa9b0d07d9961e09996bd658d61ed0fb72573d87a",
+      "evidence_hash": "490b59df003c1ecf6662b9241a65bc8800aceb2a2c9b183b7e967296a2d3435f",
       "status": "ok",
       "checked_at": "2026-10-30T17:27:33+03:00",
       "note": ""
@@ -10881,5 +10881,5 @@
       "note": "Кэш содержит анонсы и описания временных выставок без указания срока, но не подтверждает постоянную коллекцию или постоянную экспозицию."
     }
   },
-  "updated_at": "2026-12-19T09:07:03.679300+00:00"
+  "updated_at": "2026-12-20T10:03:07.940462+00:00"
 }
