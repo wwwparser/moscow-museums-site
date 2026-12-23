@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-22T09:32:10.548553+00:00",
-  "finished_at": "2026-12-22T09:43:02.142688+00:00",
+  "started_at": "2026-12-23T08:22:31.260675+00:00",
+  "finished_at": "2026-12-23T08:30:25.262233+00:00",
   "mode": "daily",
   "steps": [
     {
@@ -89,7 +89,7 @@
     "checked": 560,
     "checked_today": 560,
     "checked_this_run": 560,
-    "last_attempt_at": "2026-12-22T09:41:48.320236+00:00",
+    "last_attempt_at": "2026-12-23T08:29:10.724068+00:00",
     "stale": 2,
     "with_errors": 125
   },
@@ -105,9 +105,9 @@
     "checked": 368,
     "checked_today": 368,
     "checked_this_run": 368,
-    "last_attempt_at": "2026-12-22T09:36:22.453398+00:00",
-    "stale": 98,
-    "with_errors": 153
+    "last_attempt_at": "2026-12-23T08:24:00.731364+00:00",
+    "stale": 0,
+    "with_errors": 55
   },
   "expositions": {
     "checked_sources": 560,
@@ -115,7 +115,7 @@
     "unavailable_sources": 124,
     "pending_luna": 303,
     "processor": "internal-luna",
-    "prepared_at": "2026-12-22T09:42:53.641353+00:00"
+    "prepared_at": "2026-12-23T08:30:16.784384+00:00"
   },
   "pending_exposition_luna": 303,
   "counts": {
@@ -127,15 +127,15 @@
     "with_coordinates": 1269,
     "with_telegram": 685,
     "note": "Каталог кандидатов из локальных выгрузок, дата исходных данных неизвестна. Возможны дубли и закрытые площадки.",
-    "built_at": "2026-12-22T09:42:57.877489+00:00",
+    "built_at": "2026-12-23T08:30:21.178343+00:00",
     "site_domains_total": 560,
     "site_domains_checked": 560,
     "site_domains_available": 473,
     "channels": 368,
     "channels_checked": 368,
-    "channels_available": 215,
-    "events": 736,
-    "posts": 1530,
+    "channels_available": 313,
+    "events": 726,
+    "posts": 1525,
     "event_source_domains": 30,
     "event_sources_checked": 560,
     "event_sources_configured": 560,
@@ -146,7 +146,7 @@
     "admission_tariffs": 1844,
     "admission_free_rules": 673,
     "site_sources_stale": 24,
-    "telegram_sources_stale": 98,
+    "telegram_sources_stale": 0,
     "admission_sources_stale": 13,
     "exposition_museums": 350,
     "exposition_sources_checked": 560,
