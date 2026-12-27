@@ -22,7 +22,7 @@
       "checked_at": "2026-10-30T17:27:33+03:00",
       "domain": "bunker42.com",
       "processor": "internal-luna",
-      "evidence_hash": "490b59df003c1ecf6662b9241a65bc8800aceb2a2c9b183b7e967296a2d3435f",
+      "evidence_hash": "47266fcb26ac97c2e2db1f962e137834ad26dce15fbf92b13be673a6e544310f",
       "status": "verified"
     },
     "ea598a385013": {
@@ -47,7 +47,7 @@
       "checked_at": "2026-10-30T17:27:33+03:00",
       "domain": "bunker42.com",
       "processor": "internal-luna",
-      "evidence_hash": "490b59df003c1ecf6662b9241a65bc8800aceb2a2c9b183b7e967296a2d3435f",
+      "evidence_hash": "47266fcb26ac97c2e2db1f962e137834ad26dce15fbf92b13be673a6e544310f",
       "status": "verified"
     },
     "64eda5ce64da": {
@@ -233,7 +233,7 @@
       "domain": "academgorodokmitino.ru",
       "processor": "internal-luna",
       "evidence_hash": "f853636236fd58379db437e522a365e807d32ac0d22222397363cb27228d3ecd",
-      "status": "verified"
+      "status": "stale"
     },
     "19f8fd150d7c": {
       "facts": [
@@ -464,7 +464,7 @@
       "domain": "artdynamics.ru",
       "processor": "internal-luna",
       "evidence_hash": "2f382dd59c6741e9c7de3c221d1682c4ed571d0325421dfd5d832ea1348b8dd3",
-      "status": "verified"
+      "status": "stale"
     },
     "e0bca6589de6": {
       "facts": [
@@ -485,7 +485,7 @@
       "domain": "artdynamics.ru",
       "processor": "internal-luna",
       "evidence_hash": "2f382dd59c6741e9c7de3c221d1682c4ed571d0325421dfd5d832ea1348b8dd3",
-      "status": "verified"
+      "status": "stale"
     },
     "e382809aadfe": {
       "facts": [
@@ -510,7 +510,7 @@
       "domain": "basmania.ru",
       "processor": "internal-luna",
       "evidence_hash": "ca36b39218d4bfa30edf6c7684a1e3d7d895fde8b0adec94ab8cda340a776963",
-      "status": "verified"
+      "status": "stale"
     },
     "60379d4acb3a": {
       "facts": [
@@ -3256,7 +3256,7 @@
       "domain": "mos-time.ru",
       "processor": "internal-luna",
       "evidence_hash": "a58086ab01b36a22e0cb08b3306ee195a04fe443c817734f6a6c81fdc6f1979f",
-      "status": "verified"
+      "status": "stale"
     },
     "0d4866f4da29": {
       "facts": [
@@ -4300,7 +4300,7 @@
       "domain": "museum-slav.com",
       "processor": "internal-luna",
       "evidence_hash": "e366c73304d3cce861d7966483fb63689af7238a50a64b17e4edd5a27dbd4f79",
-      "status": "verified"
+      "status": "stale"
     },
     "04af8c46464d": {
       "facts": [
@@ -4321,7 +4321,7 @@
       "domain": "museum-slav.com",
       "processor": "internal-luna",
       "evidence_hash": "e366c73304d3cce861d7966483fb63689af7238a50a64b17e4edd5a27dbd4f79",
-      "status": "verified"
+      "status": "stale"
     },
     "fe7185472101": {
       "facts": [
@@ -6634,7 +6634,7 @@
       "domain": "podval-museum.ru",
       "processor": "internal-luna",
       "evidence_hash": "475b2f26deb37dd90ea437f702a70564099cf834bf749506f81e10a261629f94",
-      "status": "verified"
+      "status": "stale"
     },
     "8a4d9b693e88": {
       "facts": [
@@ -6655,7 +6655,7 @@
       "domain": "podval-museum.ru",
       "processor": "internal-luna",
       "evidence_hash": "475b2f26deb37dd90ea437f702a70564099cf834bf749506f81e10a261629f94",
-      "status": "verified"
+      "status": "stale"
     },
     "78cf33fd16b9": {
       "facts": [
@@ -7557,7 +7557,7 @@
   },
   "reviews": {
     "bunker42.com": {
-      "evidence_hash": "490b59df003c1ecf6662b9241a65bc8800aceb2a2c9b183b7e967296a2d3435f",
+      "evidence_hash": "47266fcb26ac97c2e2db1f962e137834ad26dce15fbf92b13be673a6e544310f",
       "status": "ok",
       "checked_at": "2026-10-30T17:27:33+03:00",
       "note": ""
@@ -10881,5 +10881,5 @@
       "note": "Кэш содержит анонсы и описания временных выставок без указания срока, но не подтверждает постоянную коллекцию или постоянную экспозицию."
     }
   },
-  "updated_at": "2026-12-26T08:26:05.112927+00:00"
+  "updated_at": "2026-12-27T09:16:51.734002+00:00"
 }
