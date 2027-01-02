@@ -1,561 +1,561 @@
 ﻿domain;name;adapter;status;events;checked_at;errors;stale
-a-s-t-r-a.ru;A-s-t-r-a;generic;needs_adapter;0;2027-01-01T08:17:25.687298+00:00;0;False
-agencyart.ru;Art ru;generic;needs_adapter;0;2027-01-01T08:17:25.687298+00:00;0;False
-art-story.com;Art Story;generic;needs_adapter;0;2027-01-01T08:17:25.688298+00:00;1;False
-artmaison.moscow;ArtMaison;generic;needs_adapter;0;2027-01-01T08:17:25.688298+00:00;0;False
-kartina-ponomeram-pofoto.ru;Artmix;generic;needs_adapter;0;2027-01-01T08:17:25.688298+00:00;0;False
-azart.moscow;Az/art;generic;needs_adapter;0;2027-01-01T08:17:25.688956+00:00;0;False
-tochkag.net;Bubble Love;generic;needs_adapter;0;2027-01-01T08:17:25.688956+00:00;0;False
-cube.moscow;Cube.Moscow, центр современного искусства;generic;needs_adapter;0;2027-01-01T08:17:25.688956+00:00;0;False
-paleontologia.ru;Era;generic;needs_adapter;0;2027-01-01T08:17:26.475463+00:00;0;False
-fedini.art;Fedini Gallery;generic;needs_adapter;0;2027-01-01T08:17:26.825198+00:00;0;False
-galleryfineart.ru;Fineart Gallery;generic;needs_adapter;0;2027-01-01T08:17:26.874263+00:00;0;False
-frais.ru;Frais, кондитерская фабрика;generic;needs_adapter;0;2027-01-01T08:17:27.364126+00:00;0;False
-garagemca.org;Garage, музей современного искусства;cards;ok;4;2027-01-01T08:17:27.772419+00:00;0;False
-inartibus.org;In Artibus foundation;generic;needs_adapter;0;2027-01-01T08:17:28.916046+00:00;0;False
-luminarx.ru;Luminar-X, иммерсивное арт-пространство;generic;needs_adapter;0;2027-01-01T08:17:29.225565+00:00;0;False
-megabricks.ru;Megabricks, музей Лего;generic;unavailable;0;2027-01-01T08:17:29.953754+00:00;1;False
-melspace.ru;MelSpace;generic;needs_adapter;0;2027-01-01T08:17:30.455884+00:00;0;False
-popupmuseum.art;Pop Up Museum;generic;needs_adapter;0;2027-01-01T08:17:31.131492+00:00;0;False
-sistema.gallery;Sistema Gallery;generic;needs_adapter;0;2027-01-01T08:17:31.479483+00:00;0;False
-msk.smile-park.ru;Smile Park на ВДНХ, музей иллюзий;generic;needs_adapter;0;2027-01-01T08:17:32.069107+00:00;0;False
-vladey.net;Vladey;generic;ok;1;2027-01-01T08:17:32.203459+00:00;0;False
-automuseum.ru;Автомобили мира, музей;generic;needs_adapter;0;2027-01-01T08:17:32.537469+00:00;0;False
-academgorodokmitino.ru;Академгородок Митино;generic;needs_adapter;0;2027-01-01T08:17:32.970291+00:00;0;False
-эйнштейн.дети;Академия Теслы;generic;needs_adapter;0;2027-01-01T08:17:33.054632+00:00;0;False
-gokhran.ru;Алмазный фонд, выставочный зал;generic;needs_adapter;0;2027-01-01T08:17:33.345553+00:00;0;False
-kreml.ru;Алмазный фонд, выставочный зал;generic;needs_adapter;0;2027-01-01T08:17:34.108792+00:00;0;False
-museum.angstrem.ru;Ангстрем;generic;unavailable;0;2027-01-01T08:17:34.245621+00:00;1;False
-ivan-the-great-bell-tower.kreml.ru;Ансамбль колокольни Иван Великий, Московский Кремль;generic;unavailable;0;2027-01-01T08:17:34.698838+00:00;1;False
-tsaritsyno-museum.ru;Ансамбль усадьбы Царицыно, Большой дворец;cards;no_dates;0;2027-01-01T08:17:35.139187+00:00;0;False
-hortus.msu.ru;Аптекарский огород, викторная оранжерея;generic;needs_adapter;0;2027-01-01T08:17:36.191969+00:00;0;False
-artdecomuseum.ru;АР Деко;generic;needs_adapter;0;2027-01-01T08:17:36.309857+00:00;0;False
-goslitmuz.ru;Арка Марка;generic;needs_adapter;0;2027-01-01T08:17:36.396822+00:00;0;False
-armmuseum.ru;Армянский музей Москвы и культуры наций;generic;needs_adapter;0;2027-01-01T08:17:37.797947+00:00;0;False
-naive-museum.ru;Арт-Наив-Парк;generic;needs_adapter;0;2027-01-01T08:17:37.843974+00:00;0;False
-artdynamics.ru;АртДинамикс;generic;needs_adapter;0;2027-01-01T08:17:37.916932+00:00;0;False
-shm.ru;Артиллерийский двор Исторического музея;cards;ok;17;2027-01-01T08:17:38.138416+00:00;0;False
-archangel-cathedral.kreml.ru;Архангельский собор, Московский Кремль;generic;unavailable;0;2027-01-01T08:17:39.108732+00:00;1;False
-atom.museum;Атом;generic;needs_adapter;0;2027-01-01T08:17:39.488413+00:00;0;False
-basmania.ru;Басмания, музей Басманного района;generic;ok;2;2027-01-01T08:17:40.327607+00:00;0;False
-mgomz.ru;Башня Братского острога;generic;needs_adapter;0;2027-01-01T08:17:42.194521+00:00;0;False
-belvorobey.ru;Белый воробей;generic;needs_adapter;0;2027-01-01T08:17:42.732904+00:00;0;False
-moscow-bestiary.ru;Бестиарий, криптозоологический музей;generic;needs_adapter;0;2027-01-01T08:17:44.418600+00:00;0;False
-sviblovoprav.mskobr.ru;Библейский музей;generic;needs_adapter;0;2027-01-01T08:17:44.804966+00:00;0;False
-kulturauao.ru;Библиотека № 161;generic;needs_adapter;0;2027-01-01T08:17:45.589633+00:00;0;False
-biotechmuseum.fbras.ru;Биотех;generic;needs_adapter;0;2027-01-01T08:17:45.663324+00:00;0;False
-annunciation-cathedral.kreml.ru;Благовещенский собор, Московский Кремль;generic;unavailable;0;2027-01-01T08:17:46.451599+00:00;1;False
-kuskovo.ru;Большая каменная оранжерея, музей;cards;ok;10;2027-01-01T08:17:46.746890+00:00;0;False
-1812panorama.ru;Бородинская битва, музей-панорама;generic;ok;4;2027-01-01T08:17:46.928814+00:00;0;False
-winzavod.ru;Бродильный цех;generic;ok;4;2027-01-01T08:17:47.228886+00:00;0;False
-dombulgakova.ru;Булгаковский Дом, музей;mec-calendar;no_dates;0;2027-01-01T08:17:47.871776+00:00;0;False
-bunker42.com;Бункер-42;generic;needs_adapter;0;2027-01-01T08:17:49.445575+00:00;0;False
-bunker703.ru;Бункер-703;generic;needs_adapter;0;2027-01-01T08:17:50.958195+00:00;0;False
-podzemnayamoskva.ru;Бункер-музей Подземная Москва;generic;needs_adapter;0;2027-01-01T08:17:51.923539+00:00;0;False
-vdnh.ru;Буран, интерактивный музейный комплекс;generic;needs_adapter;0;2027-01-01T08:17:52.470094+00:00;0;False
-domskazok.su;Буратино-Пиноккио, музей;generic;unavailable;0;2027-01-01T08:17:52.965626+00:00;1;False
-sw-cosplay.ru;В далёкой-далёкой Галактике, выставка-косплей;generic;needs_adapter;0;2027-01-01T08:17:53.429804+00:00;0;False
-museuminsilence.ru;В Тишине;generic;needs_adapter;0;2027-01-01T08:17:54.537998+00:00;2;False
-pk33.mskobr.ru;Военно-исторический музей Героя СССР, лётчицы Т. П. Макаровой;generic;needs_adapter;0;2027-01-01T08:17:54.707782+00:00;0;False
-ecocenter-vg.tilda.ws;Воробьёвы горы, эколого-просветительский центр;generic;needs_adapter;0;2027-01-01T08:17:55.490125+00:00;0;False
-damuseum.ru;Всероссийский музей декоративного искусства;generic;unavailable;0;2027-01-01T08:17:56.212015+00:00;3;False
-museumsport.ru;Всероссийский физкультурно-спортивный комплекс Готов к труду и обороне;generic;needs_adapter;0;2027-01-01T08:17:56.289298+00:00;0;False
-tickets.gokhran.ru;Выставка Алмазный фонд Гохрана России;generic;needs_adapter;0;2027-01-01T08:17:56.398032+00:00;0;False
-official.vdnh.ru;Выставка достижений народного хозяйства;generic;needs_adapter;0;2027-01-01T08:17:57.221725+00:00;0;False
-mtmuseum.ru;Выставочное пространство Музея транспорта Москвы;generic;needs_adapter;0;2027-01-01T08:17:57.361063+00:00;0;False
-pushkinmuseum.ru;Выставочный зал государственного музея имени А.С. Пушкина;generic;needs_adapter;0;2027-01-01T08:17:59.801624+00:00;0;False
-tolstoymuseum.ru;Выставочный зал Л.Н.Толстого;generic;needs_adapter;0;2027-01-01T08:18:00.271508+00:00;0;False
-museum.cbr.ru;Выставочный зал музейно-экспозиционного фонда Банка России;generic;needs_adapter;0;2027-01-01T08:18:00.541729+00:00;0;False
-mosmuseum.ru;Выставочный зал Музея Зеленограда;cards;ok;80;2027-01-01T08:18:01.942579+00:00;0;False
-rah.ru;Выставочный зал Российской академии художеств;generic;needs_adapter;0;2027-01-01T08:18:02.457211+00:00;0;False
-sakharov-center.ru;Выставочный зал Сахаровского центра;generic;needs_adapter;0;2027-01-01T08:18:03.921770+00:00;0;False
-statearchive.ru;Выставочный зал федеральных архивов;generic;needs_adapter;0;2027-01-01T08:18:04.033841+00:00;0;False
-goramuseum.ru;Г.о.р.а., музей;generic;needs_adapter;0;2027-01-01T08:18:05.638691+00:00;1;False
-syntaxgallery.com;Галерея Syntax;generic;needs_adapter;0;2027-01-01T08:18:05.931408+00:00;0;False
-belyaevo.vzmoscow.ru;Галерея Беляево;generic;needs_adapter;0;2027-01-01T08:18:06.115840+00:00;1;False
-vykhino.vzmoscow.ru;Галерея Выхино;generic;needs_adapter;0;2027-01-01T08:18:06.341212+00:00;1;False
-davydkovo.vzmoscow.ru;Галерея Давыдково;generic;needs_adapter;0;2027-01-01T08:18:07.775494+00:00;1;False
-zagorje.vzmoscow.ru;Галерея Загорье;generic;needs_adapter;0;2027-01-01T08:18:08.332359+00:00;0;False
-glazunov-gallery.ru;Галерея Ильи Глазунова, Музей русского лубка и наивного искусства;generic;needs_adapter;0;2027-01-01T08:18:09.315169+00:00;0;False
-tsereteli.ru;Галерея искусств Зураба Церетели;generic;unavailable;0;2027-01-01T08:18:10.153142+00:00;1;False
-dzen.ru;Галерея искусств Зураба Церетели;generic;needs_adapter;0;2027-01-01T08:18:11.629974+00:00;0;False
-gallerykino.ru;Галерея Кино;generic;needs_adapter;0;2027-01-01T08:18:11.924635+00:00;0;False
-classicgallery.ru;Галерея классической фотографии;generic;needs_adapter;0;2027-01-01T08:18:12.155822+00:00;0;False
-dollslane.ru;Галерея Кукольный переулок;generic;needs_adapter;0;2027-01-01T08:18:12.192189+00:00;0;False
-kashirka.vzmoscow.ru;Галерея на Каширке;generic;needs_adapter;0;2027-01-01T08:18:12.490027+00:00;1;False
-shabolovka.vzmoscow.ru;Галерея на Шаболовке, музей авангарда;generic;needs_adapter;0;2027-01-01T08:18:12.801644+00:00;0;False
-nikoartgallery.com;Галерея Нико;generic;ok;8;2027-01-01T08:18:12.937145+00:00;0;False
-peresvetov.vzmoscow.ru;Галерея Пересветов переулок;generic;needs_adapter;0;2027-01-01T08:18:13.011199+00:00;0;False
-rostokino.vzmoscow.ru;Галерея Ростокино;generic;needs_adapter;0;2027-01-01T08:18:13.017936+00:00;1;False
-khodynka.vzmoscow.ru;Галерея Ходынка;generic;needs_adapter;0;2027-01-01T08:18:13.271321+00:00;0;False
-web.telegram.org;Галерея Ходынка;generic;needs_adapter;0;2027-01-01T08:18:14.838003+00:00;0;False
-fondkp.ru;Галерея Царская башня;generic;needs_adapter;0;2027-01-01T08:18:14.891246+00:00;0;False
-petrlizunov.com;Галерея-мастерская художника Лизунова П.;generic;needs_adapter;0;2027-01-01T08:18:15.072526+00:00;0;False
-memorythegallery.vsite.biz;Галерея-музей Память;generic;needs_adapter;0;2027-01-01T08:18:15.259306+00:00;0;False
-gon-museum.ru;Гараж особого назначения ФСО России, музей;generic;needs_adapter;0;2027-01-01T08:18:15.431221+00:00;0;False
-narkomfin.ru;Гараж, музей;generic;needs_adapter;0;2027-01-01T08:18:15.731956+00:00;0;False
-afgan-zal.ru;ГБУК г. Москвы Государственный выставочный зал истории войны в Афганистане;generic;needs_adapter;0;2027-01-01T08:18:16.841237+00:00;0;False
-vnesterenko.ru;ГБУК города Москвы Московская государственная картинная галерея Василия Нестеренко;generic;needs_adapter;0;2027-01-01T08:18:17.914074+00:00;0;False
-nesterenko.arts.mos.ru;ГБУК города Москвы Московская государственная картинная галерея Василия Нестеренко;generic;needs_adapter;0;2027-01-01T08:18:17.992962+00:00;1;False
-sgm.ru;Геологический Государственный музей им. В.И. Вернадского;generic;needs_adapter;0;2027-01-01T08:18:18.166919+00:00;0;False
-olehnik.ru;Геолого-палеонтологический школьный музей;generic;needs_adapter;0;2027-01-01T08:18:18.427124+00:00;0;False
-zen.yandex.ru;Гербовый зал г. Москвы;generic;needs_adapter;0;2027-01-01T08:18:18.582495+00:00;0;False
-domsmirnova.com;Главный дом городской усадьбы О. И. Гарчиковой - П. П. Смирнова;generic;needs_adapter;0;2027-01-01T08:18:18.604109+00:00;1;False
-park-kuzminki.ru;Главный дом усадьбы Н.А. Дурасова;generic;needs_adapter;0;2027-01-01T08:18:19.177188+00:00;0;False
-pushkinmuseum.art;ГМИИ имени Пушкина, Галерея искусства стран Европы и Америки XIX – XX веков;pushkin;ok;130;2027-01-01T08:18:19.482802+00:00;0;False
-russpass.ru;Городская усадьба И.Е. Рубцова-Моргуновых, г. Москва;generic;needs_adapter;0;2027-01-01T08:18:19.538834+00:00;0;False
-museum-tropinina.ru;Городская усадьба Масленниковых-Петуховых, г. Москва;generic;needs_adapter;0;2027-01-01T08:18:19.985065+00:00;0;False
-usadbazubovyh.ru;Городская усадьба Полежаевых и Зубовых;generic;needs_adapter;0;2027-01-01T08:18:20.753430+00:00;0;False
-gorkyfilm.ru;Горький Плюс;generic;needs_adapter;0;2027-01-01T08:18:21.578327+00:00;0;False
-gorkiy.plus;Горький плюс, музей;generic;needs_adapter;0;2027-01-01T08:18:22.751279+00:00;0;False
-tretyakovgallery.ru;Государственная Третьяковская галерея;tretyakov-api;ok;33;2027-01-01T08:18:23.080555+00:00;0;False
-tretyakov.ru;Государственная Третьяковская галерея, галерея Новая Третьяковка;generic;unavailable;0;2027-01-01T08:18:23.288926+00:00;1;False
-hramvtolmachah.ru;Государственная Третьяковская галерея, Музей-храм Святителя Николая в Толмачах;generic;needs_adapter;0;2027-01-01T08:18:23.694939+00:00;0;False
-2011.bolshoi.ru;Государственный Академический Большой Театр России, музей;generic;unavailable;0;2027-01-01T08:18:23.889312+00:00;1;False
-gbmt.ru;Государственный Биологический музей им. К.А. Тимирязева;generic;needs_adapter;0;2027-01-01T08:18:24.265581+00:00;0;False
-darwinmuseum.ru;Государственный Дарвиновский музей;cards;ok;49;2027-01-01T08:18:24.782632+00:00;0;False
-sketchfab.com;Государственный Дарвиновский музей;generic;unavailable;0;2027-01-01T08:18:25.311016+00:00;1;False
-izi.travel;Государственный историко-архитектурный художественный и ландшафтный музей-заповедник Царицыно;generic;needs_adapter;0;2027-01-01T08:18:26.245714+00:00;0;False
-okudshava.ru;Государственный мемориальный музей Б. Ш. Окуджавы;generic;needs_adapter;0;2027-01-01T08:18:26.874037+00:00;0;False
-muar.ru;Государственный музей архитектуры им. А.В. Щусева;generic;needs_adapter;0;2027-01-01T08:18:27.175745+00:00;0;False
-xn--80aedfjnibldycb2bv1r.xn--p1ai;Государственный музей В.В. Маяковского;generic;unavailable;0;2027-01-01T08:18:27.282105+00:00;3;False
-data.mos.ru;Государственный музей В.В. Маяковского;generic;needs_adapter;0;2027-01-01T08:18:28.087301+00:00;0;False
-muzeimayakovskogo.ru;Государственный музей В.В. Маяковского;generic;needs_adapter;0;2027-01-01T08:18:28.823153+00:00;0;False
-музеймаяковского.рф;Государственный музей В.В. Маяковского;generic;unavailable;0;2027-01-01T08:18:29.240096+00:00;3;False
-visotsky.ru;Государственный музей Владимира Высоцкого;generic;needs_adapter;0;2027-01-01T08:18:29.312363+00:00;0;False
-orientmuseum.ru;Государственный музей Востока;generic;needs_adapter;0;2027-01-01T08:18:31.445806+00:00;0;False
-museum.timacad.ru;Государственный музей животноводства им. Е. Ф. Лискуна;generic;unavailable;0;2027-01-01T08:18:32.170007+00:00;1;False
-gmom.ru;Государственный музей обороны Москвы;generic;needs_adapter;0;2027-01-01T08:18:32.693456+00:00;0;False
-ostafyevomuseum.ru;Государственный музей-заповедник Остафьево-Русский Парнас;generic;needs_adapter;0;2027-01-01T08:18:34.447558+00:00;0;False
-ostrovsky-museum.ru;Государственный музей-культурный центр Интеграция им. Н. А. Островского;generic;needs_adapter;0;2027-01-01T08:18:35.440475+00:00;0;False
-tverskaya14.ru;Государственный музей-культурный центр Интеграция им. Н. А. Островского;generic;needs_adapter;0;2027-01-01T08:18:36.309471+00:00;0;False
-rosizo.ru;Государственный музейно-выставочный центр Росизо;generic;partial;16;2027-01-01T08:18:36.818001+00:00;1;True
-vma.muar.ru;Государственный научно-исследовательский музей архитектуры имени А. В. Щусева;generic;unavailable;0;2027-01-01T08:18:37.624528+00:00;1;False
-sovrhistory.ru;Государственный центральный музей современной истории России;generic;ok;164;2027-01-01T08:18:38.186069+00:00;0;False
-sovr.ru;Государственный центральный музей современной истории России, филиал Пресня;generic;unavailable;0;2027-01-01T08:18:38.555505+00:00;1;False
-bakhrushinmuseum.ru;Государственный центральный театральный музей им. Бахрушина А. А.;generic;needs_adapter;0;2027-01-01T08:18:38.623731+00:00;0;False
-gctm.ru;Государственный центральный театральный музей им. Бахрушина А. А.;generic;needs_adapter;0;2027-01-01T08:18:41.335052+00:00;0;False
-grammofonika.ru;Граммофоника, музей виниловой музыки;generic;unavailable;0;2027-01-01T08:18:43.112333+00:00;1;False
-solyankagallery.ru;ГРАУНД Солянка;generic;needs_adapter;0;2027-01-01T08:18:45.394491+00:00;0;False
-iskusstvo.org;Дали & Пикассо, художественная выставка;generic;needs_adapter;0;2027-01-01T08:18:45.470760+00:00;0;False
-сдюсшор64.рф;Дворец борьбы имени Ивана Ярыгина;generic;needs_adapter;0;2027-01-01T08:18:47.798645+00:00;0;False
-dynamomuseum.ru;Динамо, музей;generic;unavailable;0;2027-01-01T08:18:48.676154+00:00;1;False
-liza.fund;Доктор Лиза;generic;needs_adapter;0;2027-01-01T08:18:49.339059+00:00;0;False
-domloseva.ru;Дом А. Ф. Лосева;generic;needs_adapter;0;2027-01-01T08:18:49.700137+00:00;0;False
-losev-library.ru;Дом А. Ф. Лосева;generic;needs_adapter;0;2027-01-01T08:18:50.428740+00:00;0;False
-mos.ru;Дом А. Ф. Лосева;generic;ok;3;2027-01-01T08:18:52.063995+00:00;0;False
-дом-ангелов.рф;Дом ангелов на Арбате;generic;needs_adapter;0;2027-01-01T08:18:52.505010+00:00;0;False
-xn----8sbgdcj6bdlgh.xn--p1ai;Дом Ангелов на Арбате, музей;generic;needs_adapter;0;2027-01-01T08:18:53.104176+00:00;0;False
-butterflarium.ru;Дом бабочек, Муравьёв и Рептилий;generic;needs_adapter;0;2027-01-01T08:18:53.557908+00:00;0;False
-dombulata.ru;Дом Булата;generic;needs_adapter;0;2027-01-01T08:18:56.198563+00:00;0;False
-burganov.ru;Дом Бурганова, музей;generic;needs_adapter;0;2027-01-01T08:18:57.632365+00:00;0;False
-домгарри.рф;Дом Гарри;generic;needs_adapter;0;2027-01-01T08:18:57.887509+00:00;0;False
-domgogolya.ru;Дом Н.В. Гоголя;cards;partial;76;2027-01-01T08:18:59.173188+00:00;1;True
-dnnmuseum.ru;Дом на набережной, музей;generic;unavailable;0;2027-01-01T08:19:00.260840+00:00;1;False
-domrz.ru;Дом Русского зарубежья им. А. Солженицына, музей;generic;ok;25;2027-01-01T08:19:01.015714+00:00;0;False
-taplink.cc;Дом русского зарубежья имени А. И. Солженицына;generic;needs_adapter;0;2027-01-01T08:19:03.104692+00:00;0;False
-mmom.ru;Дом-музей Великой княгини Елизаветы Феодоровны;generic;needs_adapter;0;2027-01-01T08:19:03.325973+00:00;0;False
-konyukhov.ru;Дом-музей и экспедиционный штаб Фёдора Конюхова;generic;needs_adapter;0;2027-01-01T08:19:03.855275+00:00;0;False
-museummhat.ru;Дом-музей К. С. Станиславского;generic;ok;1;2027-01-01T08:19:03.889455+00:00;0;False
-dommuseum.ru;Дом-музей Марины Цветаевой;generic;needs_adapter;0;2027-01-01T08:19:04.101970+00:00;0;False
-perfumer-house.ru;Домъ парфюмера, музей;generic;needs_adapter;0;2027-01-01T08:19:04.880213+00:00;0;False
-osmogenes.ru;Домъ парфюмера, музей;generic;needs_adapter;0;2027-01-01T08:19:06.166295+00:00;0;False
-dosaaf-auto.ru;ДОСААФ России, музей боевой и трудовой славы;generic;needs_adapter;0;2027-01-01T08:19:06.704982+00:00;0;False
-museum.rggu.ru;Другое искусство;generic;needs_adapter;0;2027-01-01T08:19:06.706504+00:00;0;False
-ekartmoscow.ru;Е.К.АртБюро;generic;needs_adapter;0;2027-01-01T08:19:08.558599+00:00;0;False
-jewish-museum.ru;Еврейский музей и центр толерантности;cards;ok;36;2027-01-01T08:19:08.683927+00:00;0;False
-esenin-museum.ru;Есенин-центр Московского государственного музея С. А. Есенина;generic;unavailable;0;2027-01-01T08:19:09.590793+00:00;1;False
-zhivayaistoriya.com;Живая история, музей;generic;unavailable;0;2027-01-01T08:19:09.895202+00:00;1;False
-zhivayaistoriya.ru;Живая история, музей;generic;needs_adapter;0;2027-01-01T08:19:09.985879+00:00;0;False
-zabawushka.ru;Забавушка;generic;unavailable;0;2027-01-01T08:19:10.244247+00:00;1;False
-stalinbunker.ru;Запасной командный пункт Верховного Главнокомандующего Красной Армии И.В. Сталина периода Великой Отечественной войны 1941-1945;generic;needs_adapter;0;2027-01-01T08:19:10.740300+00:00;0;False
-cmaf.ru;Запасной командный пункт Верховного Главнокомандующего Красной Армии И.В. Сталина периода Великой Отечественной войны 1941-1945 гг.;generic;needs_adapter;0;2027-01-01T08:19:12.819940+00:00;0;False
-zlatoustmonastyr.ru;Златоустовский мужской монастырь;generic;needs_adapter;0;2027-01-01T08:19:15.948955+00:00;1;False
-izmmu.ru;Зоологический музей МГУ;generic;needs_adapter;0;2027-01-01T08:19:15.979956+00:00;0;False
-zmmu.msu.ru;Зоологический музей МГУ;generic;needs_adapter;0;2027-01-01T08:19:16.181272+00:00;1;False
-zmmu.org;Зоологический музей МГУ;generic;needs_adapter;0;2027-01-01T08:19:17.678874+00:00;0;False
-sch904u.mskobr.ru;И не помнить об этом нельзя, военно-патриотический музей;generic;needs_adapter;0;2027-01-01T08:19:20.293725+00:00;0;False
-rsl.ru;Ивановский зал РГБ;generic;needs_adapter;0;2027-01-01T08:19:21.101696+00:00;0;False
-kremlin-izmailovo.com;Избушка Бабы-Яги;generic;needs_adapter;0;2027-01-01T08:19:21.376297+00:00;0;False
-animamuseum.ru;Измайловский кремль, музей анимации;generic;needs_adapter;0;2027-01-01T08:19:21.774850+00:00;0;False
-ingos.ru;Ингосстрах, музей;generic;needs_adapter;0;2027-01-01T08:19:23.337262+00:00;0;False
-park-inno.ru;Иннопарк;generic;unavailable;0;2027-01-01T08:19:26.364027+00:00;1;False
-vk.link;Инсектопия;generic;needs_adapter;0;2027-01-01T08:19:26.645930+00:00;0;False
-mozg.moscow;Интерактивный музей мозга;generic;needs_adapter;0;2027-01-01T08:19:26.913984+00:00;0;False
-mos-anatomikum.ru;Интерактивный музей Московский Анатомикум;generic;needs_adapter;0;2027-01-01T08:19:28.272170+00:00;0;False
-museumcherdak.ru;Интерактивный политехнический музей Дедушкин чердак;generic;needs_adapter;0;2027-01-01T08:19:28.529367+00:00;0;False
-museum.sportedu.ru;Историко-спортивный музей Рус Гцолифк;generic;unavailable;0;2027-01-01T08:19:28.719503+00:00;1;False
-mzd.rzd.ru;Историческая площадка Паровозное депо Подмосковная;generic;unavailable;0;2027-01-01T08:19:29.273094+00:00;1;False
-xn--b1ae4ad.xn--p1ai;Историческая экспозиция пожарно-спасательной службы;generic;needs_adapter;0;2027-01-01T08:19:29.673756+00:00;0;False
-вдпо.рф;Историческая экспозиция пожарно-спасательной службы;generic;needs_adapter;0;2027-01-01T08:19:30.887767+00:00;0;False
-kadashi.ru;Кадашевская слобода, канцелярия;generic;needs_adapter;0;2027-01-01T08:19:32.569616+00:00;0;False
-ambercombine.ru;Калининградский янтарный комбинат;generic;needs_adapter;0;2027-01-01T08:19:33.576299+00:00;1;False
-m.dzen.ru;Квартира Г. М. Кржижановского, экспозиционно-мемориальный отдел;generic;needs_adapter;0;2027-01-01T08:19:34.218649+00:00;0;False
-zaryadyepark.ru;Китайгородская стена;generic;needs_adapter;0;2027-01-01T08:19:34.502971+00:00;0;False
-keymineral.ru;Ключ земли, геологический музей;generic;unavailable;0;2027-01-01T08:19:35.541806+00:00;3;False
-cosmos.vdnh.ru;Космонавтика и авиация, музей;generic;needs_adapter;0;2027-01-01T08:19:36.029875+00:00;0;False
-hram-kurkino.ru;Краеведческий музей при храме Владимирской иконы Божией Матери;generic;needs_adapter;0;2027-01-01T08:19:36.713419+00:00;1;False
-newmanege.ru;Креативное пространство Новый Манеж;generic;needs_adapter;0;2027-01-01T08:19:36.929693+00:00;0;False
-kremlin-ksk.ru;Кремлевская школа верховой езды;generic;needs_adapter;0;2027-01-01T08:19:38.724295+00:00;0;False
-kulturazao.ru;Культурный центр Внуково;generic;unavailable;0;2027-01-01T08:19:39.473011+00:00;1;False
-kulturaszao.ru;Культурный центр Митино, музей морского космического флота;generic;needs_adapter;0;2027-01-01T08:19:39.518095+00:00;0;False
-rublev-museum.ru;Лекторий Музея им. Андрея Рублева;generic;ok;8;2027-01-01T08:19:39.926146+00:00;0;False
-historydepositarium.ru;Лица победы, исторический депозитарий;generic;unavailable;0;2027-01-01T08:19:41.204983+00:00;1;False
-lomakovka.ru;Ломаковский музей старинных автомобилей и мотоциклов;generic;needs_adapter;0;2027-01-01T08:19:41.205295+00:00;0;False
-museum.lukoil.ru;Лукойл, музей;generic;needs_adapter;0;2027-01-01T08:19:41.695009+00:00;0;False
-planetarium-moscow.ru;Лунариум, интерактивное пространство;generic;needs_adapter;0;2027-01-01T08:19:42.241884+00:00;0;False
-luchgallery.com;Луч;generic;needs_adapter;0;2027-01-01T08:19:42.556183+00:00;0;False
-mirvodki.com;М.и.р. водки, музей истории русской водки;generic;unavailable;0;2027-01-01T08:19:43.039983+00:00;1;False
-lgc.mirchocolat.ru;М.и.р. шоколада Крылатское;generic;needs_adapter;0;2027-01-01T08:19:43.695634+00:00;0;False
-majolicamuseum.ru;Майолики, художественный музей;generic;needs_adapter;0;2027-01-01T08:19:44.004123+00:00;0;False
-maketmoskvy.ru;Макет Москвы, выставочный центр;generic;needs_adapter;0;2027-01-01T08:19:44.140854+00:00;0;False
-artplay.ru;Малый выставочный зал;generic;needs_adapter;0;2027-01-01T08:19:44.319179+00:00;0;False
-clck.ru;Марс, центр современного искусства;generic;needs_adapter;0;2027-01-01T08:19:45.011627+00:00;0;False
-icom-russia.com;Международный совет музеев;generic;needs_adapter;0;2027-01-01T08:19:45.418049+00:00;0;False
-erzia-fond.com;Международный фонд искусств им. Ст.Д. Эрьзи;generic;needs_adapter;0;2027-01-01T08:19:46.015090+00:00;0;False
-maly.ru;Мемориальная квартира А. И. Сумбатова-Южина;generic;needs_adapter;0;2027-01-01T08:19:46.782029+00:00;0;False
-kvartira-belogo.guru.ru;Мемориальная квартира Андрея Белого;generic;needs_adapter;0;2027-01-01T08:19:47.054294+00:00;0;False
-sviatoslav-richter.ru;Мемориальная квартира Святослава Рихтера;generic;unavailable;0;2027-01-01T08:19:47.302469+00:00;1;False
-nrcki.ru;Мемориальный дом-музей академика И.В. Курчатова;generic;unavailable;0;2027-01-01T08:19:47.485250+00:00;1;False
-jivo.chat;Мемориальный дом-музей академика С.П. Королёва;generic;needs_adapter;0;2027-01-01T08:19:48.396438+00:00;0;False
-kosmo-museum.ru;Мемориальный дом-музей академика С.П. Королёва;cards;ok;6;2027-01-01T08:19:49.123501+00:00;0;False
-iep.ru;Мемориальный кабинет Гайдара, музей;generic;needs_adapter;0;2027-01-01T08:19:49.421743+00:00;0;False
-ineos.ac.ru;Мемориальный кабинет-музей академика А.Н. Несмеянова;generic;needs_adapter;0;2027-01-01T08:19:50.358732+00:00;0;False
-museum.ru;Мемориальный кабинет-музей академика А.П. Виноградова;generic;unavailable;0;2027-01-01T08:19:50.852293+00:00;1;False
-scriabinmuseum.ru;Мемориальный музей А. Н. Скрябина;scriabin;ok;75;2027-01-01T08:19:50.971510+00:00;0;False
-evgenia20.ru;Мемориальный музей Евгении Сергеевны Коваленко;generic;needs_adapter;0;2027-01-01T08:19:51.265545+00:00;0;False
-gnesina-museum.com;Мемориальный музей-квартира Е.Ф. Гнесиной;generic;unavailable;0;2027-01-01T08:19:51.997213+00:00;1;False
-timmuseum.timacad.ru;Мемориальный музей-квартира К. А. Тимирязева;generic;unavailable;0;2027-01-01T08:19:52.257184+00:00;1;False
-puppet.ru;Мемориальный музей-квартира С. В. Образцова;generic;needs_adapter;0;2027-01-01T08:19:52.812159+00:00;1;False
-florenskyfond.ru;Мемориальный музей-квартира священника Павла Флоренского;generic;unavailable;0;2027-01-01T08:19:55.586276+00:00;1;False
-culture.ru;МИИТ, дворец культуры;generic;ok;1;2027-01-01T08:19:55.743190+00:00;0;False
-dkmiit.ru;МИИТ, дворец культуры;generic;needs_adapter;0;2027-01-01T08:19:55.997531+00:00;0;False
-fmm.ru;Минералогический музей им. А. Е. Ферсмана;generic;needs_adapter;0;2027-01-01T08:19:57.211817+00:00;0;False
-mgri.ru;Минералогический музей Российского государственного геологоразведочного университета имени С. Орджоникидзе;generic;needs_adapter;0;2027-01-01T08:19:58.527777+00:00;0;False
-chokomuseum.ru;Мишка, музей истории шоколада и какао;generic;needs_adapter;0;2027-01-01T08:19:59.481150+00:00;0;False
-glazunov.ru;Московская государственная картинная галерея народного художника СССР Ильи Глазунова;generic;needs_adapter;0;2027-01-01T08:19:59.593282+00:00;0;False
-marhi.ru;Московский архитектурный институт, музей;generic;needs_adapter;0;2027-01-01T08:20:00.010155+00:00;0;False
-mgdu.dogm.mos.ru;Московский городской дом учителя;generic;needs_adapter;0;2027-01-01T08:20:00.441868+00:00;0;False
-museum.msu.ru;Московский государственный университет им. М.В. Ломоносова, Музей землеведения;generic;needs_adapter;0;2027-01-01T08:20:01.018544+00:00;0;False
-mdn.ru;Московский дом национальностей;generic;needs_adapter;0;2027-01-01T08:20:01.804754+00:00;0;False
-mdx.ru;Московский Дом художника;generic;needs_adapter;0;2027-01-01T08:20:02.314759+00:00;0;False
-moscowzoo.ru;Московский зоопарк, музей;generic;unavailable;0;2027-01-01T08:20:02.448510+00:00;1;False
-moscowdesignmuseum.ru;Московский музей дизайна;generic;needs_adapter;0;2027-01-01T08:20:02.585475+00:00;0;False
-moscow-cat-museum.wixsite.com;Московский Музей Кошки;generic;needs_adapter;0;2027-01-01T08:20:02.805123+00:00;0;False
-museumperfume.ru;Московский музей парфюмерии;generic;needs_adapter;0;2027-01-01T08:20:03.219855+00:00;0;False
-mmoma.ru;Московский музей современного искусства;cards;ok;11;2027-01-01T08:20:03.663618+00:00;0;False
-mmoma.timepad.ru;Московский музей современного искусства;generic;needs_adapter;0;2027-01-01T08:20:05.474118+00:00;0;False
-mosconcert.moscow;Москонцерт, Музыкальная квартира;generic;needs_adapter;0;2027-01-01T08:20:05.691421+00:00;0;False
-warmotors.ru;Моторы войны;generic;needs_adapter;0;2027-01-01T08:20:05.711592+00:00;0;False
-armoury-chamber.kreml.ru;Музеи Московского Кремля, Грановитая палата;generic;unavailable;0;2027-01-01T08:20:06.712154+00:00;1;False
-weliycenter.ru;Музей;generic;needs_adapter;0;2027-01-01T08:20:07.878133+00:00;0;False
-mlrz.ru;Музей;generic;needs_adapter;0;2027-01-01T08:20:08.161211+00:00;0;False
-sch717s.mskobr.ru;Музей 157-й Неманской стрелковой дивизии;generic;needs_adapter;0;2027-01-01T08:20:08.294043+00:00;0;False
-sch1246v.mskobr.ru;Музей 295-й стрелковой Херсонской дивизии;generic;unavailable;0;2027-01-01T08:20:08.563778+00:00;1;False
-moscowccc.ru;Музей VI съезда коммунистической партии Китая;generic;unavailable;0;2027-01-01T08:20:08.706875+00:00;1;False
-autostory.pro;Музей автомобильных историй;generic;needs_adapter;0;2027-01-01T08:20:09.094679+00:00;0;False
-teatrarmii.ru;Музей академического театра Российской армии;generic;needs_adapter;0;2027-01-01T08:20:10.044975+00:00;0;False
-mvk.academy-andriaka.ru;Музей акварели;generic;needs_adapter;0;2027-01-01T08:20:11.229531+00:00;0;False
-academy-andriaka.ru;Музей акварели;generic;needs_adapter;0;2027-01-01T08:20:11.899133+00:00;0;False
-academy.andriaka.ru;Музей акварели;generic;needs_adapter;0;2027-01-01T08:20:12.022385+00:00;0;False
-andriaka.ru;Музей акварели;generic;needs_adapter;0;2027-01-01T08:20:12.022385+00:00;0;False
-muz-alp.ru;Музей альпинизма;generic;needs_adapter;0;2027-01-01T08:20:12.600656+00:00;0;False
-antropos.msu.ru;Музей антропологии им. Д.Н. Анучина;generic;unavailable;0;2027-01-01T08:20:13.271626+00:00;1;False
-баронмюнхаузен.рф;Музей барона Мюнхгаузена;generic;unavailable;0;2027-01-01T08:20:13.555820+00:00;1;False
-gym1636u.mskobr.ru;Музей боевой славы 327-й авиадивизии 4-й воздушной армии;generic;needs_adapter;0;2027-01-01T08:20:14.377310+00:00;0;False
-gym1507uz.mskobr.ru;Музей боевой славы 43-й армии;generic;unavailable;0;2027-01-01T08:20:14.986384+00:00;1;False
-sch-mr.mskobr.ru;Музей боевой славы 6-го гвардейского механизированного корпуса 4-й танковой армии;generic;unavailable;0;2027-01-01T08:20:15.102730+00:00;1;False
-museumdal.ru;Музей В. И. Даля;generic;needs_adapter;0;2027-01-01T08:20:15.660380+00:00;0;False
-manufactura-mi.ru;Музей ватной игрушки;generic;needs_adapter;0;2027-01-01T08:20:15.884290+00:00;0;False
-toysmk.ru;Музей ватной игрушки;generic;needs_adapter;0;2027-01-01T08:20:16.364428+00:00;0;False
-museum-vf.ru;Музей военной формы;generic;needs_adapter;0;2027-01-01T08:20:17.348987+00:00;1;False
-rvio.histrf.ru;Музей военной формы;generic;needs_adapter;0;2027-01-01T08:20:18.467330+00:00;0;False
-msk.musbot.ru;Музей Восстания Машин;generic;needs_adapter;0;2027-01-01T08:20:18.629753+00:00;0;False
-watchmuseum.ru;Музей времени и часов;generic;needs_adapter;0;2027-01-01T08:20:18.855028+00:00;1;False
-museum.viam.ru;Музей Всероссийского института авиационных материалов;generic;needs_adapter;0;2027-01-01T08:20:19.966079+00:00;0;False
-victorymuseum.ru;Музей Г.О.Р.А.;cards;ok;10;2027-01-01T08:20:20.810033+00:00;0;False
-10.garagemca.org;Музей Гараж;generic;needs_adapter;0;2027-01-01T08:20:20.947091+00:00;0;False
-xn--80afcsrlra.xn--p1ai;Музей Гарри Поттера, интерактивная выставка;generic;needs_adapter;0;2027-01-01T08:20:21.684735+00:00;0;False
-ippo.ru;Музей генерал-губернатора Москвы Великого князя Сергея Александровича и истории Императорского православного палестинского общества;generic;needs_adapter;0;2027-01-01T08:20:22.322586+00:00;0;False
-kghmuseum.ru;Музей городского хозяйства Москвы;generic;needs_adapter;0;2027-01-01T08:20:22.485321+00:00;0;False
-xn----7sbabalfgj4as1arld1aqs8v.xn--p1ai;Музей декоративно-прикладного и промышленного искусства, МГХПА им. С.Г. Строганова;generic;needs_adapter;0;2027-01-01T08:20:23.265817+00:00;0;False
-kustari.net;Музей деревянной игрушки;generic;unavailable;0;2027-01-01T08:20:23.568401+00:00;1;False
-cdm-moscow.ru;Музей детства;generic;needs_adapter;0;2027-01-01T08:20:23.617199+00:00;0;False
-audioguide.cdm-moscow.ru;Музей детства;generic;needs_adapter;0;2027-01-01T08:20:24.657484+00:00;0;False
-ugolokdurova.ru;Музей династии Дурова;generic;needs_adapter;0;2027-01-01T08:20:25.452449+00:00;1;False
-museum-ksrk.ru;Музей дома культуры Всероссийского общества слепых;generic;unavailable;0;2027-01-01T08:20:25.595455+00:00;1;False
-ksrk.ru;Музей дома культуры Всероссийского общества слепых;generic;needs_adapter;0;2027-01-01T08:20:26.336960+00:00;0;False
-parcom.ru;Музей ЗАО МОФ Парижская коммуна;generic;needs_adapter;0;2027-01-01T08:20:27.325901+00:00;0;False
-zverevcenter.ru;Музей Зверевский центр современного искусства;generic;needs_adapter;0;2027-01-01T08:20:27.894413+00:00;0;False
-zelmuseum.ru;Музей Зеленограда;generic;ok;20;2027-01-01T08:20:28.095250+00:00;0;False
-cosmos.msu.ru;Музей землеведения Московского государственного университета имени М.В. Ломоносова;generic;needs_adapter;0;2027-01-01T08:20:28.270413+00:00;0;False
-mes.msu.ru;Музей землеведения Московского государственного университета имени М.В. Ломоносова;generic;needs_adapter;0;2027-01-01T08:20:28.975817+00:00;0;False
-msu.ru;Музей землеведения Московского государственного университета имени М.В. Ломоносова;generic;needs_adapter;0;2027-01-01T08:20:29.181743+00:00;0;False
-magistrvv.com;Музей изобразительного и декоративно-прикладного искусства Хайрулова В2;generic;unavailable;0;2027-01-01T08:20:29.450982+00:00;1;False
-museyfondn2.ru;Музей Императора Николая II;generic;needs_adapter;0;2027-01-01T08:20:29.890957+00:00;0;False
-timacad.ru;Музей Индустриализации Земледелия им. В.П. Горячкина;generic;needs_adapter;0;2027-01-01T08:20:29.996716+00:00;0;False
-khrunichevmuseum.tilda.ws;Музей истории;generic;needs_adapter;0;2027-01-01T08:20:30.679381+00:00;0;False
-voginfo.ru;Музей истории ВОГ;generic;needs_adapter;0;2027-01-01T08:20:30.963798+00:00;0;False
-mosparks.ru;Музей истории военно-морского флота;generic;ok;31;2027-01-01T08:20:31.019249+00:00;0;False
-gmig.ru;Музей истории ГУЛАГа;generic;unavailable;0;2027-01-01T08:20:31.245577+00:00;1;False
-mievr.ru;Музей истории евреев в России;generic;needs_adapter;0;2027-01-01T08:20:31.497152+00:00;0;False
-niitp.ru;Музей истории и технических достижений НИИ ТП;generic;needs_adapter;0;2027-01-01T08:20:32.841854+00:00;0;False
-hm.msu.ru;Музей истории МГУ имени М.В. Ломоносова;generic;needs_adapter;0;2027-01-01T08:20:33.707185+00:00;0;False
-museum.historymed.ru;Музей истории медицины МГМСУ имени А. И. Евдокимова;generic;needs_adapter;0;2027-01-01T08:20:33.911712+00:00;1;False
-sechenov.ru;Музей истории медицины первого Московского государственного медицинского университета им. И.М. Сеченова;generic;unavailable;0;2027-01-01T08:20:36.033022+00:00;1;False
-monikiweb.ru;Музей истории МОНИКИ;generic;needs_adapter;0;2027-01-01T08:20:36.485647+00:00;0;False
-miit.ru;Музей истории Московского государственного университета путей сообщения;generic;needs_adapter;0;2027-01-01T08:20:37.189951+00:00;0;False
-pkb1.ru;Музей истории Московской городской психиатрической больницы им. Н.А. Алексеева;generic;needs_adapter;0;2027-01-01T08:20:37.508283+00:00;0;False
-mosenergo-museum.ru;Музей истории Мосэнерго;generic;needs_adapter;0;2027-01-01T08:20:38.203606+00:00;0;False
-mint.museum;Музей истории науки и техники;generic;needs_adapter;0;2027-01-01T08:20:38.595841+00:00;2;False
-mospolytech.ru;Музей истории полиграфии, книгоиздания и МГУП им. Ивана Федорова;generic;needs_adapter;0;2027-01-01T08:20:39.832851+00:00;0;False
-prostarover.ru;Музей истории Преображенского старообрядческого монастыря;generic;needs_adapter;0;2027-01-01T08:20:40.202567+00:00;0;False
-mos-gaz.ru;Музей истории развития газового хозяйства;generic;needs_adapter;0;2027-01-01T08:20:40.430915+00:00;0;False
-museum-vnukovo.ru;Музей истории района Внуково;generic;needs_adapter;0;2027-01-01T08:20:40.570861+00:00;0;False
-gubkin.ru;Музей истории Российского государственного университета нефти и газа им. И.М. Губкина;generic;unavailable;0;2027-01-01T08:20:41.538319+00:00;1;False
-sokolniki.mirchocolat.ru;Музей Истории Русского Шоколада Сокольники;generic;needs_adapter;0;2027-01-01T08:20:42.073473+00:00;0;False
-rea.ru;Музей истории РЭУ имени Г. В. Плеханова;generic;ok;2;2027-01-01T08:20:42.231914+00:00;0;False
-telhistory.ru;Музей истории телефона;generic;needs_adapter;0;2027-01-01T08:20:42.718074+00:00;0;False
-museum-shchapovo.msk.muzkult.ru;Музей истории усадьбы Александрово-Щапово;generic;unavailable;0;2027-01-01T08:20:43.874835+00:00;1;False
-agios-nicolos.ru;Музей истории храма и Первой мировой войны;generic;needs_adapter;0;2027-01-01T08:20:44.440407+00:00;1;False
-sevastopolets-moskva.ru;Музей истории Черноморского флота;generic;needs_adapter;0;2027-01-01T08:20:44.754561+00:00;0;False
-mirpaustowskogo.ru;Музей К. Г. Паустовского;generic;needs_adapter;0;2027-01-01T08:20:44.940268+00:00;1;False
-museumkadashi.com;Музей Кадашёвская слобода;generic;unavailable;0;2027-01-01T08:20:45.618837+00:00;1;False
-музейкарамели.рф;Музей Карамели;generic;unavailable;0;2027-01-01T08:20:46.389225+00:00;1;False
-museikino.ru;Музей кино;generic;unavailable;0;2027-01-01T08:20:46.498612+00:00;1;False
-mosfilm.ru;Музей киноконцерна Мосфильм;generic;needs_adapter;0;2027-01-01T08:20:47.510945+00:00;0;False
-nomadic.ru;Музей кочевой культуры;generic;needs_adapter;0;2027-01-01T08:20:47.770746+00:00;0;False
-redcross.ru;Музей красного креста;generic;needs_adapter;0;2027-01-01T08:20:48.656103+00:00;0;False
-museum.redcross.ru;Музей красного креста;generic;needs_adapter;0;2027-01-01T08:20:49.685347+00:00;0;False
-cryptography-museum.ru;Музей криптографии;generic;needs_adapter;0;2027-01-01T08:20:49.838348+00:00;0;False
-tuzova.com;Музей кукол Barbie;generic;needs_adapter;0;2027-01-01T08:20:50.236431+00:00;0;False
-brickstar.ru;Музей Лего Brick Star;generic;needs_adapter;0;2027-01-01T08:20:50.279763+00:00;1;False
-bulgakovmuseum.ru;Музей М. А. Булгакова;bulgakov;ok;22;2027-01-01T08:20:50.952627+00:00;0;False
-magicmuseum.ru;Музей магии;generic;needs_adapter;0;2027-01-01T08:20:51.879057+00:00;0;False
-moskva-tr.gazprom.ru;Музей магистрального транспорта газа;generic;unavailable;0;2027-01-01T08:20:53.365601+00:00;1;False
-museum.histrf.ru;Музей Московских стрельцов Стрелецкие палаты;generic;needs_adapter;0;2027-01-01T08:20:53.767996+00:00;0;False
-museumrvio.ru;Музей Московских стрельцов Стрелецкие палаты;generic;needs_adapter;0;2027-01-01T08:20:54.156174+00:00;0;False
-mosmetro.ru;Музей Московского метрополитена;generic;needs_adapter;0;2027-01-01T08:20:54.450393+00:00;0;False
-mof.group;Музей Московской оружейной фабрики БР. Юдиныхъ с 1827г;generic;unavailable;0;2027-01-01T08:20:55.065451+00:00;1;False
-sch2093.mskobr.ru;Музей Моё Отечество;generic;needs_adapter;0;2027-01-01T08:20:55.424401+00:00;0;False
-mpgu.su;Музей МПГУ;generic;needs_adapter;0;2027-01-01T08:20:56.584971+00:00;1;False
-мпгу.рф;Музей МПГУ;generic;needs_adapter;0;2027-01-01T08:20:57.178249+00:00;0;False
-poiskovikirf.ru;Музей Неизвестный солдат;generic;unavailable;0;2027-01-01T08:20:58.822317+00:00;1;False
-xn--b1agahljhp0c.xn--p1ai;Музей необычных велосипедов;generic;unavailable;0;2027-01-01T08:20:59.099753+00:00;1;False
-веломузей.рф;Музей необычных велосипедов;generic;unavailable;0;2027-01-01T08:21:00.492102+00:00;1;False
-sklif.mos.ru;Музей НИИ скорой помощи им. Н.В. Склифосовского;generic;needs_adapter;0;2027-01-01T08:21:00.573906+00:00;0;False
-misis.ru;Музей Ниту Мисис;generic;unavailable;0;2027-01-01T08:21:02.197614+00:00;1;False
-brykina.com;Музей нонконформизма;generic;needs_adapter;0;2027-01-01T08:21:03.919649+00:00;0;False
-mnk.coinmuseum.ru;Музей нумизматики;generic;unavailable;0;2027-01-01T08:21:04.029097+00:00;1;False
-coinmuseum.ru;Музей нумизматики;generic;needs_adapter;0;2027-01-01T08:21:05.292224+00:00;0;False
-museumofillusions.moscow;Музей оптических иллюзий;generic;needs_adapter;0;2027-01-01T08:21:05.503191+00:00;0;False
-tupolev.ru;Музей опытного конструкторского бюро А. Н. Туполева;generic;unavailable;0;2027-01-01T08:21:07.747173+00:00;1;False
-museum-trotter.ru;Музей Орловского рысака и русской тройки;generic;needs_adapter;0;2027-01-01T08:21:08.477696+00:00;0;False
-podval-museum.ru;Музей Оружейный подвал;generic;needs_adapter;0;2027-01-01T08:21:10.245087+00:00;0;False
-moscowarmsmuseum.ru;Музей оружия;generic;needs_adapter;0;2027-01-01T08:21:10.715000+00:00;0;False
-surl.li;Музей Отечественной войны 1812 года;generic;needs_adapter;0;2027-01-01T08:21:10.984295+00:00;0;False
-rors.ru;Музей охоты и рыболовства;generic;needs_adapter;0;2027-01-01T08:21:10.992330+00:00;0;False
-music-museum.ru;Музей П.И. Чайковский и Москва;generic;needs_adapter;19;2027-01-01T08:21:11.305712+00:00;2;True
-museum.lihov6.ru;Музей памяти новомучеников и исповедников Российских;generic;needs_adapter;0;2027-01-01T08:21:12.094637+00:00;0;False
-park.sokolniki.com;Музей парка Сокольники;generic;unavailable;0;2027-01-01T08:21:13.224484+00:00;1;False
-printmuseum.ru;Музей Печатной графики;generic;needs_adapter;0;2027-01-01T08:21:13.754896+00:00;0;False
-gopinball.ru;Музей Пинбола GoPinball;generic;needs_adapter;0;2027-01-01T08:21:13.837515+00:00;0;False
-sch1161.mskobr.ru;Музей писателя Е. Л. Войскунского;generic;needs_adapter;0;2027-01-01T08:21:14.517051+00:00;0;False
-pokrov-monastir.ru;Музей Покровского монастыря и Блаженной Матроны Московской;generic;needs_adapter;0;2027-01-01T08:21:15.184058+00:00;0;False
-muzeydela.ru;Музей предпринимателей, меценатов и благотворителей;generic;needs_adapter;0;2027-01-01T08:21:15.760344+00:00;0;False
-museum.pkb4.ru;Музей Преображенской больницы;generic;needs_adapter;0;2027-01-01T08:21:16.147003+00:00;0;False
-pkb4.ru;Музей Преображенской больницы;generic;needs_adapter;0;2027-01-01T08:21:17.258558+00:00;0;False
-mosecopros.ru;Музей природы, экоцентр;generic;needs_adapter;0;2027-01-01T08:21:18.610961+00:00;0;False
-profiling.museum;Музей профайлинга;generic;needs_adapter;0;2027-01-01T08:21:19.111392+00:00;0;False
-mpomos.ru;Музей профессионального образования города Москвы;generic;needs_adapter;0;2027-01-01T08:21:19.426632+00:00;0;False
-gingerbread-msk.ru;Музей Пряника;generic;needs_adapter;0;2027-01-01T08:21:19.709082+00:00;0;False
-музей-пряник.рф;Музей Пряника;generic;needs_adapter;0;2027-01-01T08:21:19.828919+00:00;0;False
-xn--c1adffbadreybi0ax0b.xn--p1ai;Музей психологии, дефектологии и логопедии;generic;needs_adapter;0;2027-01-01T08:21:20.004140+00:00;0;False
-музейпсихологии.рф;Музей психологии, дефектологии и логопедии;generic;needs_adapter;0;2027-01-01T08:21:20.211718+00:00;0;False
-plmusey.narod.ru;Музей путешествий и паломничества по святым местам;generic;needs_adapter;0;2027-01-01T08:21:20.683617+00:00;0;False
-castle.moscow;Музей Ратной Истории г. Москвы;generic;ok;12;2027-01-01T08:21:21.141534+00:00;0;False
-roerichsmuseum.ru;Музей Рерихов;generic;unavailable;0;2027-01-01T08:21:21.307261+00:00;3;False
-museum.rmapo.ru;Музей РМАНПО;generic;needs_adapter;0;2027-01-01T08:21:21.690537+00:00;0;False
-rudn.ru;Музей Российского университета дружбы народов;generic;needs_adapter;0;2027-01-01T08:21:21.737340+00:00;1;False
-guslimuseum.ru;Музей русских гуслей и китайского гуциня;generic;needs_adapter;0;2027-01-01T08:21:21.892180+00:00;0;False
-moseparh.ru;Музей Русского Афона;generic;needs_adapter;0;2027-01-01T08:21:23.485448+00:00;0;False
-rusimp.su;Музей русского импрессионизма;generic;needs_adapter;0;2027-01-01T08:21:23.537098+00:00;0;False
-mirekmuseum.ru;Музей русской гармоники Альфреда Мирека;generic;needs_adapter;0;2027-01-01T08:21:25.037813+00:00;0;False
-new.russikona.ru;Музей русской иконы им. Михаила Абрамова;generic;needs_adapter;0;2027-01-01T08:21:25.206179+00:00;0;False
-kuzminki-msk.ru;Музей русской усадебной культуры Усадьба князей Голицыных Влахернское-Кузьминки;generic;unavailable;0;2027-01-01T08:21:26.641535+00:00;1;False
-sadovoekoltso.com;Музей Садовое кольцо;generic;unavailable;0;2027-01-01T08:21:27.836622+00:00;1;False
-gemmuseum.ru;Музей Самоцветы;generic;needs_adapter;0;2027-01-01T08:21:28.381427+00:00;0;False
-museum-light.bl-g.ru;Музей света;generic;needs_adapter;0;2027-01-01T08:21:28.929682+00:00;0;False
-mos03.ru;Музей скорой помощи, Станция скорой и неотложной медицинской помощи им. Пучкова А.С.;generic;needs_adapter;0;2027-01-01T08:21:29.773503+00:00;0;False
-museum-slav.com;Музей славянской культуры им. Константина Васильева;generic;needs_adapter;0;2027-01-01T08:21:30.443306+00:00;0;False
-dogmuseum.ru;Музей собаки;generic;ok;2;2027-01-01T08:21:30.516951+00:00;0;False
-mus-col.com;Музей Собрание;generic;needs_adapter;0;2027-01-01T08:21:30.714798+00:00;0;False
-15kop.ru;Музей советских игровых автоматов;generic;needs_adapter;0;2027-01-01T08:21:30.954157+00:00;0;False
-xn--80adgdranccsaibe8bu0mvc.xn--p1ai;Музей современной оловянной военно-исторической миниатюры;generic;unavailable;0;2027-01-01T08:21:31.755462+00:00;3;False
-hram-ks.ru;Музей создания Алексеевского монастыря;generic;needs_adapter;0;2027-01-01T08:21:32.288717+00:00;0;False
-souzmultpark.ru;Музей Союзмультфильма;generic;needs_adapter;0;2027-01-01T08:21:32.491033+00:00;1;False
-cska.ru;Музей спортивной славы ЦСКА;generic;needs_adapter;0;2027-01-01T08:21:32.777605+00:00;0;False
-mosmuseumussr.ru;Музей СССР;generic;needs_adapter;0;2027-01-01T08:21:33.762965+00:00;0;False
-armenianchurch.ru;Музей Тапан;generic;needs_adapter;0;2027-01-01T08:21:33.897128+00:00;0;False
-sculptura.ru;Музей Творческое наследие академика Юрия Орехова;generic;needs_adapter;0;2027-01-01T08:21:33.988168+00:00;0;False
-tvartsmuseum.ru;Музей телевизионного искусства;generic;needs_adapter;0;2027-01-01T08:21:34.666635+00:00;0;False
-muzeytemnoty.ru;Музей темноты;generic;needs_adapter;0;2027-01-01T08:21:35.280874+00:00;0;False
-muzeyvtemnote.ru;Музей темноты;generic;needs_adapter;0;2027-01-01T08:21:35.355071+00:00;0;False
-apple-museum.ru;Музей техники Apple;generic;needs_adapter;0;2027-01-01T08:21:35.837295+00:00;0;False
-dollmuseum.ru;Музей уникальных кукол;generic;needs_adapter;0;2027-01-01T08:21:36.339955+00:00;0;False
-xn----8sbacgokdt1a3a6c.xn--p1ai;Музей уральских сказов;generic;needs_adapter;0;2027-01-01T08:21:36.633910+00:00;0;False
-музей-бажова.рф;Музей уральских сказов;generic;needs_adapter;0;2027-01-01T08:21:36.786450+00:00;0;False
-fabrikacci.com;Музей фабрики;generic;needs_adapter;0;2027-01-01T08:21:38.986030+00:00;0;False
-fa.ru;Музей Финансового университета;generic;unavailable;0;2027-01-01T08:21:40.611074+00:00;1;False
-magic2.ru;Музей фокусов;generic;needs_adapter;0;2027-01-01T08:21:40.710869+00:00;0;False
-kosygin-rgu.ru;Музей художественного текстиля и костюма РГУ им. А. Н. Косыгина;generic;unavailable;0;2027-01-01T08:21:41.666743+00:00;1;False
-feina.ru;Музей чизкейка;generic;unavailable;0;2027-01-01T08:21:41.806119+00:00;1;False
-centralchessclub.ru;Музей шахмат;generic;needs_adapter;0;2027-01-01T08:21:41.964521+00:00;0;False
-ruchess.ru;Музей шахмат;generic;needs_adapter;0;2027-01-01T08:21:42.009492+00:00;0;False
-knigoluby.ru;Музей экслибриса и миниатюрной книги;generic;needs_adapter;0;2027-01-01T08:21:42.951131+00:00;0;False
-exlibrismuseum.org;Музей экслибриса и миниатюрной книги;generic;needs_adapter;0;2027-01-01T08:21:42.963131+00:00;0;False
-lectoriumart.ru;Музей экслибриса и миниатюрной книги;generic;needs_adapter;0;2027-01-01T08:21:44.536485+00:00;2;False
-museum.rgub.ru;Музей электронной книги;generic;needs_adapter;0;2027-01-01T08:21:45.156818+00:00;0;False
-museumofemotions.ru;Музей эмоций;generic;unavailable;0;2027-01-01T08:21:45.957677+00:00;1;False
-mus-school1086.ucoz.ru;Музей этнокультуры Кореи;generic;needs_adapter;0;2027-01-01T08:21:46.011707+00:00;0;False
-fond-nikulin.ru;Музей Ю. В. Никулина;generic;needs_adapter;0;2027-01-01T08:21:46.067234+00:00;0;False
-museum.festival15.ru;Музей Ю.В.Никулина, центр содействия семейному воспитанию;generic;needs_adapter;0;2027-01-01T08:21:46.649947+00:00;0;False
-xn--c1arjr.xn--p1ai;Музей, МПГУ им. М.А. Шолохова;generic;needs_adapter;0;2027-01-01T08:21:47.006844+00:00;0;False
-nffedorov.ru;Музей-библиотека им Н.Ф. Фёдорова;generic;needs_adapter;0;2027-01-01T08:21:47.644413+00:00;0;False
-museum.imli.ru;Музей-квартира А.М. Горького;generic;needs_adapter;0;2027-01-01T08:21:47.727362+00:00;0;False
-um.mos.ru;Музей-квартира академика Н.Д. Зелинского;generic;needs_adapter;0;2027-01-01T08:21:47.793829+00:00;0;False
-rutube.ru;Музей-квартира В. Н. Плучека;generic;needs_adapter;0;2027-01-01T08:21:48.836507+00:00;0;False
-gnesin-academy.ru;Музей-квартира Е. Ф. Гнесиной;generic;needs_adapter;0;2027-01-01T08:21:50.339795+00:00;0;False
-vakhtangov.ru;Музей-квартира Е.Б. Вахтангова;generic;needs_adapter;0;2027-01-01T08:21:50.375849+00:00;0;False
-sytin-museum.ru;Музей-квартира И. Д. Сытина;generic;needs_adapter;0;2027-01-01T08:21:50.468195+00:00;0;False
-librarystd.ru;Музей-квартира Народных артистов СССР Б.М. Тенина и Л.П. Сухаревской, филиал ЦНБ СТД РФ;generic;unavailable;0;2027-01-01T08:21:50.946903+00:00;3;False
-rubankov.ru;Музей-мастерская 1000 топоров;generic;needs_adapter;0;2027-01-01T08:21:51.304566+00:00;0;False
-small_museums_near.tretyakovgallery.ru;Музей-мастерская А.С. Голубкиной;generic;unavailable;0;2027-01-01T08:21:52.518587+00:00;1;False
-gurchenko.ru;Музей-мастерская Людмилы Гурченко;generic;needs_adapter;0;2027-01-01T08:21:53.232024+00:00;0;False
-moscowmanege.ru;Музей-мастерская народного художника СССР Д.А. Налбандяна;generic;needs_adapter;0;2027-01-01T08:21:53.597611+00:00;0;False
-puzzlemuseum.ru;Музей-студия головоломок;generic;unavailable;0;2027-01-01T08:21:54.089463+00:00;1;False
-lublino-palace.ru;Музей-усадьба Люблино;generic;unavailable;0;2027-01-01T08:21:54.286107+00:00;1;False
-mahm.ru;Музей-усадьба Муравьёвых-Апостолов;generic;needs_adapter;0;2027-01-01T08:21:55.084569+00:00;0;False
-31-12.рф;Музей-фабрика ёлочных игрушек;generic;needs_adapter;0;2027-01-01T08:21:55.348059+00:00;0;False
-mai.ru;Музейно-выставочный комплекс Московского авиационного института;generic;unavailable;0;2027-01-01T08:21:55.871306+00:00;3;False
-computer-museum.ru;Музейно-выставочный центр национальной микроэлектроники им. А.И. Шокина;generic;needs_adapter;0;2027-01-01T08:21:56.442551+00:00;0;False
-rrl-museum.cqham.ru;Музейный комплекс радиоэлектроники;generic;needs_adapter;0;2027-01-01T08:21:56.656962+00:00;0;False
-dostoevskyworld.ru;Музейный центр Московский дом Достоевского;generic;needs_adapter;0;2027-01-01T08:21:56.852749+00:00;0;False
-mamm-mdf.ru;Мультимедиа арт музей;cards;ok;54;2027-01-01T08:21:56.957476+00:00;0;False
-zhukovskymuseum.ru;Научно-мемориальный музей Н.Е. Жуковского;generic;needs_adapter;0;2027-01-01T08:21:57.007200+00:00;0;False
-portret.ru;Национальная портретная галерея;generic;needs_adapter;0;2027-01-01T08:21:57.571155+00:00;0;False
-irioh.ru;НИИ медицины труда им. академика Н.Ф. Измерова, музей истории гигиены труда и профпатологии;generic;needs_adapter;0;2027-01-01T08:21:57.600816+00:00;0;False
-ase-ec.ru;НИКИМТ-Атомстрой, музей;generic;unavailable;0;2027-01-01T08:21:59.295274+00:00;1;False
-nimamuseum.com;Нима;generic;unavailable;0;2027-01-01T08:21:59.649191+00:00;1;False
-hse.ru;НИУ ВШЭ, центр истории и социологии Второй мировой войны и ее последствий;generic;unavailable;0;2027-01-01T08:22:00.144695+00:00;1;False
-centervnl.ru;Обычные люди, пространство;generic;needs_adapter;0;2027-01-01T08:22:01.828980+00:00;0;False
-ognimos.ru;Огни Москвы;generic;needs_adapter;0;2027-01-01T08:22:02.841415+00:00;0;False
-nosov.rgub.ru;Особняк купца В.Д. Носова, историко-культурный центр;generic;needs_adapter;0;2027-01-01T08:22:03.250669+00:00;0;False
-rgub.ru;Особняк купца В.Д. Носова, историко-культурный центр;generic;needs_adapter;0;2027-01-01T08:22:03.578340+00:00;1;False
-xn----7sbbdcuwkodph3b5esd.xn--p1ai;Особняк-Небылица;generic;needs_adapter;0;2027-01-01T08:22:03.611976+00:00;0;False
-ostankino.kuskovo.ru;Останкино и Кусково, государственный музей-заповедник;generic;needs_adapter;0;2027-01-01T08:22:03.727248+00:00;0;False
-ostankino-museum.ru;Останкино, усадьба;generic;needs_adapter;0;2027-01-01T08:22:04.031615+00:00;1;False
-tvtower.ru;Останкинская телебашня;generic;needs_adapter;0;2027-01-01T08:22:04.182053+00:00;2;False
-polymus.ru;Открытые коллекции, Политехнический музей;generic;needs_adapter;0;2027-01-01T08:22:05.087973+00:00;0;False
-ochakovo.ru;Очаково, музей традиционных русских напитков;generic;needs_adapter;0;2027-01-01T08:22:05.188890+00:00;0;False
-transport.mos.ru;Павильон Московского транспорта;generic;needs_adapter;0;2027-01-01T08:22:05.276613+00:00;0;False
-znanie.vdnh.ru;Павильон Рабочий и колхозница;generic;unavailable;0;2027-01-01T08:22:06.207961+00:00;1;False
-expocentr.ru;Павильон № 5;generic;needs_adapter;0;2027-01-01T08:22:08.750247+00:00;0;False
-myhistorypark.ru;Павильон № 57 Россия — моя история;generic;needs_adapter;0;2027-01-01T08:22:09.400997+00:00;0;False
-berizaryad.ru;Павильон № 61. Выставка Лев Толстой. Война и мир. Ожившие страницы;generic;needs_adapter;0;2027-01-01T08:22:09.759769+00:00;0;False
-balletcenter.ru;Павильон № 62 Международный центр балета;generic;needs_adapter;0;2027-01-01T08:22:09.840317+00:00;0;False
-innoagency.ru;Павильон №37 Центр ассистивных технологий Феникс;generic;needs_adapter;0;2027-01-01T08:22:10.232267+00:00;0;False
-palaty.moscow;Палаты на Льва Толстого;generic;needs_adapter;0;2027-01-01T08:22:11.060063+00:00;0;False
-paleo.ru;Палеонтологический музей им. Ю. А. Орлова;generic;needs_adapter;0;2027-01-01T08:22:11.860593+00:00;0;False
-mama-nanik.ru;Памирский дом, этнический музей;generic;needs_adapter;0;2027-01-01T08:22:12.209961+00:00;0;False
-bapark.ru;Парк культуры и отдыха, администрация;generic;needs_adapter;0;2027-01-01T08:22:13.537777+00:00;0;False
-patriarchs-palace.kreml.ru;Патриаршие палаты;generic;unavailable;0;2027-01-01T08:22:13.941688+00:00;1;False
-fxxc.ru;Патриарший музей церковного искусства;generic;needs_adapter;0;2027-01-01T08:22:14.430831+00:00;0;False
-patriarchia.ru;Патриарший музей церковного искусства;generic;needs_adapter;0;2027-01-01T08:22:15.129904+00:00;0;False
-planetarium-cc.moscow;Планетарий Центрального дома Российской армии им. М. Фрунзе;generic;needs_adapter;0;2027-01-01T08:22:15.567423+00:00;0;False
-posusecam.ru;По сусекам, музей русского быта;generic;needs_adapter;0;2027-01-01T08:22:15.721891+00:00;0;False
-welcome.zaryadyepark.ru;Подземный музей;generic;needs_adapter;0;2027-01-01T08:22:16.092203+00:00;0;False
-poezddedamoroza.ru;Поезд Деда мороза;generic;needs_adapter;0;2027-01-01T08:22:16.295793+00:00;0;False
-museum-williams.ru;Почвенно-агрономический музей им. В. Р. Вильямса;generic;unavailable;0;2027-01-01T08:22:16.849866+00:00;1;False
-hramkv.ru;Православный духовно-культурный центр при храме святого равноапостольного князя Владимира в Тушине;generic;needs_adapter;0;2027-01-01T08:22:17.710165+00:00;1;False
-xn--b1acebhjbdcjdo3ad7ahdrlp9h.xn--p1ai;Прекрасное далеко, музей советской игрушки;generic;needs_adapter;0;2027-01-01T08:22:17.974106+00:00;0;False
-rkk-museum.ru;Радиомузей Валерия Громова;generic;needs_adapter;0;2027-01-01T08:22:18.338200+00:00;0;False
-робостанция.рф;Робостанция;generic;needs_adapter;0;2027-01-01T08:22:18.580783+00:00;0;False
-xn--80abwtcbllj6b9f.xn--p1ai;Робостанция, научно-развлекательная выставка;generic;needs_adapter;0;2027-01-01T08:22:18.701979+00:00;0;False
-rozaeinema.ru;Роза Эйнема, музей истории кондитерской фабрики;generic;needs_adapter;0;2027-01-01T08:22:19.536040+00:00;0;False
-glazunov-academy.ru;Российская академия живописи, ваяния и зодчества Ильи Глазунова, музей;generic;needs_adapter;0;2027-01-01T08:22:19.878932+00:00;0;False
-roslesmuseum.ru;Российский музей леса;generic;needs_adapter;0;2027-01-01T08:22:20.607544+00:00;2;False
-medmuseum.ru;Российский музей медицины;generic;needs_adapter;0;2027-01-01T08:22:20.635219+00:00;0;False
-history.rudn.ru;Российский университет дружбы народов им. Патриса Лумумбы, Музей истории РУДН;generic;needs_adapter;0;2027-01-01T08:22:21.349834+00:00;0;False
-gtsolifk.ru;Российский университет спорта ГЦОЛИФК, историко-спортивный музей;generic;needs_adapter;0;2027-01-01T08:22:21.731813+00:00;0;False
-uniconf.ru;Рот Фронт;generic;needs_adapter;0;2027-01-01T08:22:22.128015+00:00;0;False
-igem.ru;Рудно-петрографический музей;generic;needs_adapter;0;2027-01-01T08:22:24.116851+00:00;0;False
-losinyiostrov.ru;Русский быт, экологический центр;generic;needs_adapter;0;2027-01-01T08:22:24.268394+00:00;1;False
-sobyanina.ru;Русский музей детского искусства;generic;needs_adapter;0;2027-01-01T08:22:25.064583+00:00;0;False
-museumruss.ru;Русское средневековье, музейный центр;generic;needs_adapter;0;2027-01-01T08:22:25.390514+00:00;0;False
-rut-miit.ru;РУТ (МИИТ), музей;generic;needs_adapter;0;2027-01-01T08:22:26.909562+00:00;0;False
-muzey-sensorium.ru;Сенсориум, музей в темноте;generic;needs_adapter;0;2027-01-01T08:22:26.953971+00:00;0;False
-levsha-pav10.ru;Сибирский Левша;generic;unavailable;0;2027-01-01T08:22:27.168655+00:00;1;False
-slovo.vdnh.ru;Слово;generic;needs_adapter;0;2027-01-01T08:22:27.488756+00:00;0;False
-assumption-cathedral.kreml.ru;Собор Успения Пресвятой Богородицы;generic;unavailable;0;2027-01-01T08:22:27.579654+00:00;1;False
-lihov6.ru;Соборная палата;generic;needs_adapter;0;2027-01-01T08:22:27.901249+00:00;0;False
-smsport.ru;Современный музей спорта;generic;needs_adapter;0;2027-01-01T08:22:29.252334+00:00;0;False
-oao-sokol.ru;Сокол, музей радиоэлектроники;generic;needs_adapter;0;2027-01-01T08:22:31.063477+00:00;0;False
-tutanhamon.msk.ru;Сокровища гробницы Тутанхамона;generic;needs_adapter;0;2027-01-01T08:22:32.060521+00:00;0;False
-souzmultclub.ru;Союзмультфильм, музей;generic;needs_adapter;0;2027-01-01T08:22:32.362812+00:00;0;False
-kremlin-architectural-ensemble.kreml.ru;Спасская башня;generic;unavailable;0;2027-01-01T08:22:32.697777+00:00;1;False
-artanum.ru;Товарищество живописцев Московского союза художников;generic;needs_adapter;0;2027-01-01T08:22:32.726662+00:00;0;False
-moscow-painters.ru;Товарищество живописцев Московского союза художников;generic;needs_adapter;0;2027-01-01T08:22:32.883103+00:00;0;False
-tradart.ru;ТраDарт;generic;needs_adapter;0;2027-01-01T08:22:33.689211+00:00;0;False
-mif-mira.ru;Традиционные маски и фигуры мира;generic;unavailable;0;2027-01-01T08:22:33.756528+00:00;1;False
-usadbabaryshnikova.aif.ru;Усадьба Барышникова;generic;needs_adapter;0;2027-01-01T08:22:34.845204+00:00;0;False
-usadba.troitsasviblovo.ru;Усадьба Свиблово;generic;needs_adapter;0;2027-01-01T08:22:35.714837+00:00;0;False
-art-cvetaev.ru;Учебный художественный музей им. И. В. Цветаева;generic;needs_adapter;0;2027-01-01T08:22:35.915492+00:00;0;False
-rsuh.ru;Учебный художественный музей им. И. В. Цветаева;generic;needs_adapter;0;2027-01-01T08:22:36.477969+00:00;0;False
-31-12.xn--p1ai;Фабрика ёлочных игрушек, музей;generic;needs_adapter;0;2027-01-01T08:22:36.728432+00:00;0;False
-farfo.ru;Фарфо;generic;needs_adapter;0;2027-01-01T08:22:36.772607+00:00;0;False
-ekaterina-foundation.ru;Фонд культуры Екатерина;generic;needs_adapter;0;2027-01-01T08:22:37.708278+00:00;0;False
-mos-time.ru;Фонд Московское время;generic;needs_adapter;0;2027-01-01T08:22:38.092396+00:00;0;False
-gbsad.ru;Фондовая оранжерея Главного ботанического сада им. Н.В. Цицина РАН;generic;needs_adapter;0;2027-01-01T08:22:38.442616+00:00;1;False
-museum.spartak.com;Футбольный клуб Спартак-Москва, музей;generic;needs_adapter;0;2027-01-01T08:22:38.543813+00:00;0;False
-ordynka.com;Храм иконы Божией Матери всех скорбящих радость на большой Ордынке, музей;generic;needs_adapter;0;2027-01-01T08:22:39.060139+00:00;0;False
-tsar-maket.ru;Царь-макет, музей;generic;needs_adapter;0;2027-01-01T08:22:39.805987+00:00;1;False
-mospriroda.ru;Цветоводство, эколого-просветительский центр;generic;needs_adapter;0;2027-01-01T08:22:41.226451+00:00;0;False
-voznesenskycenter.ru;Центр Вознесенского;generic;ok;9;2027-01-01T08:22:41.730080+00:00;0;False
-artcentre.moscow;Центр искусств Москва;generic;needs_adapter;0;2027-01-01T08:22:43.445029+00:00;2;False
-numexpert.ru;Центр Исследований Культурных Ценностей;generic;needs_adapter;0;2027-01-01T08:22:44.481790+00:00;0;False
-centermars.ru;Центр Современного Искусства М'арс;generic;needs_adapter;0;2027-01-01T08:22:44.642582+00:00;0;False
-cca9.ru;Центр современного искусства №9;generic;unavailable;0;2027-01-01T08:22:45.666882+00:00;1;False
-fabrikacci.ru;Центр творческих индустрий Фабрика;generic;needs_adapter;0;2027-01-01T08:22:47.739269+00:00;0;False
-proektfabrika.ru;Центр творческих индустрий Фабрика;generic;unavailable;0;2027-01-01T08:22:48.167868+00:00;1;False
-icr.su;Центр-музей им. Н.К Рериха, офис;generic;needs_adapter;0;2027-01-01T08:22:48.463524+00:00;0;False
-aviacosmosdom.ru;Центральный дом авиации и космонавтики ДОСААФ России;generic;needs_adapter;0;2027-01-01T08:22:48.675362+00:00;2;False
-cdra.ru;Центральный Дом Российской Армии;generic;needs_adapter;0;2027-01-01T08:22:50.275026+00:00;0;False
-kcvs.ru;Центральный Дом Российской Армии;generic;unavailable;0;2027-01-01T08:22:50.282982+00:00;3;False
-partyhall.ru;Центральный Дом Российской Армии;generic;needs_adapter;0;2027-01-01T08:22:50.313078+00:00;0;False
-rosgvard.ru;Центральный музей войск национальной гвардии Российской Федерации;generic;unavailable;0;2027-01-01T08:22:50.686007+00:00;1;False
-museum.rosguard.gov.ru;Центральный музей войск национальной гвардии Российской Федерации;generic;unavailable;0;2027-01-01T08:22:51.338242+00:00;3;False
-mvd.ru;Центральный музей МВД России;generic;needs_adapter;0;2027-01-01T08:22:51.813927+00:00;0;False
-mchs.gov.ru;Центральный музей МЧС России;generic;needs_adapter;0;2027-01-01T08:22:52.222706+00:00;0;False
-museum.customs.gov.ru;Центральный музей таможенной службы;generic;needs_adapter;0;2027-01-01T08:22:52.461593+00:00;0;False
-park-gorkogo.ru;Центральный парк культуры и отдыха им. М. Горького, Музей;generic;needs_adapter;0;2027-01-01T08:22:53.151366+00:00;0;False
-ps.fsb.ru;Центральный пограничный музей ФСБ России;generic;needs_adapter;0;2027-01-01T08:22:53.488935+00:00;1;False
-ndm-museum.ru;Церковный музей Московской Епархии Русской Православной Церкви;generic;unavailable;0;2027-01-01T08:22:53.768416+00:00;1;False
-holy-robe-deposition-church.kreml.ru;Церковь Положения Ризы Божией Матери;generic;unavailable;0;2027-01-01T08:22:53.904408+00:00;1;False
-teapotland.ru;Чайникландия - Музей удивительных чайников мира;generic;needs_adapter;0;2027-01-01T08:22:55.955609+00:00;0;False
-school.aaii.ru;Школа акварели Сергея Андрияки;generic;needs_adapter;0;2027-01-01T08:22:56.476662+00:00;0;False
-pro100klass.wixsite.com;Школьные годы;generic;needs_adapter;0;2027-01-01T08:22:56.635698+00:00;0;False
-sch2126.mskobr.ru;Школьные годы;generic;unavailable;0;2027-01-01T08:22:57.043874+00:00;1;False
-rusheva.com;Школьный мемориальный музей Нади Рушевой;generic;needs_adapter;0;2027-01-01T08:22:58.398419+00:00;0;False
-sch1770.mskobr.ru;Школьный музей XX века;generic;needs_adapter;0;2027-01-01T08:22:59.561912+00:00;0;False
-xn--e1ahboc1a5byb.xn--d1acj3b;Эйнштейн.дети, музей;generic;needs_adapter;0;2027-01-01T08:23:00.281924+00:00;0;False
-xn--h1abpis6ct.xn--80adxhks;Эйфория, арт-пространство;generic;needs_adapter;0;2027-01-01T08:23:00.371375+00:00;0;False
-ecosborka.ru;ЭкоЦентр Сборка;generic;needs_adapter;0;2027-01-01T08:23:00.539364+00:00;0;False
-ekokuskovo.clients.site;Экоцентр экошкола Кусково;generic;needs_adapter;0;2027-01-01T08:23:00.600689+00:00;0;False
-mihrab.ru;Экскурсионное бюро, Московская Соборная мечеть;generic;needs_adapter;0;2027-01-01T08:23:00.679892+00:00;0;False
-exlibriscafe.ru;ЭксЛибрис;generic;needs_adapter;0;2027-01-01T08:23:01.550655+00:00;0;False
-experimentanium.ru;Экспериментаниум;generic;needs_adapter;0;2027-01-01T08:23:02.178070+00:00;0;False
-kuzpark.ru;Экспозиция меда и пчеловодства;generic;needs_adapter;0;2027-01-01T08:23:02.257949+00:00;0;False
-elysium.ru;Элизиум;generic;needs_adapter;0;2027-01-01T08:23:03.053020+00:00;0;False
-museum.yandex.ru;Яндекс Музей;generic;needs_adapter;0;2027-01-01T08:23:03.783614+00:00;0;False
-yandex.ru;Яндекс Музей;generic;needs_adapter;0;2027-01-01T08:23:03.967274+00:00;0;False
+a-s-t-r-a.ru;A-s-t-r-a;generic;needs_adapter;0;2027-01-02T08:12:57.581729+00:00;0;False
+agencyart.ru;Art ru;generic;needs_adapter;0;2027-01-02T08:12:57.581729+00:00;0;False
+art-story.com;Art Story;generic;needs_adapter;0;2027-01-02T08:12:57.581729+00:00;1;False
+artmaison.moscow;ArtMaison;generic;needs_adapter;0;2027-01-02T08:12:57.581729+00:00;0;False
+kartina-ponomeram-pofoto.ru;Artmix;generic;needs_adapter;0;2027-01-02T08:12:57.581729+00:00;0;False
+azart.moscow;Az/art;generic;needs_adapter;0;2027-01-02T08:12:57.582727+00:00;0;False
+tochkag.net;Bubble Love;generic;needs_adapter;0;2027-01-02T08:12:57.582727+00:00;0;False
+cube.moscow;Cube.Moscow, центр современного искусства;generic;needs_adapter;0;2027-01-02T08:12:57.582727+00:00;0;False
+paleontologia.ru;Era;generic;needs_adapter;0;2027-01-02T08:12:58.314623+00:00;0;False
+fedini.art;Fedini Gallery;generic;needs_adapter;0;2027-01-02T08:12:58.596710+00:00;0;False
+galleryfineart.ru;Fineart Gallery;generic;needs_adapter;0;2027-01-02T08:12:58.696268+00:00;0;False
+frais.ru;Frais, кондитерская фабрика;generic;needs_adapter;0;2027-01-02T08:12:59.221472+00:00;0;False
+garagemca.org;Garage, музей современного искусства;cards;ok;5;2027-01-02T08:12:59.372208+00:00;0;False
+inartibus.org;In Artibus foundation;generic;needs_adapter;0;2027-01-02T08:13:00.721904+00:00;0;False
+luminarx.ru;Luminar-X, иммерсивное арт-пространство;generic;needs_adapter;0;2027-01-02T08:13:01.022499+00:00;0;False
+megabricks.ru;Megabricks, музей Лего;generic;unavailable;0;2027-01-02T08:13:01.758120+00:00;1;False
+melspace.ru;MelSpace;generic;needs_adapter;0;2027-01-02T08:13:01.851242+00:00;0;False
+popupmuseum.art;Pop Up Museum;generic;needs_adapter;0;2027-01-02T08:13:02.238347+00:00;0;False
+sistema.gallery;Sistema Gallery;generic;needs_adapter;0;2027-01-02T08:13:03.210404+00:00;0;False
+msk.smile-park.ru;Smile Park на ВДНХ, музей иллюзий;generic;needs_adapter;0;2027-01-02T08:13:03.392431+00:00;0;False
+vladey.net;Vladey;generic;ok;1;2027-01-02T08:13:03.463686+00:00;0;False
+automuseum.ru;Автомобили мира, музей;generic;needs_adapter;0;2027-01-02T08:13:03.844134+00:00;0;False
+academgorodokmitino.ru;Академгородок Митино;generic;needs_adapter;0;2027-01-02T08:13:04.220623+00:00;0;False
+эйнштейн.дети;Академия Теслы;generic;needs_adapter;0;2027-01-02T08:13:04.457478+00:00;0;False
+gokhran.ru;Алмазный фонд, выставочный зал;generic;needs_adapter;0;2027-01-02T08:13:04.618097+00:00;0;False
+kreml.ru;Алмазный фонд, выставочный зал;generic;needs_adapter;0;2027-01-02T08:13:05.453447+00:00;0;False
+museum.angstrem.ru;Ангстрем;generic;unavailable;0;2027-01-02T08:13:06.029600+00:00;1;False
+ivan-the-great-bell-tower.kreml.ru;Ансамбль колокольни Иван Великий, Московский Кремль;generic;unavailable;0;2027-01-02T08:13:06.552291+00:00;1;False
+tsaritsyno-museum.ru;Ансамбль усадьбы Царицыно, Большой дворец;cards;no_dates;0;2027-01-02T08:13:07.275883+00:00;0;False
+hortus.msu.ru;Аптекарский огород, викторная оранжерея;generic;needs_adapter;0;2027-01-02T08:13:08.850877+00:00;0;False
+artdecomuseum.ru;АР Деко;generic;needs_adapter;0;2027-01-02T08:13:09.754575+00:00;0;False
+goslitmuz.ru;Арка Марка;generic;needs_adapter;0;2027-01-02T08:13:10.261065+00:00;0;False
+armmuseum.ru;Армянский музей Москвы и культуры наций;generic;needs_adapter;0;2027-01-02T08:13:11.220761+00:00;0;False
+naive-museum.ru;Арт-Наив-Парк;generic;needs_adapter;0;2027-01-02T08:13:12.079232+00:00;0;False
+artdynamics.ru;АртДинамикс;generic;needs_adapter;0;2027-01-02T08:13:14.302739+00:00;0;False
+shm.ru;Артиллерийский двор Исторического музея;cards;ok;17;2027-01-02T08:13:15.219160+00:00;0;False
+archangel-cathedral.kreml.ru;Архангельский собор, Московский Кремль;generic;unavailable;0;2027-01-02T08:13:15.859542+00:00;1;False
+atom.museum;Атом;generic;needs_adapter;0;2027-01-02T08:13:16.251506+00:00;0;False
+basmania.ru;Басмания, музей Басманного района;generic;ok;2;2027-01-02T08:13:17.027567+00:00;0;False
+mgomz.ru;Башня Братского острога;generic;needs_adapter;0;2027-01-02T08:13:18.480912+00:00;0;False
+belvorobey.ru;Белый воробей;generic;needs_adapter;0;2027-01-02T08:13:18.937797+00:00;0;False
+moscow-bestiary.ru;Бестиарий, криптозоологический музей;generic;needs_adapter;0;2027-01-02T08:13:20.333636+00:00;0;False
+sviblovoprav.mskobr.ru;Библейский музей;generic;needs_adapter;0;2027-01-02T08:13:21.354285+00:00;0;False
+kulturauao.ru;Библиотека № 161;generic;needs_adapter;0;2027-01-02T08:13:21.966271+00:00;0;False
+biotechmuseum.fbras.ru;Биотех;generic;needs_adapter;0;2027-01-02T08:13:22.394895+00:00;0;False
+annunciation-cathedral.kreml.ru;Благовещенский собор, Московский Кремль;generic;unavailable;0;2027-01-02T08:13:22.761938+00:00;1;False
+kuskovo.ru;Большая каменная оранжерея, музей;cards;ok;10;2027-01-02T08:13:23.146515+00:00;0;False
+1812panorama.ru;Бородинская битва, музей-панорама;generic;ok;4;2027-01-02T08:13:23.489680+00:00;0;False
+winzavod.ru;Бродильный цех;generic;ok;4;2027-01-02T08:13:23.528680+00:00;0;False
+dombulgakova.ru;Булгаковский Дом, музей;mec-calendar;no_dates;0;2027-01-02T08:13:24.365374+00:00;0;False
+bunker42.com;Бункер-42;generic;needs_adapter;0;2027-01-02T08:13:25.993646+00:00;0;False
+bunker703.ru;Бункер-703;generic;needs_adapter;0;2027-01-02T08:13:26.017702+00:00;0;False
+podzemnayamoskva.ru;Бункер-музей Подземная Москва;generic;needs_adapter;0;2027-01-02T08:13:26.284291+00:00;0;False
+vdnh.ru;Буран, интерактивный музейный комплекс;generic;needs_adapter;0;2027-01-02T08:13:28.243293+00:00;0;False
+domskazok.su;Буратино-Пиноккио, музей;generic;needs_adapter;0;2027-01-02T08:13:28.687613+00:00;0;False
+sw-cosplay.ru;В далёкой-далёкой Галактике, выставка-косплей;generic;needs_adapter;0;2027-01-02T08:13:28.838962+00:00;0;False
+museuminsilence.ru;В Тишине;generic;needs_adapter;0;2027-01-02T08:13:28.915024+00:00;2;False
+pk33.mskobr.ru;Военно-исторический музей Героя СССР, лётчицы Т. П. Макаровой;generic;needs_adapter;0;2027-01-02T08:13:29.707109+00:00;0;False
+ecocenter-vg.tilda.ws;Воробьёвы горы, эколого-просветительский центр;generic;needs_adapter;0;2027-01-02T08:13:29.905199+00:00;0;False
+damuseum.ru;Всероссийский музей декоративного искусства;generic;unavailable;0;2027-01-02T08:13:30.192081+00:00;3;False
+museumsport.ru;Всероссийский физкультурно-спортивный комплекс Готов к труду и обороне;generic;needs_adapter;0;2027-01-02T08:13:30.339857+00:00;0;False
+tickets.gokhran.ru;Выставка Алмазный фонд Гохрана России;generic;needs_adapter;0;2027-01-02T08:13:30.721135+00:00;0;False
+official.vdnh.ru;Выставка достижений народного хозяйства;generic;needs_adapter;0;2027-01-02T08:13:31.569696+00:00;0;False
+mtmuseum.ru;Выставочное пространство Музея транспорта Москвы;generic;needs_adapter;0;2027-01-02T08:13:33.348912+00:00;0;False
+pushkinmuseum.ru;Выставочный зал государственного музея имени А.С. Пушкина;generic;needs_adapter;0;2027-01-02T08:13:33.589075+00:00;0;False
+tolstoymuseum.ru;Выставочный зал Л.Н.Толстого;generic;needs_adapter;0;2027-01-02T08:13:33.709277+00:00;0;False
+museum.cbr.ru;Выставочный зал музейно-экспозиционного фонда Банка России;generic;needs_adapter;0;2027-01-02T08:13:34.349223+00:00;0;False
+mosmuseum.ru;Выставочный зал Музея Зеленограда;cards;ok;80;2027-01-02T08:13:36.664575+00:00;0;False
+rah.ru;Выставочный зал Российской академии художеств;generic;needs_adapter;0;2027-01-02T08:13:37.335337+00:00;0;False
+sakharov-center.ru;Выставочный зал Сахаровского центра;generic;needs_adapter;0;2027-01-02T08:13:37.575854+00:00;0;False
+statearchive.ru;Выставочный зал федеральных архивов;generic;needs_adapter;0;2027-01-02T08:13:38.027482+00:00;0;False
+goramuseum.ru;Г.о.р.а., музей;generic;needs_adapter;0;2027-01-02T08:13:38.586482+00:00;1;False
+syntaxgallery.com;Галерея Syntax;generic;needs_adapter;0;2027-01-02T08:13:39.461588+00:00;0;False
+belyaevo.vzmoscow.ru;Галерея Беляево;generic;needs_adapter;0;2027-01-02T08:13:39.570306+00:00;1;False
+vykhino.vzmoscow.ru;Галерея Выхино;generic;needs_adapter;0;2027-01-02T08:13:39.871615+00:00;1;False
+davydkovo.vzmoscow.ru;Галерея Давыдково;generic;needs_adapter;0;2027-01-02T08:13:40.715362+00:00;1;False
+zagorje.vzmoscow.ru;Галерея Загорье;generic;needs_adapter;0;2027-01-02T08:13:40.982697+00:00;0;False
+glazunov-gallery.ru;Галерея Ильи Глазунова, Музей русского лубка и наивного искусства;generic;needs_adapter;0;2027-01-02T08:13:41.323797+00:00;0;False
+tsereteli.ru;Галерея искусств Зураба Церетели;generic;unavailable;0;2027-01-02T08:13:43.111004+00:00;1;False
+dzen.ru;Галерея искусств Зураба Церетели;generic;needs_adapter;0;2027-01-02T08:13:43.616118+00:00;0;False
+gallerykino.ru;Галерея Кино;generic;needs_adapter;0;2027-01-02T08:13:43.871653+00:00;0;False
+classicgallery.ru;Галерея классической фотографии;generic;needs_adapter;0;2027-01-02T08:13:44.508038+00:00;0;False
+dollslane.ru;Галерея Кукольный переулок;generic;needs_adapter;0;2027-01-02T08:13:45.370749+00:00;0;False
+kashirka.vzmoscow.ru;Галерея на Каширке;generic;needs_adapter;0;2027-01-02T08:13:45.414244+00:00;1;False
+shabolovka.vzmoscow.ru;Галерея на Шаболовке, музей авангарда;generic;needs_adapter;0;2027-01-02T08:13:45.794175+00:00;0;False
+nikoartgallery.com;Галерея Нико;generic;ok;8;2027-01-02T08:13:45.977090+00:00;0;False
+peresvetov.vzmoscow.ru;Галерея Пересветов переулок;generic;needs_adapter;0;2027-01-02T08:13:46.593908+00:00;0;False
+rostokino.vzmoscow.ru;Галерея Ростокино;generic;needs_adapter;0;2027-01-02T08:13:46.986121+00:00;1;False
+khodynka.vzmoscow.ru;Галерея Ходынка;generic;needs_adapter;0;2027-01-02T08:13:48.102327+00:00;0;False
+web.telegram.org;Галерея Ходынка;generic;needs_adapter;0;2027-01-02T08:13:48.720278+00:00;0;False
+fondkp.ru;Галерея Царская башня;generic;needs_adapter;0;2027-01-02T08:13:49.002611+00:00;0;False
+petrlizunov.com;Галерея-мастерская художника Лизунова П.;generic;needs_adapter;0;2027-01-02T08:13:49.396366+00:00;0;False
+memorythegallery.vsite.biz;Галерея-музей Память;generic;needs_adapter;0;2027-01-02T08:13:49.429279+00:00;0;False
+gon-museum.ru;Гараж особого назначения ФСО России, музей;generic;needs_adapter;0;2027-01-02T08:13:49.889180+00:00;0;False
+narkomfin.ru;Гараж, музей;generic;needs_adapter;0;2027-01-02T08:13:50.560256+00:00;0;False
+afgan-zal.ru;ГБУК г. Москвы Государственный выставочный зал истории войны в Афганистане;generic;needs_adapter;0;2027-01-02T08:13:51.081122+00:00;0;False
+vnesterenko.ru;ГБУК города Москвы Московская государственная картинная галерея Василия Нестеренко;generic;needs_adapter;0;2027-01-02T08:13:52.233979+00:00;0;False
+nesterenko.arts.mos.ru;ГБУК города Москвы Московская государственная картинная галерея Василия Нестеренко;generic;needs_adapter;0;2027-01-02T08:13:52.378702+00:00;1;False
+sgm.ru;Геологический Государственный музей им. В.И. Вернадского;generic;needs_adapter;0;2027-01-02T08:13:52.410194+00:00;0;False
+olehnik.ru;Геолого-палеонтологический школьный музей;generic;needs_adapter;0;2027-01-02T08:13:52.735110+00:00;0;False
+zen.yandex.ru;Гербовый зал г. Москвы;generic;needs_adapter;0;2027-01-02T08:13:52.761415+00:00;0;False
+domsmirnova.com;Главный дом городской усадьбы О. И. Гарчиковой - П. П. Смирнова;generic;needs_adapter;0;2027-01-02T08:13:52.883070+00:00;1;False
+park-kuzminki.ru;Главный дом усадьбы Н.А. Дурасова;generic;needs_adapter;0;2027-01-02T08:13:53.485220+00:00;0;False
+pushkinmuseum.art;ГМИИ имени Пушкина, Галерея искусства стран Европы и Америки XIX – XX веков;pushkin;ok;132;2027-01-02T08:13:53.898574+00:00;0;False
+russpass.ru;Городская усадьба И.Е. Рубцова-Моргуновых, г. Москва;generic;needs_adapter;0;2027-01-02T08:13:54.167070+00:00;0;False
+museum-tropinina.ru;Городская усадьба Масленниковых-Петуховых, г. Москва;generic;needs_adapter;0;2027-01-02T08:13:54.536152+00:00;0;False
+usadbazubovyh.ru;Городская усадьба Полежаевых и Зубовых;generic;needs_adapter;0;2027-01-02T08:13:55.031654+00:00;0;False
+gorkyfilm.ru;Горький Плюс;generic;needs_adapter;0;2027-01-02T08:13:56.680817+00:00;0;False
+gorkiy.plus;Горький плюс, музей;generic;needs_adapter;0;2027-01-02T08:13:57.168929+00:00;0;False
+tretyakovgallery.ru;Государственная Третьяковская галерея;tretyakov-api;ok;33;2027-01-02T08:13:57.445633+00:00;0;False
+tretyakov.ru;Государственная Третьяковская галерея, галерея Новая Третьяковка;generic;unavailable;0;2027-01-02T08:13:57.600271+00:00;1;False
+hramvtolmachah.ru;Государственная Третьяковская галерея, Музей-храм Святителя Николая в Толмачах;generic;needs_adapter;0;2027-01-02T08:13:57.631489+00:00;0;False
+2011.bolshoi.ru;Государственный Академический Большой Театр России, музей;generic;unavailable;0;2027-01-02T08:13:58.322769+00:00;1;False
+gbmt.ru;Государственный Биологический музей им. К.А. Тимирязева;generic;needs_adapter;0;2027-01-02T08:13:58.935489+00:00;0;False
+darwinmuseum.ru;Государственный Дарвиновский музей;cards;ok;48;2027-01-02T08:13:59.218489+00:00;0;False
+sketchfab.com;Государственный Дарвиновский музей;generic;needs_adapter;0;2027-01-02T08:14:00.346003+00:00;0;False
+izi.travel;Государственный историко-архитектурный художественный и ландшафтный музей-заповедник Царицыно;generic;needs_adapter;0;2027-01-02T08:14:00.718790+00:00;0;False
+okudshava.ru;Государственный мемориальный музей Б. Ш. Окуджавы;generic;needs_adapter;0;2027-01-02T08:14:00.967191+00:00;0;False
+muar.ru;Государственный музей архитектуры им. А.В. Щусева;generic;needs_adapter;0;2027-01-02T08:14:01.158533+00:00;0;False
+xn--80aedfjnibldycb2bv1r.xn--p1ai;Государственный музей В.В. Маяковского;generic;unavailable;0;2027-01-02T08:14:01.725920+00:00;3;False
+data.mos.ru;Государственный музей В.В. Маяковского;generic;needs_adapter;0;2027-01-02T08:14:01.728029+00:00;0;False
+muzeimayakovskogo.ru;Государственный музей В.В. Маяковского;generic;needs_adapter;0;2027-01-02T08:14:02.466673+00:00;0;False
+музеймаяковского.рф;Государственный музей В.В. Маяковского;generic;unavailable;0;2027-01-02T08:14:02.480909+00:00;3;False
+visotsky.ru;Государственный музей Владимира Высоцкого;generic;needs_adapter;0;2027-01-02T08:14:02.829081+00:00;0;False
+orientmuseum.ru;Государственный музей Востока;generic;needs_adapter;0;2027-01-02T08:14:03.265570+00:00;0;False
+museum.timacad.ru;Государственный музей животноводства им. Е. Ф. Лискуна;generic;unavailable;0;2027-01-02T08:14:05.226986+00:00;1;False
+gmom.ru;Государственный музей обороны Москвы;generic;needs_adapter;0;2027-01-02T08:14:06.480732+00:00;0;False
+ostafyevomuseum.ru;Государственный музей-заповедник Остафьево-Русский Парнас;generic;needs_adapter;0;2027-01-02T08:14:07.121480+00:00;0;False
+ostrovsky-museum.ru;Государственный музей-культурный центр Интеграция им. Н. А. Островского;generic;needs_adapter;0;2027-01-02T08:14:08.717802+00:00;0;False
+tverskaya14.ru;Государственный музей-культурный центр Интеграция им. Н. А. Островского;generic;needs_adapter;0;2027-01-02T08:14:09.328467+00:00;0;False
+rosizo.ru;Государственный музейно-выставочный центр Росизо;generic;partial;16;2027-01-02T08:14:09.828560+00:00;1;True
+vma.muar.ru;Государственный научно-исследовательский музей архитектуры имени А. В. Щусева;generic;unavailable;0;2027-01-02T08:14:12.133667+00:00;1;False
+sovrhistory.ru;Государственный центральный музей современной истории России;generic;ok;164;2027-01-02T08:14:12.241825+00:00;0;False
+sovr.ru;Государственный центральный музей современной истории России, филиал Пресня;generic;unavailable;0;2027-01-02T08:14:12.463214+00:00;1;False
+bakhrushinmuseum.ru;Государственный центральный театральный музей им. Бахрушина А. А.;generic;needs_adapter;0;2027-01-02T08:14:13.475267+00:00;0;False
+gctm.ru;Государственный центральный театральный музей им. Бахрушина А. А.;generic;needs_adapter;0;2027-01-02T08:14:15.206206+00:00;0;False
+grammofonika.ru;Граммофоника, музей виниловой музыки;generic;unavailable;0;2027-01-02T08:14:16.546750+00:00;1;False
+solyankagallery.ru;ГРАУНД Солянка;generic;needs_adapter;0;2027-01-02T08:14:19.250269+00:00;0;False
+iskusstvo.org;Дали & Пикассо, художественная выставка;generic;needs_adapter;0;2027-01-02T08:14:20.162818+00:00;0;False
+сдюсшор64.рф;Дворец борьбы имени Ивана Ярыгина;generic;needs_adapter;0;2027-01-02T08:14:21.302433+00:00;0;False
+dynamomuseum.ru;Динамо, музей;generic;unavailable;0;2027-01-02T08:14:22.001964+00:00;1;False
+liza.fund;Доктор Лиза;generic;needs_adapter;0;2027-01-02T08:14:22.435865+00:00;0;False
+domloseva.ru;Дом А. Ф. Лосева;generic;needs_adapter;0;2027-01-02T08:14:24.863509+00:00;0;False
+losev-library.ru;Дом А. Ф. Лосева;generic;needs_adapter;0;2027-01-02T08:14:25.290257+00:00;0;False
+mos.ru;Дом А. Ф. Лосева;generic;ok;3;2027-01-02T08:14:26.301805+00:00;0;False
+дом-ангелов.рф;Дом ангелов на Арбате;generic;needs_adapter;0;2027-01-02T08:14:26.309212+00:00;0;False
+xn----8sbgdcj6bdlgh.xn--p1ai;Дом Ангелов на Арбате, музей;generic;needs_adapter;0;2027-01-02T08:14:27.113302+00:00;0;False
+butterflarium.ru;Дом бабочек, Муравьёв и Рептилий;generic;needs_adapter;0;2027-01-02T08:14:27.604922+00:00;0;False
+dombulata.ru;Дом Булата;generic;needs_adapter;0;2027-01-02T08:14:29.094803+00:00;0;False
+burganov.ru;Дом Бурганова, музей;generic;needs_adapter;0;2027-01-02T08:14:29.580335+00:00;0;False
+домгарри.рф;Дом Гарри;generic;needs_adapter;0;2027-01-02T08:14:32.458548+00:00;0;False
+domgogolya.ru;Дом Н.В. Гоголя;cards;partial;76;2027-01-02T08:14:34.040431+00:00;1;True
+dnnmuseum.ru;Дом на набережной, музей;generic;unavailable;0;2027-01-02T08:14:34.433498+00:00;1;False
+domrz.ru;Дом Русского зарубежья им. А. Солженицына, музей;generic;ok;25;2027-01-02T08:14:34.628977+00:00;0;False
+taplink.cc;Дом русского зарубежья имени А. И. Солженицына;generic;needs_adapter;0;2027-01-02T08:14:35.470213+00:00;0;False
+mmom.ru;Дом-музей Великой княгини Елизаветы Феодоровны;generic;needs_adapter;0;2027-01-02T08:14:36.312392+00:00;0;False
+konyukhov.ru;Дом-музей и экспедиционный штаб Фёдора Конюхова;generic;needs_adapter;0;2027-01-02T08:14:36.589496+00:00;0;False
+museummhat.ru;Дом-музей К. С. Станиславского;generic;ok;1;2027-01-02T08:14:37.555885+00:00;0;False
+dommuseum.ru;Дом-музей Марины Цветаевой;generic;needs_adapter;0;2027-01-02T08:14:38.708785+00:00;0;False
+perfumer-house.ru;Домъ парфюмера, музей;generic;needs_adapter;0;2027-01-02T08:14:38.909365+00:00;0;False
+osmogenes.ru;Домъ парфюмера, музей;generic;needs_adapter;0;2027-01-02T08:14:39.178646+00:00;0;False
+dosaaf-auto.ru;ДОСААФ России, музей боевой и трудовой славы;generic;needs_adapter;0;2027-01-02T08:14:40.131023+00:00;0;False
+museum.rggu.ru;Другое искусство;generic;needs_adapter;0;2027-01-02T08:14:41.025540+00:00;0;False
+ekartmoscow.ru;Е.К.АртБюро;generic;needs_adapter;0;2027-01-02T08:14:42.263413+00:00;0;False
+jewish-museum.ru;Еврейский музей и центр толерантности;cards;ok;36;2027-01-02T08:14:42.565568+00:00;0;False
+esenin-museum.ru;Есенин-центр Московского государственного музея С. А. Есенина;generic;unavailable;0;2027-01-02T08:14:42.729554+00:00;1;False
+zhivayaistoriya.com;Живая история, музей;generic;unavailable;0;2027-01-02T08:14:43.037252+00:00;1;False
+zhivayaistoriya.ru;Живая история, музей;generic;needs_adapter;0;2027-01-02T08:14:43.564489+00:00;0;False
+zabawushka.ru;Забавушка;generic;unavailable;0;2027-01-02T08:14:44.403456+00:00;1;False
+stalinbunker.ru;Запасной командный пункт Верховного Главнокомандующего Красной Армии И.В. Сталина периода Великой Отечественной войны 1941-1945;generic;needs_adapter;0;2027-01-02T08:14:44.477453+00:00;0;False
+cmaf.ru;Запасной командный пункт Верховного Главнокомандующего Красной Армии И.В. Сталина периода Великой Отечественной войны 1941-1945 гг.;generic;needs_adapter;0;2027-01-02T08:14:46.048497+00:00;0;False
+zlatoustmonastyr.ru;Златоустовский мужской монастырь;generic;needs_adapter;0;2027-01-02T08:14:46.960491+00:00;1;False
+izmmu.ru;Зоологический музей МГУ;generic;needs_adapter;0;2027-01-02T08:14:48.835090+00:00;0;False
+zmmu.msu.ru;Зоологический музей МГУ;generic;needs_adapter;0;2027-01-02T08:14:48.938025+00:00;1;False
+zmmu.org;Зоологический музей МГУ;generic;needs_adapter;0;2027-01-02T08:14:50.503703+00:00;0;False
+sch904u.mskobr.ru;И не помнить об этом нельзя, военно-патриотический музей;generic;needs_adapter;0;2027-01-02T08:14:52.046545+00:00;0;False
+rsl.ru;Ивановский зал РГБ;generic;needs_adapter;0;2027-01-02T08:14:52.752806+00:00;0;False
+kremlin-izmailovo.com;Избушка Бабы-Яги;generic;needs_adapter;0;2027-01-02T08:14:52.843976+00:00;0;False
+animamuseum.ru;Измайловский кремль, музей анимации;generic;needs_adapter;0;2027-01-02T08:14:54.362991+00:00;0;False
+ingos.ru;Ингосстрах, музей;generic;needs_adapter;0;2027-01-02T08:14:54.921786+00:00;0;False
+park-inno.ru;Иннопарк;generic;unavailable;0;2027-01-02T08:14:57.120187+00:00;1;False
+vk.link;Инсектопия;generic;needs_adapter;0;2027-01-02T08:14:58.057925+00:00;0;False
+mozg.moscow;Интерактивный музей мозга;generic;needs_adapter;0;2027-01-02T08:14:59.567124+00:00;0;False
+mos-anatomikum.ru;Интерактивный музей Московский Анатомикум;generic;needs_adapter;0;2027-01-02T08:15:00.141321+00:00;0;False
+museumcherdak.ru;Интерактивный политехнический музей Дедушкин чердак;generic;needs_adapter;0;2027-01-02T08:15:00.538091+00:00;0;False
+museum.sportedu.ru;Историко-спортивный музей Рус Гцолифк;generic;unavailable;0;2027-01-02T08:15:00.660807+00:00;1;False
+mzd.rzd.ru;Историческая площадка Паровозное депо Подмосковная;generic;unavailable;0;2027-01-02T08:15:01.005970+00:00;1;False
+xn--b1ae4ad.xn--p1ai;Историческая экспозиция пожарно-спасательной службы;generic;needs_adapter;0;2027-01-02T08:15:03.924317+00:00;0;False
+вдпо.рф;Историческая экспозиция пожарно-спасательной службы;generic;needs_adapter;0;2027-01-02T08:15:06.672397+00:00;0;False
+kadashi.ru;Кадашевская слобода, канцелярия;generic;needs_adapter;0;2027-01-02T08:15:06.742566+00:00;0;False
+ambercombine.ru;Калининградский янтарный комбинат;generic;needs_adapter;0;2027-01-02T08:15:07.580772+00:00;1;False
+m.dzen.ru;Квартира Г. М. Кржижановского, экспозиционно-мемориальный отдел;generic;needs_adapter;0;2027-01-02T08:15:09.850454+00:00;0;False
+zaryadyepark.ru;Китайгородская стена;generic;needs_adapter;0;2027-01-02T08:15:10.020393+00:00;0;False
+keymineral.ru;Ключ земли, геологический музей;generic;unavailable;0;2027-01-02T08:15:10.325438+00:00;3;False
+cosmos.vdnh.ru;Космонавтика и авиация, музей;generic;needs_adapter;0;2027-01-02T08:15:10.880422+00:00;0;False
+hram-kurkino.ru;Краеведческий музей при храме Владимирской иконы Божией Матери;generic;needs_adapter;0;2027-01-02T08:15:11.032678+00:00;1;False
+newmanege.ru;Креативное пространство Новый Манеж;generic;needs_adapter;0;2027-01-02T08:15:13.711647+00:00;0;False
+kremlin-ksk.ru;Кремлевская школа верховой езды;generic;needs_adapter;0;2027-01-02T08:15:14.242974+00:00;0;False
+kulturazao.ru;Культурный центр Внуково;generic;unavailable;0;2027-01-02T08:15:14.873974+00:00;1;False
+kulturaszao.ru;Культурный центр Митино, музей морского космического флота;generic;needs_adapter;0;2027-01-02T08:15:15.396797+00:00;0;False
+rublev-museum.ru;Лекторий Музея им. Андрея Рублева;generic;ok;8;2027-01-02T08:15:15.396797+00:00;0;False
+historydepositarium.ru;Лица победы, исторический депозитарий;generic;unavailable;0;2027-01-02T08:15:15.538136+00:00;1;False
+lomakovka.ru;Ломаковский музей старинных автомобилей и мотоциклов;generic;needs_adapter;0;2027-01-02T08:15:16.789253+00:00;0;False
+museum.lukoil.ru;Лукойл, музей;generic;needs_adapter;0;2027-01-02T08:15:17.179827+00:00;0;False
+planetarium-moscow.ru;Лунариум, интерактивное пространство;generic;needs_adapter;0;2027-01-02T08:15:18.266684+00:00;0;False
+luchgallery.com;Луч;generic;needs_adapter;0;2027-01-02T08:15:18.308211+00:00;0;False
+mirvodki.com;М.и.р. водки, музей истории русской водки;generic;unavailable;0;2027-01-02T08:15:18.397697+00:00;1;False
+lgc.mirchocolat.ru;М.и.р. шоколада Крылатское;generic;needs_adapter;0;2027-01-02T08:15:18.914791+00:00;0;False
+majolicamuseum.ru;Майолики, художественный музей;generic;needs_adapter;0;2027-01-02T08:15:20.391039+00:00;0;False
+maketmoskvy.ru;Макет Москвы, выставочный центр;generic;needs_adapter;0;2027-01-02T08:15:22.619361+00:00;0;False
+artplay.ru;Малый выставочный зал;generic;needs_adapter;0;2027-01-02T08:15:24.236061+00:00;0;False
+clck.ru;Марс, центр современного искусства;generic;needs_adapter;0;2027-01-02T08:15:24.777621+00:00;0;False
+icom-russia.com;Международный совет музеев;generic;needs_adapter;0;2027-01-02T08:15:25.417646+00:00;0;False
+erzia-fond.com;Международный фонд искусств им. Ст.Д. Эрьзи;generic;needs_adapter;0;2027-01-02T08:15:25.680255+00:00;0;False
+maly.ru;Мемориальная квартира А. И. Сумбатова-Южина;generic;needs_adapter;0;2027-01-02T08:15:25.956914+00:00;0;False
+kvartira-belogo.guru.ru;Мемориальная квартира Андрея Белого;generic;needs_adapter;0;2027-01-02T08:15:26.403583+00:00;0;False
+sviatoslav-richter.ru;Мемориальная квартира Святослава Рихтера;generic;unavailable;0;2027-01-02T08:15:26.624794+00:00;1;False
+nrcki.ru;Мемориальный дом-музей академика И.В. Курчатова;generic;unavailable;0;2027-01-02T08:15:26.754687+00:00;1;False
+jivo.chat;Мемориальный дом-музей академика С.П. Королёва;generic;needs_adapter;0;2027-01-02T08:15:27.204434+00:00;0;False
+kosmo-museum.ru;Мемориальный дом-музей академика С.П. Королёва;cards;ok;6;2027-01-02T08:15:28.003591+00:00;0;False
+iep.ru;Мемориальный кабинет Гайдара, музей;generic;needs_adapter;0;2027-01-02T08:15:29.297907+00:00;0;False
+ineos.ac.ru;Мемориальный кабинет-музей академика А.Н. Несмеянова;generic;needs_adapter;0;2027-01-02T08:15:29.547054+00:00;0;False
+museum.ru;Мемориальный кабинет-музей академика А.П. Виноградова;generic;unavailable;0;2027-01-02T08:15:30.102743+00:00;1;False
+scriabinmuseum.ru;Мемориальный музей А. Н. Скрябина;scriabin;ok;75;2027-01-02T08:15:30.470886+00:00;0;False
+evgenia20.ru;Мемориальный музей Евгении Сергеевны Коваленко;generic;needs_adapter;0;2027-01-02T08:15:30.663422+00:00;0;False
+gnesina-museum.com;Мемориальный музей-квартира Е.Ф. Гнесиной;generic;unavailable;0;2027-01-02T08:15:31.412191+00:00;1;False
+timmuseum.timacad.ru;Мемориальный музей-квартира К. А. Тимирязева;generic;unavailable;0;2027-01-02T08:15:31.472028+00:00;1;False
+puppet.ru;Мемориальный музей-квартира С. В. Образцова;generic;needs_adapter;0;2027-01-02T08:15:32.221135+00:00;1;False
+florenskyfond.ru;Мемориальный музей-квартира священника Павла Флоренского;generic;unavailable;0;2027-01-02T08:15:34.428478+00:00;1;False
+culture.ru;МИИТ, дворец культуры;generic;ok;1;2027-01-02T08:15:34.656659+00:00;0;False
+dkmiit.ru;МИИТ, дворец культуры;generic;needs_adapter;0;2027-01-02T08:15:35.216686+00:00;0;False
+fmm.ru;Минералогический музей им. А. Е. Ферсмана;generic;needs_adapter;0;2027-01-02T08:15:35.831095+00:00;0;False
+mgri.ru;Минералогический музей Российского государственного геологоразведочного университета имени С. Орджоникидзе;generic;needs_adapter;0;2027-01-02T08:15:37.876902+00:00;0;False
+chokomuseum.ru;Мишка, музей истории шоколада и какао;generic;needs_adapter;0;2027-01-02T08:15:38.127389+00:00;0;False
+glazunov.ru;Московская государственная картинная галерея народного художника СССР Ильи Глазунова;generic;needs_adapter;0;2027-01-02T08:15:38.978841+00:00;0;False
+marhi.ru;Московский архитектурный институт, музей;generic;needs_adapter;0;2027-01-02T08:15:39.369942+00:00;0;False
+mgdu.dogm.mos.ru;Московский городской дом учителя;generic;needs_adapter;0;2027-01-02T08:15:39.908471+00:00;0;False
+museum.msu.ru;Московский государственный университет им. М.В. Ломоносова, Музей землеведения;generic;needs_adapter;0;2027-01-02T08:15:40.580248+00:00;0;False
+mdn.ru;Московский дом национальностей;generic;needs_adapter;0;2027-01-02T08:15:40.768258+00:00;0;False
+mdx.ru;Московский Дом художника;generic;needs_adapter;0;2027-01-02T08:15:41.263907+00:00;0;False
+moscowzoo.ru;Московский зоопарк, музей;generic;unavailable;0;2027-01-02T08:15:41.790258+00:00;1;False
+moscowdesignmuseum.ru;Московский музей дизайна;generic;needs_adapter;0;2027-01-02T08:15:42.581958+00:00;0;False
+moscow-cat-museum.wixsite.com;Московский Музей Кошки;generic;needs_adapter;0;2027-01-02T08:15:43.440932+00:00;0;False
+museumperfume.ru;Московский музей парфюмерии;generic;needs_adapter;0;2027-01-02T08:15:43.901451+00:00;0;False
+mmoma.ru;Московский музей современного искусства;cards;ok;11;2027-01-02T08:15:44.357967+00:00;0;False
+mmoma.timepad.ru;Московский музей современного искусства;generic;needs_adapter;0;2027-01-02T08:15:44.925418+00:00;0;False
+mosconcert.moscow;Москонцерт, Музыкальная квартира;generic;needs_adapter;0;2027-01-02T08:15:45.647464+00:00;0;False
+warmotors.ru;Моторы войны;generic;needs_adapter;0;2027-01-02T08:15:46.129454+00:00;0;False
+armoury-chamber.kreml.ru;Музеи Московского Кремля, Грановитая палата;generic;unavailable;0;2027-01-02T08:15:46.398601+00:00;1;False
+weliycenter.ru;Музей;generic;needs_adapter;0;2027-01-02T08:15:46.968200+00:00;0;False
+mlrz.ru;Музей;generic;needs_adapter;0;2027-01-02T08:15:47.390511+00:00;0;False
+sch717s.mskobr.ru;Музей 157-й Неманской стрелковой дивизии;generic;needs_adapter;0;2027-01-02T08:15:47.667618+00:00;0;False
+sch1246v.mskobr.ru;Музей 295-й стрелковой Херсонской дивизии;generic;unavailable;0;2027-01-02T08:15:47.773459+00:00;1;False
+moscowccc.ru;Музей VI съезда коммунистической партии Китая;generic;unavailable;0;2027-01-02T08:15:48.467157+00:00;1;False
+autostory.pro;Музей автомобильных историй;generic;needs_adapter;0;2027-01-02T08:15:48.475149+00:00;0;False
+teatrarmii.ru;Музей академического театра Российской армии;generic;needs_adapter;0;2027-01-02T08:15:49.088140+00:00;0;False
+mvk.academy-andriaka.ru;Музей акварели;generic;needs_adapter;0;2027-01-02T08:15:50.864966+00:00;0;False
+academy-andriaka.ru;Музей акварели;generic;needs_adapter;0;2027-01-02T08:15:51.044161+00:00;0;False
+academy.andriaka.ru;Музей акварели;generic;needs_adapter;0;2027-01-02T08:15:51.196667+00:00;0;False
+andriaka.ru;Музей акварели;generic;needs_adapter;0;2027-01-02T08:15:51.353430+00:00;0;False
+muz-alp.ru;Музей альпинизма;generic;needs_adapter;0;2027-01-02T08:15:52.085196+00:00;0;False
+antropos.msu.ru;Музей антропологии им. Д.Н. Анучина;generic;unavailable;0;2027-01-02T08:15:52.326570+00:00;1;False
+баронмюнхаузен.рф;Музей барона Мюнхгаузена;generic;unavailable;0;2027-01-02T08:15:52.833356+00:00;1;False
+gym1636u.mskobr.ru;Музей боевой славы 327-й авиадивизии 4-й воздушной армии;generic;needs_adapter;0;2027-01-02T08:15:54.125951+00:00;0;False
+gym1507uz.mskobr.ru;Музей боевой славы 43-й армии;generic;unavailable;0;2027-01-02T08:15:54.942791+00:00;1;False
+sch-mr.mskobr.ru;Музей боевой славы 6-го гвардейского механизированного корпуса 4-й танковой армии;generic;unavailable;0;2027-01-02T08:15:54.988146+00:00;1;False
+museumdal.ru;Музей В. И. Даля;generic;needs_adapter;0;2027-01-02T08:15:55.009133+00:00;0;False
+manufactura-mi.ru;Музей ватной игрушки;generic;needs_adapter;0;2027-01-02T08:15:55.070646+00:00;0;False
+toysmk.ru;Музей ватной игрушки;generic;needs_adapter;0;2027-01-02T08:15:55.828826+00:00;0;False
+museum-vf.ru;Музей военной формы;generic;needs_adapter;0;2027-01-02T08:15:56.796016+00:00;1;False
+rvio.histrf.ru;Музей военной формы;generic;needs_adapter;0;2027-01-02T08:15:58.236811+00:00;0;False
+msk.musbot.ru;Музей Восстания Машин;generic;needs_adapter;0;2027-01-02T08:15:58.391845+00:00;0;False
+watchmuseum.ru;Музей времени и часов;generic;needs_adapter;0;2027-01-02T08:15:58.419034+00:00;1;False
+museum.viam.ru;Музей Всероссийского института авиационных материалов;generic;needs_adapter;0;2027-01-02T08:15:59.689571+00:00;0;False
+victorymuseum.ru;Музей Г.О.Р.А.;cards;ok;10;2027-01-02T08:16:00.895950+00:00;0;False
+10.garagemca.org;Музей Гараж;generic;needs_adapter;0;2027-01-02T08:16:01.318761+00:00;0;False
+xn--80afcsrlra.xn--p1ai;Музей Гарри Поттера, интерактивная выставка;generic;needs_adapter;0;2027-01-02T08:16:01.343063+00:00;0;False
+ippo.ru;Музей генерал-губернатора Москвы Великого князя Сергея Александровича и истории Императорского православного палестинского общества;generic;needs_adapter;0;2027-01-02T08:16:01.466771+00:00;0;False
+kghmuseum.ru;Музей городского хозяйства Москвы;generic;needs_adapter;0;2027-01-02T08:16:02.479161+00:00;0;False
+xn----7sbabalfgj4as1arld1aqs8v.xn--p1ai;Музей декоративно-прикладного и промышленного искусства, МГХПА им. С.Г. Строганова;generic;needs_adapter;0;2027-01-02T08:16:03.416302+00:00;0;False
+kustari.net;Музей деревянной игрушки;generic;unavailable;0;2027-01-02T08:16:03.845193+00:00;1;False
+cdm-moscow.ru;Музей детства;generic;needs_adapter;0;2027-01-02T08:16:03.859040+00:00;0;False
+audioguide.cdm-moscow.ru;Музей детства;generic;needs_adapter;0;2027-01-02T08:16:03.994880+00:00;0;False
+ugolokdurova.ru;Музей династии Дурова;generic;needs_adapter;0;2027-01-02T08:16:04.828073+00:00;1;False
+museum-ksrk.ru;Музей дома культуры Всероссийского общества слепых;generic;unavailable;0;2027-01-02T08:16:05.461597+00:00;1;False
+ksrk.ru;Музей дома культуры Всероссийского общества слепых;generic;needs_adapter;0;2027-01-02T08:16:06.273869+00:00;0;False
+parcom.ru;Музей ЗАО МОФ Парижская коммуна;generic;needs_adapter;0;2027-01-02T08:16:06.799733+00:00;0;False
+zverevcenter.ru;Музей Зверевский центр современного искусства;generic;needs_adapter;0;2027-01-02T08:16:07.346711+00:00;0;False
+zelmuseum.ru;Музей Зеленограда;generic;ok;20;2027-01-02T08:16:07.751534+00:00;0;False
+cosmos.msu.ru;Музей землеведения Московского государственного университета имени М.В. Ломоносова;generic;needs_adapter;0;2027-01-02T08:16:08.033579+00:00;0;False
+mes.msu.ru;Музей землеведения Московского государственного университета имени М.В. Ломоносова;generic;needs_adapter;0;2027-01-02T08:16:08.497389+00:00;0;False
+msu.ru;Музей землеведения Московского государственного университета имени М.В. Ломоносова;generic;needs_adapter;0;2027-01-02T08:16:09.032594+00:00;0;False
+magistrvv.com;Музей изобразительного и декоративно-прикладного искусства Хайрулова В2;generic;unavailable;0;2027-01-02T08:16:09.122146+00:00;1;False
+museyfondn2.ru;Музей Императора Николая II;generic;needs_adapter;0;2027-01-02T08:16:10.203331+00:00;0;False
+timacad.ru;Музей Индустриализации Земледелия им. В.П. Горячкина;generic;needs_adapter;0;2027-01-02T08:16:11.085036+00:00;0;False
+khrunichevmuseum.tilda.ws;Музей истории;generic;needs_adapter;0;2027-01-02T08:16:11.196122+00:00;0;False
+voginfo.ru;Музей истории ВОГ;generic;needs_adapter;0;2027-01-02T08:16:11.901610+00:00;0;False
+mosparks.ru;Музей истории военно-морского флота;generic;ok;33;2027-01-02T08:16:12.000907+00:00;0;False
+gmig.ru;Музей истории ГУЛАГа;generic;unavailable;0;2027-01-02T08:16:13.516859+00:00;1;False
+mievr.ru;Музей истории евреев в России;generic;unavailable;0;2027-01-02T08:16:15.570755+00:00;1;False
+niitp.ru;Музей истории и технических достижений НИИ ТП;generic;needs_adapter;0;2027-01-02T08:16:16.224084+00:00;0;False
+hm.msu.ru;Музей истории МГУ имени М.В. Ломоносова;generic;needs_adapter;0;2027-01-02T08:16:17.234850+00:00;1;False
+museum.historymed.ru;Музей истории медицины МГМСУ имени А. И. Евдокимова;generic;needs_adapter;0;2027-01-02T08:16:17.410491+00:00;1;False
+sechenov.ru;Музей истории медицины первого Московского государственного медицинского университета им. И.М. Сеченова;generic;unavailable;0;2027-01-02T08:16:17.420984+00:00;1;False
+monikiweb.ru;Музей истории МОНИКИ;generic;needs_adapter;0;2027-01-02T08:16:17.601626+00:00;0;False
+miit.ru;Музей истории Московского государственного университета путей сообщения;generic;needs_adapter;0;2027-01-02T08:16:17.958034+00:00;0;False
+pkb1.ru;Музей истории Московской городской психиатрической больницы им. Н.А. Алексеева;generic;needs_adapter;0;2027-01-02T08:16:18.526185+00:00;0;False
+mosenergo-museum.ru;Музей истории Мосэнерго;generic;needs_adapter;0;2027-01-02T08:16:19.096895+00:00;0;False
+mint.museum;Музей истории науки и техники;generic;needs_adapter;0;2027-01-02T08:16:20.704983+00:00;2;False
+mospolytech.ru;Музей истории полиграфии, книгоиздания и МГУП им. Ивана Федорова;generic;needs_adapter;0;2027-01-02T08:16:20.880330+00:00;0;False
+prostarover.ru;Музей истории Преображенского старообрядческого монастыря;generic;needs_adapter;0;2027-01-02T08:16:21.632729+00:00;0;False
+mos-gaz.ru;Музей истории развития газового хозяйства;generic;needs_adapter;0;2027-01-02T08:16:22.268743+00:00;0;False
+museum-vnukovo.ru;Музей истории района Внуково;generic;needs_adapter;0;2027-01-02T08:16:23.982283+00:00;0;False
+gubkin.ru;Музей истории Российского государственного университета нефти и газа им. И.М. Губкина;generic;unavailable;0;2027-01-02T08:16:24.109319+00:00;1;False
+sokolniki.mirchocolat.ru;Музей Истории Русского Шоколада Сокольники;generic;needs_adapter;0;2027-01-02T08:16:26.092579+00:00;0;False
+rea.ru;Музей истории РЭУ имени Г. В. Плеханова;generic;ok;2;2027-01-02T08:16:26.797941+00:00;0;False
+telhistory.ru;Музей истории телефона;generic;needs_adapter;0;2027-01-02T08:16:26.850283+00:00;0;False
+museum-shchapovo.msk.muzkult.ru;Музей истории усадьбы Александрово-Щапово;generic;unavailable;0;2027-01-02T08:16:26.902038+00:00;1;False
+agios-nicolos.ru;Музей истории храма и Первой мировой войны;generic;needs_adapter;0;2027-01-02T08:16:27.094018+00:00;1;False
+sevastopolets-moskva.ru;Музей истории Черноморского флота;generic;needs_adapter;0;2027-01-02T08:16:28.026787+00:00;0;False
+mirpaustowskogo.ru;Музей К. Г. Паустовского;generic;needs_adapter;0;2027-01-02T08:16:29.216574+00:00;1;False
+museumkadashi.com;Музей Кадашёвская слобода;generic;unavailable;0;2027-01-02T08:16:29.427986+00:00;1;False
+музейкарамели.рф;Музей Карамели;generic;unavailable;0;2027-01-02T08:16:30.054563+00:00;1;False
+museikino.ru;Музей кино;generic;unavailable;0;2027-01-02T08:16:30.368925+00:00;1;False
+mosfilm.ru;Музей киноконцерна Мосфильм;generic;needs_adapter;0;2027-01-02T08:16:31.068730+00:00;0;False
+nomadic.ru;Музей кочевой культуры;generic;needs_adapter;0;2027-01-02T08:16:31.281929+00:00;0;False
+redcross.ru;Музей красного креста;generic;needs_adapter;0;2027-01-02T08:16:32.189660+00:00;0;False
+museum.redcross.ru;Музей красного креста;generic;needs_adapter;0;2027-01-02T08:16:33.537706+00:00;0;False
+cryptography-museum.ru;Музей криптографии;generic;needs_adapter;0;2027-01-02T08:16:33.680468+00:00;0;False
+tuzova.com;Музей кукол Barbie;generic;needs_adapter;0;2027-01-02T08:16:33.762939+00:00;0;False
+brickstar.ru;Музей Лего Brick Star;generic;needs_adapter;0;2027-01-02T08:16:34.126924+00:00;1;False
+bulgakovmuseum.ru;Музей М. А. Булгакова;bulgakov;ok;22;2027-01-02T08:16:34.558585+00:00;0;False
+magicmuseum.ru;Музей магии;generic;needs_adapter;0;2027-01-02T08:16:35.933451+00:00;0;False
+moskva-tr.gazprom.ru;Музей магистрального транспорта газа;generic;unavailable;0;2027-01-02T08:16:37.277306+00:00;1;False
+museum.histrf.ru;Музей Московских стрельцов Стрелецкие палаты;generic;needs_adapter;0;2027-01-02T08:16:37.518846+00:00;0;False
+museumrvio.ru;Музей Московских стрельцов Стрелецкие палаты;generic;needs_adapter;0;2027-01-02T08:16:38.603576+00:00;0;False
+mosmetro.ru;Музей Московского метрополитена;generic;needs_adapter;0;2027-01-02T08:16:38.765801+00:00;0;False
+mof.group;Музей Московской оружейной фабрики БР. Юдиныхъ с 1827г;generic;unavailable;0;2027-01-02T08:16:39.789287+00:00;1;False
+sch2093.mskobr.ru;Музей Моё Отечество;generic;needs_adapter;0;2027-01-02T08:16:40.972344+00:00;0;False
+mpgu.su;Музей МПГУ;generic;needs_adapter;0;2027-01-02T08:16:42.197525+00:00;1;False
+мпгу.рф;Музей МПГУ;generic;needs_adapter;0;2027-01-02T08:16:42.315868+00:00;0;False
+poiskovikirf.ru;Музей Неизвестный солдат;generic;unavailable;0;2027-01-02T08:16:43.254687+00:00;1;False
+xn--b1agahljhp0c.xn--p1ai;Музей необычных велосипедов;generic;unavailable;0;2027-01-02T08:16:44.685595+00:00;1;False
+веломузей.рф;Музей необычных велосипедов;generic;unavailable;0;2027-01-02T08:16:45.124344+00:00;1;False
+sklif.mos.ru;Музей НИИ скорой помощи им. Н.В. Склифосовского;generic;needs_adapter;0;2027-01-02T08:16:46.662299+00:00;0;False
+misis.ru;Музей Ниту Мисис;generic;unavailable;0;2027-01-02T08:16:47.737435+00:00;1;False
+brykina.com;Музей нонконформизма;generic;needs_adapter;0;2027-01-02T08:16:48.419037+00:00;0;False
+mnk.coinmuseum.ru;Музей нумизматики;generic;unavailable;0;2027-01-02T08:16:49.693948+00:00;1;False
+coinmuseum.ru;Музей нумизматики;generic;needs_adapter;0;2027-01-02T08:16:50.082111+00:00;0;False
+museumofillusions.moscow;Музей оптических иллюзий;generic;needs_adapter;0;2027-01-02T08:16:50.793194+00:00;0;False
+tupolev.ru;Музей опытного конструкторского бюро А. Н. Туполева;generic;unavailable;0;2027-01-02T08:16:52.535321+00:00;1;False
+museum-trotter.ru;Музей Орловского рысака и русской тройки;generic;needs_adapter;0;2027-01-02T08:16:52.661416+00:00;0;False
+podval-museum.ru;Музей Оружейный подвал;generic;needs_adapter;0;2027-01-02T08:16:53.998985+00:00;0;False
+moscowarmsmuseum.ru;Музей оружия;generic;needs_adapter;0;2027-01-02T08:16:54.652334+00:00;0;False
+surl.li;Музей Отечественной войны 1812 года;generic;needs_adapter;0;2027-01-02T08:16:54.924581+00:00;0;False
+rors.ru;Музей охоты и рыболовства;generic;needs_adapter;0;2027-01-02T08:16:55.269072+00:00;0;False
+music-museum.ru;Музей П.И. Чайковский и Москва;generic;needs_adapter;19;2027-01-02T08:16:55.598439+00:00;2;True
+museum.lihov6.ru;Музей памяти новомучеников и исповедников Российских;generic;needs_adapter;0;2027-01-02T08:16:56.064886+00:00;0;False
+park.sokolniki.com;Музей парка Сокольники;generic;unavailable;0;2027-01-02T08:16:56.852784+00:00;1;False
+printmuseum.ru;Музей Печатной графики;generic;needs_adapter;0;2027-01-02T08:16:57.018599+00:00;0;False
+gopinball.ru;Музей Пинбола GoPinball;generic;needs_adapter;0;2027-01-02T08:16:58.085631+00:00;0;False
+sch1161.mskobr.ru;Музей писателя Е. Л. Войскунского;generic;needs_adapter;0;2027-01-02T08:16:58.677932+00:00;0;False
+pokrov-monastir.ru;Музей Покровского монастыря и Блаженной Матроны Московской;generic;needs_adapter;0;2027-01-02T08:16:59.564119+00:00;0;False
+muzeydela.ru;Музей предпринимателей, меценатов и благотворителей;generic;needs_adapter;0;2027-01-02T08:16:59.564119+00:00;0;False
+museum.pkb4.ru;Музей Преображенской больницы;generic;needs_adapter;0;2027-01-02T08:17:00.327861+00:00;0;False
+pkb4.ru;Музей Преображенской больницы;generic;needs_adapter;0;2027-01-02T08:17:01.258730+00:00;0;False
+mosecopros.ru;Музей природы, экоцентр;generic;needs_adapter;0;2027-01-02T08:17:02.370651+00:00;0;False
+profiling.museum;Музей профайлинга;generic;needs_adapter;0;2027-01-02T08:17:02.827151+00:00;0;False
+mpomos.ru;Музей профессионального образования города Москвы;generic;needs_adapter;0;2027-01-02T08:17:03.452043+00:00;0;False
+gingerbread-msk.ru;Музей Пряника;generic;needs_adapter;0;2027-01-02T08:17:03.739119+00:00;0;False
+музей-пряник.рф;Музей Пряника;generic;needs_adapter;0;2027-01-02T08:17:04.335440+00:00;0;False
+xn--c1adffbadreybi0ax0b.xn--p1ai;Музей психологии, дефектологии и логопедии;generic;needs_adapter;0;2027-01-02T08:17:04.639047+00:00;0;False
+музейпсихологии.рф;Музей психологии, дефектологии и логопедии;generic;needs_adapter;0;2027-01-02T08:17:04.878812+00:00;0;False
+plmusey.narod.ru;Музей путешествий и паломничества по святым местам;generic;needs_adapter;0;2027-01-02T08:17:05.113070+00:00;0;False
+castle.moscow;Музей Ратной Истории г. Москвы;generic;ok;12;2027-01-02T08:17:05.202568+00:00;0;False
+roerichsmuseum.ru;Музей Рерихов;generic;unavailable;0;2027-01-02T08:17:05.807371+00:00;3;False
+museum.rmapo.ru;Музей РМАНПО;generic;needs_adapter;0;2027-01-02T08:17:05.882802+00:00;0;False
+rudn.ru;Музей Российского университета дружбы народов;generic;needs_adapter;0;2027-01-02T08:17:05.996428+00:00;1;False
+guslimuseum.ru;Музей русских гуслей и китайского гуциня;generic;needs_adapter;0;2027-01-02T08:17:06.629122+00:00;0;False
+moseparh.ru;Музей Русского Афона;generic;needs_adapter;0;2027-01-02T08:17:07.176120+00:00;0;False
+rusimp.su;Музей русского импрессионизма;generic;needs_adapter;0;2027-01-02T08:17:07.852081+00:00;0;False
+mirekmuseum.ru;Музей русской гармоники Альфреда Мирека;generic;needs_adapter;0;2027-01-02T08:17:08.381454+00:00;0;False
+new.russikona.ru;Музей русской иконы им. Михаила Абрамова;generic;needs_adapter;0;2027-01-02T08:17:08.645390+00:00;0;False
+kuzminki-msk.ru;Музей русской усадебной культуры Усадьба князей Голицыных Влахернское-Кузьминки;generic;unavailable;0;2027-01-02T08:17:09.160569+00:00;1;False
+sadovoekoltso.com;Музей Садовое кольцо;generic;unavailable;0;2027-01-02T08:17:09.450219+00:00;1;False
+gemmuseum.ru;Музей Самоцветы;generic;needs_adapter;0;2027-01-02T08:17:12.055642+00:00;0;False
+museum-light.bl-g.ru;Музей света;generic;needs_adapter;0;2027-01-02T08:17:12.352418+00:00;0;False
+mos03.ru;Музей скорой помощи, Станция скорой и неотложной медицинской помощи им. Пучкова А.С.;generic;needs_adapter;0;2027-01-02T08:17:13.328915+00:00;0;False
+museum-slav.com;Музей славянской культуры им. Константина Васильева;generic;needs_adapter;0;2027-01-02T08:17:13.541778+00:00;0;False
+dogmuseum.ru;Музей собаки;generic;ok;2;2027-01-02T08:17:13.757765+00:00;0;False
+mus-col.com;Музей Собрание;generic;needs_adapter;0;2027-01-02T08:17:13.840893+00:00;0;False
+15kop.ru;Музей советских игровых автоматов;generic;needs_adapter;0;2027-01-02T08:17:14.654168+00:00;0;False
+xn--80adgdranccsaibe8bu0mvc.xn--p1ai;Музей современной оловянной военно-исторической миниатюры;generic;unavailable;0;2027-01-02T08:17:15.064262+00:00;3;False
+hram-ks.ru;Музей создания Алексеевского монастыря;generic;needs_adapter;0;2027-01-02T08:17:15.282286+00:00;0;False
+souzmultpark.ru;Музей Союзмультфильма;generic;needs_adapter;0;2027-01-02T08:17:15.759971+00:00;1;False
+cska.ru;Музей спортивной славы ЦСКА;generic;needs_adapter;0;2027-01-02T08:17:16.134737+00:00;0;False
+mosmuseumussr.ru;Музей СССР;generic;needs_adapter;0;2027-01-02T08:17:16.895453+00:00;0;False
+armenianchurch.ru;Музей Тапан;generic;needs_adapter;0;2027-01-02T08:17:17.058144+00:00;0;False
+sculptura.ru;Музей Творческое наследие академика Юрия Орехова;generic;needs_adapter;0;2027-01-02T08:17:17.427300+00:00;0;False
+tvartsmuseum.ru;Музей телевизионного искусства;generic;needs_adapter;0;2027-01-02T08:17:17.828694+00:00;0;False
+muzeytemnoty.ru;Музей темноты;generic;needs_adapter;0;2027-01-02T08:17:18.027266+00:00;0;False
+muzeyvtemnote.ru;Музей темноты;generic;needs_adapter;0;2027-01-02T08:17:18.849989+00:00;0;False
+apple-museum.ru;Музей техники Apple;generic;needs_adapter;0;2027-01-02T08:17:19.502672+00:00;0;False
+dollmuseum.ru;Музей уникальных кукол;generic;needs_adapter;0;2027-01-02T08:17:19.711787+00:00;0;False
+xn----8sbacgokdt1a3a6c.xn--p1ai;Музей уральских сказов;generic;needs_adapter;0;2027-01-02T08:17:20.127057+00:00;0;False
+музей-бажова.рф;Музей уральских сказов;generic;needs_adapter;0;2027-01-02T08:17:20.254271+00:00;0;False
+fabrikacci.com;Музей фабрики;generic;needs_adapter;0;2027-01-02T08:17:22.240312+00:00;0;False
+fa.ru;Музей Финансового университета;generic;unavailable;0;2027-01-02T08:17:22.488572+00:00;1;False
+magic2.ru;Музей фокусов;generic;needs_adapter;0;2027-01-02T08:17:22.575264+00:00;0;False
+kosygin-rgu.ru;Музей художественного текстиля и костюма РГУ им. А. Н. Косыгина;generic;unavailable;0;2027-01-02T08:17:23.056209+00:00;1;False
+feina.ru;Музей чизкейка;generic;unavailable;0;2027-01-02T08:17:24.026052+00:00;1;False
+centralchessclub.ru;Музей шахмат;generic;needs_adapter;0;2027-01-02T08:17:25.050793+00:00;0;False
+ruchess.ru;Музей шахмат;generic;needs_adapter;0;2027-01-02T08:17:25.497114+00:00;0;False
+knigoluby.ru;Музей экслибриса и миниатюрной книги;generic;needs_adapter;0;2027-01-02T08:17:25.970531+00:00;0;False
+exlibrismuseum.org;Музей экслибриса и миниатюрной книги;generic;needs_adapter;0;2027-01-02T08:17:26.329263+00:00;0;False
+lectoriumart.ru;Музей экслибриса и миниатюрной книги;generic;needs_adapter;0;2027-01-02T08:17:26.680698+00:00;2;False
+museum.rgub.ru;Музей электронной книги;generic;needs_adapter;0;2027-01-02T08:17:26.919044+00:00;0;False
+museumofemotions.ru;Музей эмоций;generic;unavailable;0;2027-01-02T08:17:27.898766+00:00;1;False
+mus-school1086.ucoz.ru;Музей этнокультуры Кореи;generic;needs_adapter;0;2027-01-02T08:17:29.168155+00:00;0;False
+fond-nikulin.ru;Музей Ю. В. Никулина;generic;needs_adapter;0;2027-01-02T08:17:29.209436+00:00;0;False
+museum.festival15.ru;Музей Ю.В.Никулина, центр содействия семейному воспитанию;generic;needs_adapter;0;2027-01-02T08:17:29.500206+00:00;0;False
+xn--c1arjr.xn--p1ai;Музей, МПГУ им. М.А. Шолохова;generic;needs_adapter;0;2027-01-02T08:17:30.033685+00:00;0;False
+nffedorov.ru;Музей-библиотека им Н.Ф. Фёдорова;generic;needs_adapter;0;2027-01-02T08:17:30.236049+00:00;0;False
+museum.imli.ru;Музей-квартира А.М. Горького;generic;needs_adapter;0;2027-01-02T08:17:30.623354+00:00;0;False
+um.mos.ru;Музей-квартира академика Н.Д. Зелинского;generic;needs_adapter;0;2027-01-02T08:17:30.680291+00:00;0;False
+rutube.ru;Музей-квартира В. Н. Плучека;generic;needs_adapter;0;2027-01-02T08:17:31.661499+00:00;0;False
+gnesin-academy.ru;Музей-квартира Е. Ф. Гнесиной;generic;needs_adapter;0;2027-01-02T08:17:31.766394+00:00;0;False
+vakhtangov.ru;Музей-квартира Е.Б. Вахтангова;generic;needs_adapter;0;2027-01-02T08:17:33.172649+00:00;0;False
+sytin-museum.ru;Музей-квартира И. Д. Сытина;generic;needs_adapter;0;2027-01-02T08:17:33.474969+00:00;0;False
+librarystd.ru;Музей-квартира Народных артистов СССР Б.М. Тенина и Л.П. Сухаревской, филиал ЦНБ СТД РФ;generic;unavailable;0;2027-01-02T08:17:33.672491+00:00;3;False
+rubankov.ru;Музей-мастерская 1000 топоров;generic;needs_adapter;0;2027-01-02T08:17:33.744895+00:00;0;False
+small_museums_near.tretyakovgallery.ru;Музей-мастерская А.С. Голубкиной;generic;unavailable;0;2027-01-02T08:17:34.080082+00:00;1;False
+gurchenko.ru;Музей-мастерская Людмилы Гурченко;generic;needs_adapter;0;2027-01-02T08:17:35.760315+00:00;0;False
+moscowmanege.ru;Музей-мастерская народного художника СССР Д.А. Налбандяна;generic;needs_adapter;0;2027-01-02T08:17:36.098686+00:00;0;False
+puzzlemuseum.ru;Музей-студия головоломок;generic;unavailable;0;2027-01-02T08:17:36.736930+00:00;1;False
+lublino-palace.ru;Музей-усадьба Люблино;generic;unavailable;0;2027-01-02T08:17:36.736930+00:00;1;False
+mahm.ru;Музей-усадьба Муравьёвых-Апостолов;generic;needs_adapter;0;2027-01-02T08:17:36.889552+00:00;0;False
+31-12.рф;Музей-фабрика ёлочных игрушек;generic;needs_adapter;0;2027-01-02T08:17:37.134983+00:00;0;False
+mai.ru;Музейно-выставочный комплекс Московского авиационного института;generic;unavailable;0;2027-01-02T08:17:38.074716+00:00;3;False
+computer-museum.ru;Музейно-выставочный центр национальной микроэлектроники им. А.И. Шокина;generic;needs_adapter;0;2027-01-02T08:17:38.718618+00:00;0;False
+rrl-museum.cqham.ru;Музейный комплекс радиоэлектроники;generic;needs_adapter;0;2027-01-02T08:17:38.859107+00:00;0;False
+dostoevskyworld.ru;Музейный центр Московский дом Достоевского;generic;needs_adapter;0;2027-01-02T08:17:39.216447+00:00;0;False
+mamm-mdf.ru;Мультимедиа арт музей;cards;ok;54;2027-01-02T08:17:39.424096+00:00;0;False
+zhukovskymuseum.ru;Научно-мемориальный музей Н.Е. Жуковского;generic;needs_adapter;0;2027-01-02T08:17:39.425095+00:00;0;False
+portret.ru;Национальная портретная галерея;generic;needs_adapter;0;2027-01-02T08:17:39.929754+00:00;0;False
+irioh.ru;НИИ медицины труда им. академика Н.Ф. Измерова, музей истории гигиены труда и профпатологии;generic;needs_adapter;0;2027-01-02T08:17:40.120116+00:00;0;False
+ase-ec.ru;НИКИМТ-Атомстрой, музей;generic;unavailable;0;2027-01-02T08:17:41.697295+00:00;1;False
+nimamuseum.com;Нима;generic;unavailable;0;2027-01-02T08:17:42.042195+00:00;1;False
+hse.ru;НИУ ВШЭ, центр истории и социологии Второй мировой войны и ее последствий;generic;unavailable;0;2027-01-02T08:17:42.518352+00:00;1;False
+centervnl.ru;Обычные люди, пространство;generic;needs_adapter;0;2027-01-02T08:17:44.378196+00:00;0;False
+ognimos.ru;Огни Москвы;generic;needs_adapter;0;2027-01-02T08:17:44.560145+00:00;0;False
+nosov.rgub.ru;Особняк купца В.Д. Носова, историко-культурный центр;generic;needs_adapter;0;2027-01-02T08:17:45.187150+00:00;0;False
+rgub.ru;Особняк купца В.Д. Носова, историко-культурный центр;generic;needs_adapter;0;2027-01-02T08:17:45.469937+00:00;1;False
+xn----7sbbdcuwkodph3b5esd.xn--p1ai;Особняк-Небылица;generic;needs_adapter;0;2027-01-02T08:17:46.003584+00:00;0;False
+ostankino.kuskovo.ru;Останкино и Кусково, государственный музей-заповедник;generic;needs_adapter;0;2027-01-02T08:17:46.697167+00:00;0;False
+ostankino-museum.ru;Останкино, усадьба;generic;needs_adapter;0;2027-01-02T08:17:47.084050+00:00;1;False
+tvtower.ru;Останкинская телебашня;generic;needs_adapter;0;2027-01-02T08:17:47.298671+00:00;2;False
+polymus.ru;Открытые коллекции, Политехнический музей;generic;needs_adapter;0;2027-01-02T08:17:47.667075+00:00;0;False
+ochakovo.ru;Очаково, музей традиционных русских напитков;generic;needs_adapter;0;2027-01-02T08:17:47.788787+00:00;0;False
+transport.mos.ru;Павильон Московского транспорта;generic;needs_adapter;0;2027-01-02T08:17:47.817599+00:00;0;False
+znanie.vdnh.ru;Павильон Рабочий и колхозница;generic;unavailable;0;2027-01-02T08:17:48.419968+00:00;1;False
+expocentr.ru;Павильон № 5;generic;needs_adapter;0;2027-01-02T08:17:49.623236+00:00;0;False
+myhistorypark.ru;Павильон № 57 Россия — моя история;generic;needs_adapter;0;2027-01-02T08:17:50.387558+00:00;0;False
+berizaryad.ru;Павильон № 61. Выставка Лев Толстой. Война и мир. Ожившие страницы;generic;needs_adapter;0;2027-01-02T08:17:51.337879+00:00;0;False
+balletcenter.ru;Павильон № 62 Международный центр балета;generic;needs_adapter;0;2027-01-02T08:17:52.270020+00:00;0;False
+innoagency.ru;Павильон №37 Центр ассистивных технологий Феникс;generic;needs_adapter;0;2027-01-02T08:17:52.423166+00:00;0;False
+palaty.moscow;Палаты на Льва Толстого;generic;needs_adapter;0;2027-01-02T08:17:53.469548+00:00;0;False
+paleo.ru;Палеонтологический музей им. Ю. А. Орлова;generic;needs_adapter;0;2027-01-02T08:17:53.777001+00:00;0;False
+mama-nanik.ru;Памирский дом, этнический музей;generic;needs_adapter;0;2027-01-02T08:17:54.463253+00:00;0;False
+bapark.ru;Парк культуры и отдыха, администрация;generic;needs_adapter;0;2027-01-02T08:17:56.095817+00:00;0;False
+patriarchs-palace.kreml.ru;Патриаршие палаты;generic;unavailable;0;2027-01-02T08:17:56.202896+00:00;1;False
+fxxc.ru;Патриарший музей церковного искусства;generic;needs_adapter;0;2027-01-02T08:17:56.495905+00:00;0;False
+patriarchia.ru;Патриарший музей церковного искусства;generic;needs_adapter;0;2027-01-02T08:17:57.122365+00:00;0;False
+planetarium-cc.moscow;Планетарий Центрального дома Российской армии им. М. Фрунзе;generic;needs_adapter;0;2027-01-02T08:17:57.541725+00:00;0;False
+posusecam.ru;По сусекам, музей русского быта;generic;needs_adapter;0;2027-01-02T08:17:57.626801+00:00;0;False
+welcome.zaryadyepark.ru;Подземный музей;generic;needs_adapter;0;2027-01-02T08:17:58.375920+00:00;0;False
+poezddedamoroza.ru;Поезд Деда мороза;generic;needs_adapter;0;2027-01-02T08:17:59.018289+00:00;0;False
+museum-williams.ru;Почвенно-агрономический музей им. В. Р. Вильямса;generic;unavailable;0;2027-01-02T08:17:59.536155+00:00;1;False
+hramkv.ru;Православный духовно-культурный центр при храме святого равноапостольного князя Владимира в Тушине;generic;needs_adapter;0;2027-01-02T08:17:59.698923+00:00;1;False
+xn--b1acebhjbdcjdo3ad7ahdrlp9h.xn--p1ai;Прекрасное далеко, музей советской игрушки;generic;needs_adapter;0;2027-01-02T08:17:59.968933+00:00;0;False
+rkk-museum.ru;Радиомузей Валерия Громова;generic;needs_adapter;0;2027-01-02T08:18:00.411419+00:00;0;False
+робостанция.рф;Робостанция;generic;needs_adapter;0;2027-01-02T08:18:00.619361+00:00;0;False
+xn--80abwtcbllj6b9f.xn--p1ai;Робостанция, научно-развлекательная выставка;generic;needs_adapter;0;2027-01-02T08:18:00.850396+00:00;0;False
+rozaeinema.ru;Роза Эйнема, музей истории кондитерской фабрики;generic;needs_adapter;0;2027-01-02T08:18:01.106946+00:00;0;False
+glazunov-academy.ru;Российская академия живописи, ваяния и зодчества Ильи Глазунова, музей;generic;needs_adapter;0;2027-01-02T08:18:01.616671+00:00;0;False
+roslesmuseum.ru;Российский музей леса;generic;needs_adapter;0;2027-01-02T08:18:02.376060+00:00;2;False
+medmuseum.ru;Российский музей медицины;generic;needs_adapter;0;2027-01-02T08:18:02.504844+00:00;0;False
+history.rudn.ru;Российский университет дружбы народов им. Патриса Лумумбы, Музей истории РУДН;generic;needs_adapter;0;2027-01-02T08:18:04.171816+00:00;0;False
+gtsolifk.ru;Российский университет спорта ГЦОЛИФК, историко-спортивный музей;generic;needs_adapter;0;2027-01-02T08:18:04.218668+00:00;0;False
+uniconf.ru;Рот Фронт;generic;needs_adapter;0;2027-01-02T08:18:05.121917+00:00;0;False
+igem.ru;Рудно-петрографический музей;generic;needs_adapter;0;2027-01-02T08:18:06.624361+00:00;0;False
+losinyiostrov.ru;Русский быт, экологический центр;generic;needs_adapter;0;2027-01-02T08:18:06.874141+00:00;1;False
+sobyanina.ru;Русский музей детского искусства;generic;needs_adapter;0;2027-01-02T08:18:07.416723+00:00;0;False
+museumruss.ru;Русское средневековье, музейный центр;generic;needs_adapter;0;2027-01-02T08:18:07.560877+00:00;0;False
+rut-miit.ru;РУТ (МИИТ), музей;generic;needs_adapter;0;2027-01-02T08:18:08.784956+00:00;0;False
+muzey-sensorium.ru;Сенсориум, музей в темноте;generic;needs_adapter;0;2027-01-02T08:18:09.632402+00:00;0;False
+levsha-pav10.ru;Сибирский Левша;generic;unavailable;0;2027-01-02T08:18:09.752500+00:00;1;False
+slovo.vdnh.ru;Слово;generic;needs_adapter;0;2027-01-02T08:18:09.789965+00:00;0;False
+assumption-cathedral.kreml.ru;Собор Успения Пресвятой Богородицы;generic;unavailable;0;2027-01-02T08:18:10.004124+00:00;1;False
+lihov6.ru;Соборная палата;generic;needs_adapter;0;2027-01-02T08:18:10.165269+00:00;0;False
+smsport.ru;Современный музей спорта;generic;needs_adapter;0;2027-01-02T08:18:12.186037+00:00;0;False
+oao-sokol.ru;Сокол, музей радиоэлектроники;generic;needs_adapter;0;2027-01-02T08:18:13.373805+00:00;0;False
+tutanhamon.msk.ru;Сокровища гробницы Тутанхамона;generic;needs_adapter;0;2027-01-02T08:18:14.858893+00:00;0;False
+souzmultclub.ru;Союзмультфильм, музей;generic;needs_adapter;0;2027-01-02T08:18:14.920154+00:00;0;False
+kremlin-architectural-ensemble.kreml.ru;Спасская башня;generic;unavailable;0;2027-01-02T08:18:14.936964+00:00;1;False
+artanum.ru;Товарищество живописцев Московского союза художников;generic;needs_adapter;0;2027-01-02T08:18:15.636076+00:00;0;False
+moscow-painters.ru;Товарищество живописцев Московского союза художников;generic;needs_adapter;0;2027-01-02T08:18:15.871410+00:00;0;False
+tradart.ru;ТраDарт;generic;needs_adapter;0;2027-01-02T08:18:16.647848+00:00;0;False
+mif-mira.ru;Традиционные маски и фигуры мира;generic;unavailable;0;2027-01-02T08:18:16.714959+00:00;1;False
+usadbabaryshnikova.aif.ru;Усадьба Барышникова;generic;needs_adapter;0;2027-01-02T08:18:17.664547+00:00;0;False
+usadba.troitsasviblovo.ru;Усадьба Свиблово;generic;needs_adapter;0;2027-01-02T08:18:18.633610+00:00;0;False
+art-cvetaev.ru;Учебный художественный музей им. И. В. Цветаева;generic;needs_adapter;0;2027-01-02T08:18:19.028102+00:00;0;False
+rsuh.ru;Учебный художественный музей им. И. В. Цветаева;generic;needs_adapter;0;2027-01-02T08:18:19.094445+00:00;0;False
+31-12.xn--p1ai;Фабрика ёлочных игрушек, музей;generic;needs_adapter;0;2027-01-02T08:18:19.364206+00:00;0;False
+farfo.ru;Фарфо;generic;needs_adapter;0;2027-01-02T08:18:19.700664+00:00;0;False
+ekaterina-foundation.ru;Фонд культуры Екатерина;generic;needs_adapter;0;2027-01-02T08:18:20.500232+00:00;0;False
+mos-time.ru;Фонд Московское время;generic;needs_adapter;0;2027-01-02T08:18:20.889235+00:00;0;False
+gbsad.ru;Фондовая оранжерея Главного ботанического сада им. Н.В. Цицина РАН;generic;needs_adapter;0;2027-01-02T08:18:21.032613+00:00;1;False
+museum.spartak.com;Футбольный клуб Спартак-Москва, музей;generic;needs_adapter;0;2027-01-02T08:18:21.653672+00:00;0;False
+ordynka.com;Храм иконы Божией Матери всех скорбящих радость на большой Ордынке, музей;generic;needs_adapter;0;2027-01-02T08:18:21.871354+00:00;0;False
+tsar-maket.ru;Царь-макет, музей;generic;needs_adapter;0;2027-01-02T08:18:22.903387+00:00;1;False
+mospriroda.ru;Цветоводство, эколого-просветительский центр;generic;needs_adapter;0;2027-01-02T08:18:24.412389+00:00;0;False
+voznesenskycenter.ru;Центр Вознесенского;generic;ok;9;2027-01-02T08:18:25.452043+00:00;0;False
+artcentre.moscow;Центр искусств Москва;generic;needs_adapter;0;2027-01-02T08:18:25.998179+00:00;2;False
+numexpert.ru;Центр Исследований Культурных Ценностей;generic;needs_adapter;0;2027-01-02T08:18:27.671841+00:00;0;False
+centermars.ru;Центр Современного Искусства М'арс;generic;needs_adapter;0;2027-01-02T08:18:27.952981+00:00;0;False
+cca9.ru;Центр современного искусства №9;generic;unavailable;0;2027-01-02T08:18:28.091089+00:00;1;False
+fabrikacci.ru;Центр творческих индустрий Фабрика;generic;needs_adapter;0;2027-01-02T08:18:30.573702+00:00;0;False
+proektfabrika.ru;Центр творческих индустрий Фабрика;generic;unavailable;0;2027-01-02T08:18:30.653042+00:00;1;False
+icr.su;Центр-музей им. Н.К Рериха, офис;generic;needs_adapter;0;2027-01-02T08:18:32.231613+00:00;0;False
+aviacosmosdom.ru;Центральный дом авиации и космонавтики ДОСААФ России;generic;needs_adapter;0;2027-01-02T08:18:32.687412+00:00;2;False
+cdra.ru;Центральный Дом Российской Армии;generic;needs_adapter;0;2027-01-02T08:18:33.108613+00:00;0;False
+kcvs.ru;Центральный Дом Российской Армии;generic;unavailable;0;2027-01-02T08:18:33.228632+00:00;3;False
+partyhall.ru;Центральный Дом Российской Армии;generic;needs_adapter;0;2027-01-02T08:18:33.979259+00:00;0;False
+rosgvard.ru;Центральный музей войск национальной гвардии Российской Федерации;generic;unavailable;0;2027-01-02T08:18:34.339080+00:00;1;False
+museum.rosguard.gov.ru;Центральный музей войск национальной гвардии Российской Федерации;generic;unavailable;0;2027-01-02T08:18:34.426371+00:00;3;False
+mvd.ru;Центральный музей МВД России;generic;needs_adapter;0;2027-01-02T08:18:35.097456+00:00;0;False
+mchs.gov.ru;Центральный музей МЧС России;generic;needs_adapter;0;2027-01-02T08:18:35.217890+00:00;0;False
+museum.customs.gov.ru;Центральный музей таможенной службы;generic;needs_adapter;0;2027-01-02T08:18:35.361894+00:00;0;False
+park-gorkogo.ru;Центральный парк культуры и отдыха им. М. Горького, Музей;generic;needs_adapter;0;2027-01-02T08:18:36.475770+00:00;0;False
+ps.fsb.ru;Центральный пограничный музей ФСБ России;generic;needs_adapter;0;2027-01-02T08:18:36.549513+00:00;1;False
+ndm-museum.ru;Церковный музей Московской Епархии Русской Православной Церкви;generic;unavailable;0;2027-01-02T08:18:36.756863+00:00;1;False
+holy-robe-deposition-church.kreml.ru;Церковь Положения Ризы Божией Матери;generic;unavailable;0;2027-01-02T08:18:37.673480+00:00;1;False
+teapotland.ru;Чайникландия - Музей удивительных чайников мира;generic;needs_adapter;0;2027-01-02T08:18:38.270721+00:00;0;False
+school.aaii.ru;Школа акварели Сергея Андрияки;generic;needs_adapter;0;2027-01-02T08:18:39.384442+00:00;0;False
+pro100klass.wixsite.com;Школьные годы;generic;needs_adapter;0;2027-01-02T08:18:40.109957+00:00;0;False
+sch2126.mskobr.ru;Школьные годы;generic;unavailable;0;2027-01-02T08:18:41.034622+00:00;1;False
+rusheva.com;Школьный мемориальный музей Нади Рушевой;generic;needs_adapter;0;2027-01-02T08:18:41.256411+00:00;0;False
+sch1770.mskobr.ru;Школьный музей XX века;generic;needs_adapter;0;2027-01-02T08:18:42.210341+00:00;0;False
+xn--e1ahboc1a5byb.xn--d1acj3b;Эйнштейн.дети, музей;generic;needs_adapter;0;2027-01-02T08:18:42.700977+00:00;0;False
+xn--h1abpis6ct.xn--80adxhks;Эйфория, арт-пространство;generic;needs_adapter;0;2027-01-02T08:18:42.899212+00:00;0;False
+ecosborka.ru;ЭкоЦентр Сборка;generic;needs_adapter;0;2027-01-02T08:18:43.483015+00:00;0;False
+ekokuskovo.clients.site;Экоцентр экошкола Кусково;generic;needs_adapter;0;2027-01-02T08:18:43.624730+00:00;0;False
+mihrab.ru;Экскурсионное бюро, Московская Соборная мечеть;generic;needs_adapter;0;2027-01-02T08:18:43.830039+00:00;0;False
+exlibriscafe.ru;ЭксЛибрис;generic;needs_adapter;0;2027-01-02T08:18:44.498186+00:00;0;False
+experimentanium.ru;Экспериментаниум;generic;needs_adapter;0;2027-01-02T08:18:44.584173+00:00;0;False
+kuzpark.ru;Экспозиция меда и пчеловодства;generic;needs_adapter;0;2027-01-02T08:18:44.921290+00:00;0;False
+elysium.ru;Элизиум;generic;needs_adapter;0;2027-01-02T08:18:45.501512+00:00;0;False
+museum.yandex.ru;Яндекс Музей;generic;needs_adapter;0;2027-01-02T08:18:46.323004+00:00;0;False
+yandex.ru;Яндекс Музей;generic;needs_adapter;0;2027-01-02T08:18:46.383568+00:00;0;False
